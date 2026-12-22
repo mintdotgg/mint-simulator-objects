@@ -1,0 +1,788 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="tool_cabinet_5drawer">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="rubber_grey">
+    <color rgba="0.2941176 0.3098039 0.3254902 1"/>
+  </material>
+  <material name="steel_grey">
+    <color rgba="0.7882353 0.8 0.8078431 1"/>
+  </material>
+  <material name="steel_red">
+    <color rgba="0.6588235 0.1254902 0.1019608 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="body">
+    <inertial>
+      <origin xyz="0.0007604794 0.0357933 0.5211235" rpy="0 0 0"/>
+      <mass value="29"/>
+      <inertia ixx="2.74439" ixy="0.0009672158" ixz="-0.0168704" iyy="4.163982" iyz="0.03096768" izz="2.674096"/>
+    </inertial>
+    <visual name="body__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="body__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="body__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="body__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="body_col0">
+      <origin xyz="-0.33 0 0.485" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.02 0.46 0.71"/>
+      </geometry>
+    </collision>
+    <collision name="body_col1">
+      <origin xyz="0.33 0 0.485" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.02 0.46 0.71"/>
+      </geometry>
+    </collision>
+    <collision name="body_col2">
+      <origin xyz="0 0.225 0.485" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.64 0.01 0.71"/>
+      </geometry>
+    </collision>
+    <collision name="body_col3">
+      <origin xyz="0 -0.005 0.1365" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.64 0.45 0.013"/>
+      </geometry>
+    </collision>
+    <collision name="body_col4">
+      <origin xyz="0 0 0.85" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.68 0.46 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="body_col5">
+      <origin xyz="0 0 0.8612" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.63 0.41 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="body_col18">
+      <origin xyz="0.392 0 0.792" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0125" length="0.325"/>
+      </geometry>
+    </collision>
+    <collision name="body_col19">
+      <origin xyz="0.366 -0.15 0.792" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0105" length="0.052"/>
+      </geometry>
+    </collision>
+    <collision name="body_col21">
+      <origin xyz="0.366 0.15 0.792" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0105" length="0.052"/>
+      </geometry>
+    </collision>
+    <collision name="body_col23">
+      <origin xyz="-0.275 -0.165 0.128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.066 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="body_col24">
+      <origin xyz="-0.275 -0.1865 0.084" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.044 0.003 0.088"/>
+      </geometry>
+    </collision>
+    <collision name="body_col25">
+      <origin xyz="-0.275 -0.1435 0.084" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.044 0.003 0.088"/>
+      </geometry>
+    </collision>
+    <collision name="body_col27">
+      <origin xyz="0.275 -0.165 0.128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.066 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="body_col28">
+      <origin xyz="-0.275 0.165 0.128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.066 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="body_col29">
+      <origin xyz="-0.275 0.1435 0.084" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.044 0.003 0.088"/>
+      </geometry>
+    </collision>
+    <collision name="body_col30">
+      <origin xyz="-0.275 0.1865 0.084" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.044 0.003 0.088"/>
+      </geometry>
+    </collision>
+    <collision name="body_col32">
+      <origin xyz="0.275 0.165 0.128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.066 0.004"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="drawer_5">
+    <inertial>
+      <origin xyz="-3.433324e-20 0.1373346 0.09651174" rpy="0 0 0"/>
+      <mass value="4.3"/>
+      <inertia ixx="0.1344593" ixy="-2.648192e-20" ixz="1.803778e-20" iyy="0.2002984" iyz="0.01020812" izz="0.2851208"/>
+    </inertial>
+    <visual name="drawer_5__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_5__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="drawer_5__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_5__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="drawer_5__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_5__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="drawer_5__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_5__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="drawer_5_col0">
+      <origin xyz="0 0.009 0.12" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.634 0.018 0.24"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_5_col1">
+      <origin xyz="0 0.2205 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.405 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_5_col2">
+      <origin xyz="-0.2975 0.2205 0.119" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.218"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_5_col3">
+      <origin xyz="0.2975 0.2205 0.119" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.218"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_5_col4">
+      <origin xyz="0 0.4205 0.119" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.005 0.218"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_5_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/drawer_5_hull6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drawer_5_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="drawer_5"/>
+    <origin xyz="0 -0.23 0.146" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.38"/>
+    <dynamics damping="8" friction="3.5"/>
+  </joint>
+  <link name="drawer_4">
+    <inertial>
+      <origin xyz="4.546042e-20 0.142219 0.06197803" rpy="0 0 0"/>
+      <mass value="3.5"/>
+      <inertia ixx="0.09590246" ixy="3.043955e-20" ixz="-1.365773e-20" iyy="0.147373" iyz="0.00687009" izz="0.2246959"/>
+    </inertial>
+    <visual name="drawer_4__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_4__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="drawer_4__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_4__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="drawer_4__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_4__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="drawer_4__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_4__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="drawer_4_col0">
+      <origin xyz="0 0.009 0.0825" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.634 0.018 0.165"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_4_col1">
+      <origin xyz="0 0.2205 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.405 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_4_col2">
+      <origin xyz="-0.2975 0.2205 0.0815" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.143"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_4_col3">
+      <origin xyz="0.2975 0.2205 0.0815" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.143"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_4_col4">
+      <origin xyz="0 0.4205 0.0815" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.005 0.143"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_4_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/drawer_4_hull6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drawer_4_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="drawer_4"/>
+    <origin xyz="0 -0.23 0.389" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.38"/>
+    <dynamics damping="8" friction="3.5"/>
+  </joint>
+  <link name="drawer_3">
+    <inertial>
+      <origin xyz="0 0.1517874 0.03028896" rpy="0 0 0"/>
+      <mass value="2.6"/>
+      <inertia ixx="0.06186269" ixy="2.1859e-21" ixz="-1.571115e-21" iyy="0.09737328" iyz="0.003227981" izz="0.155819"/>
+    </inertial>
+    <visual name="drawer_3__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_3__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="drawer_3__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_3__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="drawer_3__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_3__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="drawer_3__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_3__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="drawer_3_col0">
+      <origin xyz="0 0.009 0.045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.634 0.018 0.09"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_3_col1">
+      <origin xyz="0 0.2205 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.405 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_3_col2">
+      <origin xyz="-0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_3_col3">
+      <origin xyz="0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_3_col4">
+      <origin xyz="0 0.4205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.005 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_3_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/drawer_3_hull6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drawer_3_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="drawer_3"/>
+    <origin xyz="0 -0.23 0.557" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.38"/>
+    <dynamics damping="8" friction="3.5"/>
+  </joint>
+  <link name="drawer_2">
+    <inertial>
+      <origin xyz="0 0.1517874 0.03028896" rpy="0 0 0"/>
+      <mass value="2.6"/>
+      <inertia ixx="0.06186269" ixy="2.1859e-21" ixz="-1.571115e-21" iyy="0.09737328" iyz="0.003227981" izz="0.155819"/>
+    </inertial>
+    <visual name="drawer_2__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_2__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="drawer_2__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_2__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="drawer_2__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_2__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="drawer_2__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_2__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="drawer_2_col0">
+      <origin xyz="0 0.009 0.045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.634 0.018 0.09"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_2_col1">
+      <origin xyz="0 0.2205 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.405 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_2_col2">
+      <origin xyz="-0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_2_col3">
+      <origin xyz="0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_2_col4">
+      <origin xyz="0 0.4205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.005 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_2_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/drawer_2_hull6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drawer_2_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="drawer_2"/>
+    <origin xyz="0 -0.23 0.65" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.38"/>
+    <dynamics damping="8" friction="3.5"/>
+  </joint>
+  <link name="drawer_1">
+    <inertial>
+      <origin xyz="0 0.1517874 0.03028896" rpy="0 0 0"/>
+      <mass value="2.6"/>
+      <inertia ixx="0.06186269" ixy="2.1859e-21" ixz="-1.571115e-21" iyy="0.09737328" iyz="0.003227981" izz="0.155819"/>
+    </inertial>
+    <visual name="drawer_1__steel_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_1__steel_red.obj"/>
+      </geometry>
+      <material name="steel_red"/>
+    </visual>
+    <visual name="drawer_1__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_1__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="drawer_1__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_1__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="drawer_1__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_1__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="drawer_1_col0">
+      <origin xyz="0 0.009 0.045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.634 0.018 0.09"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_1_col1">
+      <origin xyz="0 0.2205 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.405 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_1_col2">
+      <origin xyz="-0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_1_col3">
+      <origin xyz="0.2975 0.2205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.405 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_1_col4">
+      <origin xyz="0 0.4205 0.044" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.005 0.068"/>
+      </geometry>
+    </collision>
+    <collision name="drawer_1_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/drawer_1_hull6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drawer_1_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="drawer_1"/>
+    <origin xyz="0 -0.23 0.743" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.38"/>
+    <dynamics damping="8" friction="3.5"/>
+  </joint>
+  <link name="wheel_left_front">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.38"/>
+      <inertia ixx="0.0002215407" ixy="0" ixz="0" iyy="0.0003850327" iyz="-1.0011e-20" izz="0.0002215407"/>
+    </inertial>
+    <visual name="wheel_left_front__rubber_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left_front__rubber_grey.obj"/>
+      </geometry>
+      <material name="rubber_grey"/>
+    </visual>
+    <visual name="wheel_left_front__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left_front__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="wheel_left_front_col0">
+      <origin xyz="0 0 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0508" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_left_front_roll" type="continuous">
+    <parent link="body"/>
+    <child link="wheel_left_front"/>
+    <origin xyz="-0.275 -0.165 0.0508" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.002" friction="0.004"/>
+  </joint>
+  <link name="caster_front">
+    <inertial>
+      <origin xyz="0.01135224 0 -0.02474494" rpy="0 0 0"/>
+      <mass value="0.42"/>
+      <inertia ixx="0.000372681" ixy="0" ixz="0.0001139635" iyy="0.0003958976" iyz="4.265059e-22" izz="0.0002480859"/>
+    </inertial>
+    <visual name="caster_front__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/caster_front__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="caster_front_col0">
+      <origin xyz="0 0 -0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.026" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="caster_front_col1">
+      <origin xyz="0.012 0 -0.0135" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.064 0.046 0.003"/>
+      </geometry>
+    </collision>
+    <collision name="caster_front_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/caster_front_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="caster_front_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/caster_front_hull3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="caster_front_swivel" type="continuous">
+    <parent link="body"/>
+    <child link="caster_front"/>
+    <origin xyz="0.275 -0.165 0.126" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20" velocity="20"/>
+    <dynamics damping="0.01" friction="0.02"/>
+  </joint>
+  <link name="wheel_right_front">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.38"/>
+      <inertia ixx="0.0002215407" ixy="0" ixz="0" iyy="0.0003850327" iyz="-1.0011e-20" izz="0.0002215407"/>
+    </inertial>
+    <visual name="wheel_right_front__rubber_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right_front__rubber_grey.obj"/>
+      </geometry>
+      <material name="rubber_grey"/>
+    </visual>
+    <visual name="wheel_right_front__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right_front__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="wheel_right_front_col0">
+      <origin xyz="0 0 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0508" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_right_front_roll" type="continuous">
+    <parent link="caster_front"/>
+    <child link="wheel_right_front"/>
+    <origin xyz="0.032 0 -0.0752" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.002" friction="0.004"/>
+  </joint>
+  <link name="wheel_left_rear">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.38"/>
+      <inertia ixx="0.0002215407" ixy="0" ixz="0" iyy="0.0003850327" iyz="-1.0011e-20" izz="0.0002215407"/>
+    </inertial>
+    <visual name="wheel_left_rear__rubber_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left_rear__rubber_grey.obj"/>
+      </geometry>
+      <material name="rubber_grey"/>
+    </visual>
+    <visual name="wheel_left_rear__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left_rear__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="wheel_left_rear_col0">
+      <origin xyz="0 0 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0508" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_left_rear_roll" type="continuous">
+    <parent link="body"/>
+    <child link="wheel_left_rear"/>
+    <origin xyz="-0.275 0.165 0.0508" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.002" friction="0.004"/>
+  </joint>
+  <link name="caster_rear">
+    <inertial>
+      <origin xyz="0.01135224 0 -0.02474494" rpy="0 0 0"/>
+      <mass value="0.42"/>
+      <inertia ixx="0.000372681" ixy="0" ixz="0.0001139635" iyy="0.0003958976" iyz="4.265059e-22" izz="0.0002480859"/>
+    </inertial>
+    <visual name="caster_rear__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/caster_rear__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="caster_rear_col0">
+      <origin xyz="0 0 -0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.026" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="caster_rear_col1">
+      <origin xyz="0.012 0 -0.0135" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.064 0.046 0.003"/>
+      </geometry>
+    </collision>
+    <collision name="caster_rear_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/caster_rear_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="caster_rear_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/caster_rear_hull3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="caster_rear_swivel" type="continuous">
+    <parent link="body"/>
+    <child link="caster_rear"/>
+    <origin xyz="0.275 0.165 0.126" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20" velocity="20"/>
+    <dynamics damping="0.01" friction="0.02"/>
+  </joint>
+  <link name="wheel_right_rear">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.38"/>
+      <inertia ixx="0.0002215407" ixy="0" ixz="0" iyy="0.0003850327" iyz="-1.0011e-20" izz="0.0002215407"/>
+    </inertial>
+    <visual name="wheel_right_rear__rubber_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right_rear__rubber_grey.obj"/>
+      </geometry>
+      <material name="rubber_grey"/>
+    </visual>
+    <visual name="wheel_right_rear__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right_rear__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="wheel_right_rear_col0">
+      <origin xyz="0 0 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0508" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_right_rear_roll" type="continuous">
+    <parent link="caster_rear"/>
+    <child link="wheel_right_rear"/>
+    <origin xyz="0.032 0 -0.0752" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.002" friction="0.004"/>
+  </joint>
+</robot>

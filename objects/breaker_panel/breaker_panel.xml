@@ -1,0 +1,157 @@
+<mujoco model="breaker_panel">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_grey" specular="0.5" shininess="0.52" metallic="0.1" roughness="0.48" rgba="0.7882353 0.8 0.8078431 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <material name="plastic_grey" specular="0.5" shininess="0.55" metallic="0" roughness="0.45" rgba="0.4352941 0.4588235 0.4823529 1"/>
+    <material name="plastic_red" specular="0.5" shininess="0.72" metallic="0" roughness="0.28" rgba="0.7686275 0.08627451 0.1098039 1"/>
+    <mesh name="box__steel_grey" file="box__steel_grey.obj" inertia="shell"/>
+    <mesh name="box__ink_black" file="box__ink_black.obj" inertia="shell"/>
+    <mesh name="box__plastic_black" file="box__plastic_black.obj" inertia="shell"/>
+    <mesh name="box__steel_zinc" file="box__steel_zinc.obj" inertia="shell"/>
+    <mesh name="door__steel_grey" file="door__steel_grey.obj" inertia="shell"/>
+    <mesh name="door__plastic_black" file="door__plastic_black.obj" inertia="shell"/>
+    <mesh name="door__ink_white" file="door__ink_white.obj" inertia="shell"/>
+    <mesh name="main__plastic_grey" file="main__plastic_grey.obj" inertia="shell"/>
+    <mesh name="breaker_1__ink_white" file="breaker_1__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_2__ink_white" file="breaker_2__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_3__ink_white" file="breaker_3__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_4__ink_white" file="breaker_4__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_5__plastic_red" file="breaker_5__plastic_red.obj" inertia="shell"/>
+    <mesh name="breaker_6__ink_white" file="breaker_6__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_7__ink_white" file="breaker_7__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_8__ink_white" file="breaker_8__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_9__ink_white" file="breaker_9__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_10__plastic_red" file="breaker_10__plastic_red.obj" inertia="shell"/>
+    <mesh name="breaker_11__ink_white" file="breaker_11__ink_white.obj" inertia="shell"/>
+    <mesh name="breaker_12__ink_white" file="breaker_12__ink_white.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="box" pos="0 0 0">
+      <inertial pos="-0.0009945055 -0.04265247 0.001098901" mass="7.28" fullinertia="0.2128357 0.3021326 0.1008425 -0.0004115761 -7.956044e-06 0.0002347802"/>
+      <geom mesh="box__steel_grey" material="steel_grey" class="visual"/>
+      <geom mesh="box__ink_black" material="ink_black" class="visual"/>
+      <geom mesh="box__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="box__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom name="box_col0" friction="0.45 0.005 0.0001" type="box" size="0.18 0.002 0.28" pos="0 -0.002 0" class="collision"/>
+      <geom name="box_col1" friction="0.45 0.005 0.0001" type="box" size="0.002 0.046 0.28" pos="-0.178 -0.05 0" class="collision"/>
+      <geom name="box_col2" friction="0.45 0.005 0.0001" type="box" size="0.176 0.046 0.002" pos="0 -0.05 -0.278" class="collision"/>
+      <geom name="box_col3" friction="0.45 0.005 0.0001" type="box" size="0.002 0.046 0.28" pos="0.178 -0.05 0" class="collision"/>
+      <geom name="box_col4" friction="0.45 0.005 0.0001" type="box" size="0.176 0.046 0.002" pos="0 -0.05 0.278" class="collision"/>
+      <geom name="box_col5" friction="0.45 0.005 0.0001" type="box" size="0.175 0.0015 0.275" pos="0 -0.0555 0" class="collision"/>
+      <geom name="box_col20" friction="0.4 0.005 0.0001" type="box" size="0.038 0.0025 0.048" pos="0 -0.0595 0.16" class="collision"/>
+      <geom name="box_col22" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 0.075" class="collision"/>
+      <geom name="box_col24" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 0.075" class="collision"/>
+      <geom name="box_col26" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 0.025" class="collision"/>
+      <geom name="box_col28" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 0.025" class="collision"/>
+      <geom name="box_col30" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 -0.025" class="collision"/>
+      <geom name="box_col32" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 -0.025" class="collision"/>
+      <geom name="box_col34" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 -0.075" class="collision"/>
+      <geom name="box_col36" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 -0.075" class="collision"/>
+      <geom name="box_col38" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 -0.125" class="collision"/>
+      <geom name="box_col40" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 -0.125" class="collision"/>
+      <geom name="box_col42" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="-0.072 -0.0595 -0.175" class="collision"/>
+      <geom name="box_col44" friction="0.4 0.005 0.0001" type="box" size="0.039 0.0025 0.023" pos="0.072 -0.0595 -0.175" class="collision"/>
+      <body name="door" pos="-0.181 -0.0995 0">
+        <inertial pos="0.1824405 -0.0009415571 5.144623e-05" mass="1.9" fullinertia="0.0486635 0.0697665 0.02111135 1.795006e-05 1.408052e-07 -1.702335e-07"/>
+        <joint name="door_hinge" type="hinge" axis="0 0 -1" damping="0.1" frictionloss="0.1" armature="0.001" range="0 2.181662"/>
+        <geom mesh="door__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="door__plastic_black" material="plastic_black" class="visual"/>
+        <geom mesh="door__ink_white" material="ink_white" class="visual"/>
+        <geom name="door_col0" friction="0.45 0.005 0.0001" type="box" size="0.179 0.0015 0.279" pos="0.181 -0.001 0" class="collision"/>
+        <geom name="door_col3" friction="0.4 0.005 0.0001" type="box" size="0.015 0.006 0.03" pos="0.321 -0.0075 0" class="collision"/>
+      </body>
+      <body name="main" pos="0 -0.071 0.16">
+        <inertial pos="0 -0.0085 0.0065" mass="0.05" fullinertia="2.483333e-06 5.752614e-06 6.364053e-06 0 0 2.952298e-07"/>
+        <joint name="main_toggle" type="hinge" axis="1 0 0" damping="0.01" frictionloss="0.22" armature="0.004" range="0 0.7679449"/>
+        <geom mesh="main__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom name="main_col0" friction="0.4 0.005 0.0001" type="box" size="0.017 0.01 0.007" pos="0 -0.0085 0.0065" quat="0.9816272 -0.190809 0 0" class="collision"/>
+      </body>
+      <body name="breaker_1" pos="-0.066 -0.069 0.075">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_1_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_1__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_1_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_2" pos="0.066 -0.069 0.075">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_2_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_2__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_2_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+      <body name="breaker_3" pos="-0.066 -0.069 0.025">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_3_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_3__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_3_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_4" pos="0.066 -0.069 0.025">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_4_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_4__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_4_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+      <body name="breaker_5" pos="-0.066 -0.069 -0.025">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_5_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_5__plastic_red" material="plastic_red" class="visual"/>
+        <geom name="breaker_5_col0" friction="0.45 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_6" pos="0.066 -0.069 -0.025">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_6_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_6__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_6_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+      <body name="breaker_7" pos="-0.066 -0.069 -0.075">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_7_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_7__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_7_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_8" pos="0.066 -0.069 -0.075">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_8_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_8__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_8_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+      <body name="breaker_9" pos="-0.066 -0.069 -0.125">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_9_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_9__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_9_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_10" pos="0.066 -0.069 -0.125">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_10_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_10__plastic_red" material="plastic_red" class="visual"/>
+        <geom name="breaker_10_col0" friction="0.45 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+      <body name="breaker_11" pos="-0.066 -0.069 -0.175">
+        <inertial pos="0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 3.890087e-08 0 0"/>
+        <joint name="breaker_11_toggle" type="hinge" axis="0 0 -1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_11__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_11_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="0.0055 -0.0065 0" quat="0.9816272 0 0 0.190809" class="collision"/>
+      </body>
+      <body name="breaker_12" pos="0.066 -0.069 -0.175">
+        <inertial pos="-0.0055 -0.0065 0" mass="0.012" fullinertia="4.96283e-07 4.15717e-07 4e-07 -3.890087e-08 0 0"/>
+        <joint name="breaker_12_toggle" type="hinge" axis="0 0 1" damping="0.002" frictionloss="0.045" armature="0.0001" range="0 0.7679449"/>
+        <geom mesh="breaker_12__ink_white" material="ink_white" class="visual"/>
+        <geom name="breaker_12_col0" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.008" pos="-0.0055 -0.0065 0" quat="0.9816272 0 0 -0.190809" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

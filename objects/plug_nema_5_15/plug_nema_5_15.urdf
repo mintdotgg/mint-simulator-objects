@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="plug_nema_5_15">
+  <material name="brass">
+    <color rgba="0.7843137 0.6352941 0.2901961 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <link name="plug">
+    <inertial>
+      <origin xyz="3.058062e-19 -0.02412487 -0.005112199" rpy="0 0 0"/>
+      <mass value="0.052"/>
+      <inertia ixx="3.592396e-05" ixy="-2.234839e-22" ixz="-6.088122e-24" iyy="3.439048e-06" iyz="1.952888e-07" izz="3.567245e-05"/>
+    </inertial>
+    <visual name="plug__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/plug__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <visual name="plug__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/plug__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <collision name="plug_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/plug_hull0.stl"/>
+      </geometry>
+    </collision>
+    <collision name="plug_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/plug_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="plug_col2">
+      <origin xyz="0 0.0065 -0.0119" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0024" length="0.017"/>
+      </geometry>
+    </collision>
+    <collision name="plug_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/plug_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="plug_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/plug_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="plug_col9">
+      <origin xyz="0 -0.062 -0.005" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0036" length="0.0672"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

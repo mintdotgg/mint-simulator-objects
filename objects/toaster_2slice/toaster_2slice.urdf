@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="toaster_2slice">
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_red">
+    <color rgba="0.7686275 0.08627451 0.1098039 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="stainless">
+    <color rgba="0.7647059 0.772549 0.7764706 1"/>
+  </material>
+  <material name="steel_dark">
+    <color rgba="0.1686275 0.1803922 0.2 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="body">
+    <inertial>
+      <origin xyz="0 0 0.1091549" rpy="0 0 0"/>
+      <mass value="1.35"/>
+      <inertia ixx="0.006387415" ixy="0" ixz="0" iyy="0.01280774" iyz="0" izz="0.01388553"/>
+    </inertial>
+    <visual name="body__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="body__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="body__steel_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__steel_dark.obj"/>
+      </geometry>
+      <material name="steel_dark"/>
+    </visual>
+    <visual name="body__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="body__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="body_col0">
+      <origin xyz="0 0 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.276 0.17 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="body_col1">
+      <origin xyz="0 -0.0665 0.113" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.276 0.037 0.146"/>
+      </geometry>
+    </collision>
+    <collision name="body_col2">
+      <origin xyz="-0.1045 0 0.112" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.067 0.096 0.144"/>
+      </geometry>
+    </collision>
+    <collision name="body_col3">
+      <origin xyz="0 0.0665 0.113" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.276 0.037 0.146"/>
+      </geometry>
+    </collision>
+    <collision name="body_col4">
+      <origin xyz="0.1045 0 0.112" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.067 0.096 0.144"/>
+      </geometry>
+    </collision>
+    <collision name="body_col5">
+      <origin xyz="0 0 0.111" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.142 0.028 0.142"/>
+      </geometry>
+    </collision>
+    <collision name="body_col6">
+      <origin xyz="-0.11 -0.06 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.01" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col7">
+      <origin xyz="-0.11 0.06 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.01" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col8">
+      <origin xyz="0.11 -0.06 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.01" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col9">
+      <origin xyz="0.11 0.06 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.01" length="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="lever">
+    <inertial>
+      <origin xyz="-0.1185116 0 -0.04020699" rpy="0 0 0"/>
+      <mass value="0.075"/>
+      <inertia ixx="8.458057e-05" ixy="0" ixz="-5.876774e-05" iyy="0.0003115884" iyz="0" izz="0.0003607765"/>
+    </inertial>
+    <visual name="lever__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lever__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="lever__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lever__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="lever_col0">
+      <origin xyz="0.02 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.044 0.014"/>
+      </geometry>
+    </collision>
+    <collision name="lever_col2">
+      <origin xyz="-0.138 -0.031 -0.046" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.132 0.022 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="lever_col3">
+      <origin xyz="-0.138 0.031 -0.046" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.132 0.022 0.004"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lever_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="lever"/>
+    <origin xyz="0.138 0 0.16" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="40" velocity="1" lower="0" upper="0.072"/>
+    <dynamics damping="2.5" friction="0.25"/>
+  </joint>
+  <link name="knob_browning">
+    <inertial>
+      <origin xyz="0.0065 0 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="1.6335e-06" ixy="0" ixz="3.966325e-23" iyy="9.8575e-07" iyz="0" izz="9.8575e-07"/>
+    </inertial>
+    <visual name="knob_browning__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_browning__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="knob_browning__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_browning__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="knob_browning_col0">
+      <origin xyz="0.0065 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0165" length="0.013"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_browning_turn" type="revolute">
+    <parent link="body"/>
+    <child link="knob_browning"/>
+    <origin xyz="0.1384 -0.048 0.078" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="2" velocity="8" lower="0" upper="4.18879"/>
+    <dynamics damping="0.002" friction="0.02"/>
+  </joint>
+  <link name="button_cancel">
+    <inertial>
+      <origin xyz="0.0045 0 0" rpy="0 0 0"/>
+      <mass value="0.006"/>
+      <inertia ixx="2.7075e-07" ixy="0" ixz="5.809418e-24" iyy="1.75875e-07" iyz="0" izz="1.75875e-07"/>
+    </inertial>
+    <visual name="button_cancel__plastic_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/button_cancel__plastic_red.obj"/>
+      </geometry>
+      <material name="plastic_red"/>
+    </visual>
+    <collision name="button_cancel_col0">
+      <origin xyz="0.0045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0095" length="0.009"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="button_cancel_press" type="prismatic">
+    <parent link="body"/>
+    <child link="button_cancel"/>
+    <origin xyz="0.1384 0.048 0.078" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="40" velocity="0.5" lower="0" upper="0.003"/>
+    <dynamics damping="2.5" friction="0.08"/>
+  </joint>
+  <link name="crumb_tray">
+    <inertial>
+      <origin xyz="0.1084437 0 -0.003879446" rpy="0 0 0"/>
+      <mass value="0.09"/>
+      <inertia ixx="0.0001056615" ixy="0" ixz="1.241699e-06" iyy="0.0003888152" iyz="0" izz="0.0004942712"/>
+    </inertial>
+    <visual name="crumb_tray__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/crumb_tray__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="crumb_tray__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/crumb_tray__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <collision name="crumb_tray_col0">
+      <origin xyz="0.112 0 -0.004" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.22 0.12 0.0015"/>
+      </geometry>
+    </collision>
+    <collision name="crumb_tray_col1">
+      <origin xyz="-0.006 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.06 0.014"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="crumb_tray_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="crumb_tray"/>
+    <origin xyz="-0.138 0 0.0285" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="20" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="1.2" friction="0.5"/>
+  </joint>
+</robot>

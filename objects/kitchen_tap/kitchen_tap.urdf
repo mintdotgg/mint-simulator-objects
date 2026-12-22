@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="kitchen_tap">
+  <material name="chrome">
+    <color rgba="0.8745098 0.8862745 0.8941176 1"/>
+  </material>
+  <link name="base">
+    <inertial>
+      <origin xyz="0.006352941 0 0.05293232" rpy="0 0 0"/>
+      <mass value="0.85"/>
+      <inertia ixx="0.0008260539" ixy="0" ixz="-7.056549e-05" iyy="0.0009865605" iyz="0" izz="0.0003868836"/>
+    </inertial>
+    <visual name="base__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <collision name="base_col1">
+      <origin xyz="0 0 0.052" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.024" length="0.104"/>
+      </geometry>
+    </collision>
+    <collision name="base_col2">
+      <origin xyz="0.036 0 0.066" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.017" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="spout">
+    <inertial>
+      <origin xyz="0 -0.07015365 0.2000334" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.00824139" ixy="0" ixz="0" iyy="0.004820006" iyz="0.002105678" izz="0.00346904"/>
+    </inertial>
+    <visual name="spout__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/spout__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <collision name="spout_col0">
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.019" length="0.022"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col1">
+      <origin xyz="0 0 0.105" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.194"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col2">
+      <origin xyz="0 -0.001086062 0.2002594" rpy="0.1054678 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col3">
+      <origin xyz="0 -0.005382165 0.2203233" rpy="0.3164033 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col4">
+      <origin xyz="0 -0.01378393 0.239043" rpy="0.5273388 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col5">
+      <origin xyz="0 -0.02591891 0.2555887" rpy="0.7382743 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col6">
+      <origin xyz="0 -0.04124918 0.269227" rpy="0.9492098 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col7">
+      <origin xyz="0 -0.05909517 0.2793531" rpy="1.160145 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col8">
+      <origin xyz="0 -0.07866576 0.2855183" rpy="1.371081 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col9">
+      <origin xyz="0 -0.09909342 0.2874493" rpy="1.582016 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col10">
+      <origin xyz="0 -0.1194726 0.2850605" rpy="1.792952 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col11">
+      <origin xyz="0 -0.1389 0.2784577" rpy="2.003887 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col12">
+      <origin xyz="0 -0.1565142 0.2679336" rpy="2.214823 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col13">
+      <origin xyz="0 -0.1715346 0.2539549" rpy="2.425758 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col14">
+      <origin xyz="0 -0.1832953 0.237141" rpy="2.636694 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col15">
+      <origin xyz="0 -0.1912749 0.2182375" rpy="2.847629 0 0"/>
+      <geometry>
+        <cylinder radius="0.012" length="0.04463338"/>
+      </geometry>
+    </collision>
+    <collision name="spout_col16">
+      <origin xyz="0 -0.1922642 0.1923634" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.0142" length="0.034"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="spout_swivel" type="revolute">
+    <parent link="base"/>
+    <child link="spout"/>
+    <origin xyz="0 0 0.1045" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="12" velocity="2" lower="-1.22173" upper="1.22173"/>
+    <dynamics damping="0.08" friction="0.3"/>
+  </joint>
+  <link name="mixer">
+    <inertial>
+      <origin xyz="0.0105 0 0" rpy="0 0 0"/>
+      <mass value="0.09"/>
+      <inertia ixx="1.42578e-05" ixy="0" ixz="2.528222e-22" iyy="1.01289e-05" iyz="0" izz="1.01289e-05"/>
+    </inertial>
+    <visual name="mixer__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/mixer__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <collision name="mixer_col0">
+      <origin xyz="0.0105 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0178" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="mixer_turn" type="revolute">
+    <parent link="base"/>
+    <child link="mixer"/>
+    <origin xyz="0.0515 0 0.066" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="6" velocity="2" lower="-0.6981317" upper="0.6981317"/>
+    <dynamics damping="0.01" friction="0.12"/>
+  </joint>
+  <link name="lever">
+    <inertial>
+      <origin xyz="0 0 0.058" rpy="0 0 0"/>
+      <mass value="0.055"/>
+      <inertia ixx="3.351056e-05" ixy="0" ixz="0" iyy="3.351056e-05" iyz="0" izz="7.314596e-07"/>
+    </inertial>
+    <visual name="lever__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lever__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <collision name="lever_col0">
+      <origin xyz="0 0 0.058" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.0052" length="0.0884"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lever_lift" type="revolute">
+    <parent link="mixer"/>
+    <child link="lever"/>
+    <origin xyz="0.0105 0 0.004" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="6" velocity="2" lower="0" upper="0.418879"/>
+    <dynamics damping="0.01" friction="0.12"/>
+  </joint>
+</robot>

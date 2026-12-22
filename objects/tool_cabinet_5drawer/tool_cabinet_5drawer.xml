@@ -1,0 +1,208 @@
+<mujoco model="tool_cabinet_5drawer">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_red" specular="0.5" shininess="0.66" metallic="0.15" roughness="0.34" rgba="0.6588235 0.1254902 0.1019608 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="steel_grey" specular="0.5" shininess="0.52" metallic="0.1" roughness="0.48" rgba="0.7882353 0.8 0.8078431 1"/>
+    <material name="aluminium" specular="0.5" shininess="0.67" metallic="1" roughness="0.33" rgba="0.8352941 0.8470588 0.854902 1"/>
+    <material name="rubber_grey" specular="0.1" shininess="0.18" metallic="0" roughness="0.82" rgba="0.2941176 0.3098039 0.3254902 1"/>
+    <mesh name="body__steel_red" file="body__steel_red.obj" inertia="shell"/>
+    <mesh name="body__rubber_black" file="body__rubber_black.obj" inertia="shell"/>
+    <mesh name="body__ink_black" file="body__ink_black.obj" inertia="shell"/>
+    <mesh name="body__steel_zinc" file="body__steel_zinc.obj" inertia="shell"/>
+    <mesh name="drawer_5__steel_red" file="drawer_5__steel_red.obj" inertia="shell"/>
+    <mesh name="drawer_5__steel_grey" file="drawer_5__steel_grey.obj" inertia="shell"/>
+    <mesh name="drawer_5__rubber_black" file="drawer_5__rubber_black.obj" inertia="shell"/>
+    <mesh name="drawer_5__aluminium" file="drawer_5__aluminium.obj" inertia="shell"/>
+    <mesh name="drawer_5_hull6" vertex="-0.3 0.0005 0.235 -0.3 -0.0205 0.235 -0.3 -0.022 0.2335 -0.3 -0.022 0.2285 -0.3 -0.013 0.213 -0.3 -0.011 0.211 -0.3 0.0005 0.209 0.3 0.0005 0.235 0.3 -0.0205 0.235 0.3 -0.022 0.2335 0.3 -0.022 0.2285 0.3 -0.013 0.213 0.3 -0.011 0.211 0.3 0.0005 0.209"/>
+    <mesh name="drawer_4__steel_red" file="drawer_4__steel_red.obj" inertia="shell"/>
+    <mesh name="drawer_4__steel_grey" file="drawer_4__steel_grey.obj" inertia="shell"/>
+    <mesh name="drawer_4__rubber_black" file="drawer_4__rubber_black.obj" inertia="shell"/>
+    <mesh name="drawer_4__aluminium" file="drawer_4__aluminium.obj" inertia="shell"/>
+    <mesh name="drawer_4_hull6" vertex="-0.3 0.0005 0.16 -0.3 -0.0205 0.16 -0.3 -0.022 0.1585 -0.3 -0.022 0.1535 -0.3 -0.013 0.138 -0.3 -0.011 0.136 -0.3 0.0005 0.134 0.3 0.0005 0.16 0.3 -0.0205 0.16 0.3 -0.022 0.1585 0.3 -0.022 0.1535 0.3 -0.013 0.138 0.3 -0.011 0.136 0.3 0.0005 0.134"/>
+    <mesh name="drawer_3__steel_red" file="drawer_3__steel_red.obj" inertia="shell"/>
+    <mesh name="drawer_3__steel_grey" file="drawer_3__steel_grey.obj" inertia="shell"/>
+    <mesh name="drawer_3__rubber_black" file="drawer_3__rubber_black.obj" inertia="shell"/>
+    <mesh name="drawer_3__aluminium" file="drawer_3__aluminium.obj" inertia="shell"/>
+    <mesh name="drawer_3_hull6" vertex="-0.3 0.0005 0.085 -0.3 -0.0205 0.085 -0.3 -0.022 0.0835 -0.3 -0.022 0.0785 -0.3 -0.013 0.063 -0.3 -0.011 0.061 -0.3 0.0005 0.059 0.3 0.0005 0.085 0.3 -0.0205 0.085 0.3 -0.022 0.0835 0.3 -0.022 0.0785 0.3 -0.013 0.063 0.3 -0.011 0.061 0.3 0.0005 0.059"/>
+    <mesh name="drawer_2__steel_red" file="drawer_2__steel_red.obj" inertia="shell"/>
+    <mesh name="drawer_2__steel_grey" file="drawer_2__steel_grey.obj" inertia="shell"/>
+    <mesh name="drawer_2__rubber_black" file="drawer_2__rubber_black.obj" inertia="shell"/>
+    <mesh name="drawer_2__aluminium" file="drawer_2__aluminium.obj" inertia="shell"/>
+    <mesh name="drawer_2_hull6" vertex="-0.3 0.0005 0.085 -0.3 -0.0205 0.085 -0.3 -0.022 0.0835 -0.3 -0.022 0.0785 -0.3 -0.013 0.063 -0.3 -0.011 0.061 -0.3 0.0005 0.059 0.3 0.0005 0.085 0.3 -0.0205 0.085 0.3 -0.022 0.0835 0.3 -0.022 0.0785 0.3 -0.013 0.063 0.3 -0.011 0.061 0.3 0.0005 0.059"/>
+    <mesh name="drawer_1__steel_red" file="drawer_1__steel_red.obj" inertia="shell"/>
+    <mesh name="drawer_1__steel_grey" file="drawer_1__steel_grey.obj" inertia="shell"/>
+    <mesh name="drawer_1__rubber_black" file="drawer_1__rubber_black.obj" inertia="shell"/>
+    <mesh name="drawer_1__aluminium" file="drawer_1__aluminium.obj" inertia="shell"/>
+    <mesh name="drawer_1_hull6" vertex="-0.3 0.0005 0.085 -0.3 -0.0205 0.085 -0.3 -0.022 0.0835 -0.3 -0.022 0.0785 -0.3 -0.013 0.063 -0.3 -0.011 0.061 -0.3 0.0005 0.059 0.3 0.0005 0.085 0.3 -0.0205 0.085 0.3 -0.022 0.0835 0.3 -0.022 0.0785 0.3 -0.013 0.063 0.3 -0.011 0.061 0.3 0.0005 0.059"/>
+    <mesh name="wheel_left_front__rubber_grey" file="wheel_left_front__rubber_grey.obj" inertia="shell"/>
+    <mesh name="wheel_left_front__steel_zinc" file="wheel_left_front__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_front__steel_zinc" file="caster_front__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_front_hull2" vertex="-0.018 -0.023 -0.013 0.044 -0.023 -0.013 0.046 -0.023 -0.08 0.02 -0.023 -0.084 -0.018 -0.02 -0.013 0.044 -0.02 -0.013 0.046 -0.02 -0.08 0.02 -0.02 -0.084"/>
+    <mesh name="caster_front_hull3" vertex="-0.018 0.02 -0.013 0.044 0.02 -0.013 0.046 0.02 -0.08 0.02 0.02 -0.084 -0.018 0.023 -0.013 0.044 0.023 -0.013 0.046 0.023 -0.08 0.02 0.023 -0.084"/>
+    <mesh name="wheel_right_front__rubber_grey" file="wheel_right_front__rubber_grey.obj" inertia="shell"/>
+    <mesh name="wheel_right_front__steel_zinc" file="wheel_right_front__steel_zinc.obj" inertia="shell"/>
+    <mesh name="wheel_left_rear__rubber_grey" file="wheel_left_rear__rubber_grey.obj" inertia="shell"/>
+    <mesh name="wheel_left_rear__steel_zinc" file="wheel_left_rear__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_rear__steel_zinc" file="caster_rear__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_rear_hull2" vertex="-0.018 -0.023 -0.013 0.044 -0.023 -0.013 0.046 -0.023 -0.08 0.02 -0.023 -0.084 -0.018 -0.02 -0.013 0.044 -0.02 -0.013 0.046 -0.02 -0.08 0.02 -0.02 -0.084"/>
+    <mesh name="caster_rear_hull3" vertex="-0.018 0.02 -0.013 0.044 0.02 -0.013 0.046 0.02 -0.08 0.02 0.02 -0.084 -0.018 0.023 -0.013 0.044 0.023 -0.013 0.046 0.023 -0.08 0.02 0.023 -0.084"/>
+    <mesh name="wheel_right_rear__rubber_grey" file="wheel_right_rear__rubber_grey.obj" inertia="shell"/>
+    <mesh name="wheel_right_rear__steel_zinc" file="wheel_right_rear__steel_zinc.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="body" pos="0 0 0">
+      <inertial pos="0.0007604794 0.0357933 0.5211235" mass="29" fullinertia="2.74439 4.163982 2.674096 0.0009672158 -0.0168704 0.03096768"/>
+      <freejoint name="tool_cabinet_5drawer_free"/>
+      <geom mesh="body__steel_red" material="steel_red" class="visual"/>
+      <geom mesh="body__rubber_black" material="rubber_black" class="visual"/>
+      <geom mesh="body__ink_black" material="ink_black" class="visual"/>
+      <geom mesh="body__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom name="body_col0" friction="0.45 0.005 0.0001" type="box" size="0.01 0.23 0.355" pos="-0.33 0 0.485" class="collision"/>
+      <geom name="body_col1" friction="0.45 0.005 0.0001" type="box" size="0.01 0.23 0.355" pos="0.33 0 0.485" class="collision"/>
+      <geom name="body_col2" friction="0.45 0.005 0.0001" type="box" size="0.32 0.005 0.355" pos="0 0.225 0.485" class="collision"/>
+      <geom name="body_col3" friction="0.45 0.005 0.0001" type="box" size="0.32 0.225 0.0065" pos="0 -0.005 0.1365" class="collision"/>
+      <geom name="body_col4" friction="0.45 0.005 0.0001" type="box" size="0.34 0.23 0.01" pos="0 0 0.85" class="collision"/>
+      <geom name="body_col5" friction="0.95 0.005 0.0001" type="box" size="0.315 0.205 0.002" pos="0 0 0.8612" class="collision"/>
+      <geom name="body_col18" friction="0.42 0.005 0.0001" type="capsule" size="0.0125 0.15" pos="0.392 0 0.792" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      <geom name="body_col19" friction="0.42 0.005 0.0001" type="cylinder" size="0.0105 0.026" pos="0.366 -0.15 0.792" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="body_col21" friction="0.42 0.005 0.0001" type="cylinder" size="0.0105 0.026" pos="0.366 0.15 0.792" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="body_col23" friction="0.42 0.005 0.0001" type="box" size="0.045 0.033 0.002" pos="-0.275 -0.165 0.128" class="collision"/>
+      <geom name="body_col24" friction="0.42 0.005 0.0001" type="box" size="0.022 0.0015 0.044" pos="-0.275 -0.1865 0.084" class="collision"/>
+      <geom name="body_col25" friction="0.42 0.005 0.0001" type="box" size="0.022 0.0015 0.044" pos="-0.275 -0.1435 0.084" class="collision"/>
+      <geom name="body_col27" friction="0.42 0.005 0.0001" type="box" size="0.045 0.033 0.002" pos="0.275 -0.165 0.128" class="collision"/>
+      <geom name="body_col28" friction="0.42 0.005 0.0001" type="box" size="0.045 0.033 0.002" pos="-0.275 0.165 0.128" class="collision"/>
+      <geom name="body_col29" friction="0.42 0.005 0.0001" type="box" size="0.022 0.0015 0.044" pos="-0.275 0.1435 0.084" class="collision"/>
+      <geom name="body_col30" friction="0.42 0.005 0.0001" type="box" size="0.022 0.0015 0.044" pos="-0.275 0.1865 0.084" class="collision"/>
+      <geom name="body_col32" friction="0.42 0.005 0.0001" type="box" size="0.045 0.033 0.002" pos="0.275 0.165 0.128" class="collision"/>
+      <body name="drawer_5" pos="0 -0.23 0.146">
+        <inertial pos="-3.433324e-20 0.1373346 0.09651174" mass="4.3" fullinertia="0.1344593 0.2002984 0.2851208 -2.648192e-20 1.803778e-20 0.01020812"/>
+        <joint name="drawer_5_slide" type="slide" axis="0 -1 0" damping="8" frictionloss="3.5" armature="0.05" range="0 0.38"/>
+        <geom mesh="drawer_5__steel_red" material="steel_red" class="visual"/>
+        <geom mesh="drawer_5__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="drawer_5__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="drawer_5__aluminium" material="aluminium" class="visual"/>
+        <geom name="drawer_5_col0" friction="0.45 0.005 0.0001" type="box" size="0.317 0.009 0.12" pos="0 0.009 0.12" class="collision"/>
+        <geom name="drawer_5_col1" friction="0.45 0.005 0.0001" type="box" size="0.3 0.2025 0.0025" pos="0 0.2205 0.01" class="collision"/>
+        <geom name="drawer_5_col2" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.109" pos="-0.2975 0.2205 0.119" class="collision"/>
+        <geom name="drawer_5_col3" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.109" pos="0.2975 0.2205 0.119" class="collision"/>
+        <geom name="drawer_5_col4" friction="0.45 0.005 0.0001" type="box" size="0.3 0.0025 0.109" pos="0 0.4205 0.119" class="collision"/>
+        <geom name="drawer_5_col6" friction="0.45 0.005 0.0001" type="mesh" mesh="drawer_5_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="drawer_4" pos="0 -0.23 0.389">
+        <inertial pos="4.546042e-20 0.142219 0.06197803" mass="3.5" fullinertia="0.09590246 0.147373 0.2246959 3.043955e-20 -1.365773e-20 0.00687009"/>
+        <joint name="drawer_4_slide" type="slide" axis="0 -1 0" damping="8" frictionloss="3.5" armature="0.05" range="0 0.38"/>
+        <geom mesh="drawer_4__steel_red" material="steel_red" class="visual"/>
+        <geom mesh="drawer_4__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="drawer_4__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="drawer_4__aluminium" material="aluminium" class="visual"/>
+        <geom name="drawer_4_col0" friction="0.45 0.005 0.0001" type="box" size="0.317 0.009 0.0825" pos="0 0.009 0.0825" class="collision"/>
+        <geom name="drawer_4_col1" friction="0.45 0.005 0.0001" type="box" size="0.3 0.2025 0.0025" pos="0 0.2205 0.01" class="collision"/>
+        <geom name="drawer_4_col2" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.0715" pos="-0.2975 0.2205 0.0815" class="collision"/>
+        <geom name="drawer_4_col3" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.0715" pos="0.2975 0.2205 0.0815" class="collision"/>
+        <geom name="drawer_4_col4" friction="0.45 0.005 0.0001" type="box" size="0.3 0.0025 0.0715" pos="0 0.4205 0.0815" class="collision"/>
+        <geom name="drawer_4_col6" friction="0.45 0.005 0.0001" type="mesh" mesh="drawer_4_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="drawer_3" pos="0 -0.23 0.557">
+        <inertial pos="0 0.1517874 0.03028896" mass="2.6" fullinertia="0.06186269 0.09737328 0.155819 2.1859e-21 -1.571115e-21 0.003227981"/>
+        <joint name="drawer_3_slide" type="slide" axis="0 -1 0" damping="8" frictionloss="3.5" armature="0.05" range="0 0.38"/>
+        <geom mesh="drawer_3__steel_red" material="steel_red" class="visual"/>
+        <geom mesh="drawer_3__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="drawer_3__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="drawer_3__aluminium" material="aluminium" class="visual"/>
+        <geom name="drawer_3_col0" friction="0.45 0.005 0.0001" type="box" size="0.317 0.009 0.045" pos="0 0.009 0.045" class="collision"/>
+        <geom name="drawer_3_col1" friction="0.45 0.005 0.0001" type="box" size="0.3 0.2025 0.0025" pos="0 0.2205 0.01" class="collision"/>
+        <geom name="drawer_3_col2" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="-0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_3_col3" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_3_col4" friction="0.45 0.005 0.0001" type="box" size="0.3 0.0025 0.034" pos="0 0.4205 0.044" class="collision"/>
+        <geom name="drawer_3_col6" friction="0.45 0.005 0.0001" type="mesh" mesh="drawer_3_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="drawer_2" pos="0 -0.23 0.65">
+        <inertial pos="0 0.1517874 0.03028896" mass="2.6" fullinertia="0.06186269 0.09737328 0.155819 2.1859e-21 -1.571115e-21 0.003227981"/>
+        <joint name="drawer_2_slide" type="slide" axis="0 -1 0" damping="8" frictionloss="3.5" armature="0.05" range="0 0.38"/>
+        <geom mesh="drawer_2__steel_red" material="steel_red" class="visual"/>
+        <geom mesh="drawer_2__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="drawer_2__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="drawer_2__aluminium" material="aluminium" class="visual"/>
+        <geom name="drawer_2_col0" friction="0.45 0.005 0.0001" type="box" size="0.317 0.009 0.045" pos="0 0.009 0.045" class="collision"/>
+        <geom name="drawer_2_col1" friction="0.45 0.005 0.0001" type="box" size="0.3 0.2025 0.0025" pos="0 0.2205 0.01" class="collision"/>
+        <geom name="drawer_2_col2" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="-0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_2_col3" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_2_col4" friction="0.45 0.005 0.0001" type="box" size="0.3 0.0025 0.034" pos="0 0.4205 0.044" class="collision"/>
+        <geom name="drawer_2_col6" friction="0.45 0.005 0.0001" type="mesh" mesh="drawer_2_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="drawer_1" pos="0 -0.23 0.743">
+        <inertial pos="0 0.1517874 0.03028896" mass="2.6" fullinertia="0.06186269 0.09737328 0.155819 2.1859e-21 -1.571115e-21 0.003227981"/>
+        <joint name="drawer_1_slide" type="slide" axis="0 -1 0" damping="8" frictionloss="3.5" armature="0.05" range="0 0.38"/>
+        <geom mesh="drawer_1__steel_red" material="steel_red" class="visual"/>
+        <geom mesh="drawer_1__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="drawer_1__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="drawer_1__aluminium" material="aluminium" class="visual"/>
+        <geom name="drawer_1_col0" friction="0.45 0.005 0.0001" type="box" size="0.317 0.009 0.045" pos="0 0.009 0.045" class="collision"/>
+        <geom name="drawer_1_col1" friction="0.45 0.005 0.0001" type="box" size="0.3 0.2025 0.0025" pos="0 0.2205 0.01" class="collision"/>
+        <geom name="drawer_1_col2" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="-0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_1_col3" friction="0.45 0.005 0.0001" type="box" size="0.0025 0.2025 0.034" pos="0.2975 0.2205 0.044" class="collision"/>
+        <geom name="drawer_1_col4" friction="0.45 0.005 0.0001" type="box" size="0.3 0.0025 0.034" pos="0 0.4205 0.044" class="collision"/>
+        <geom name="drawer_1_col6" friction="0.45 0.005 0.0001" type="mesh" mesh="drawer_1_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="wheel_left_front" pos="-0.275 -0.165 0.0508">
+        <inertial pos="0 0 0" mass="0.38" fullinertia="0.0002215407 0.0003850327 0.0002215407 0 0 -1.0011e-20"/>
+        <joint name="wheel_left_front_roll" type="hinge" axis="0 1 0" damping="0.002" frictionloss="0.004" armature="0" limited="false"/>
+        <geom mesh="wheel_left_front__rubber_grey" material="rubber_grey" class="visual"/>
+        <geom mesh="wheel_left_front__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="wheel_left_front_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.0508 0.015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="caster_front" pos="0.275 -0.165 0.126">
+        <inertial pos="0.01135224 0 -0.02474494" mass="0.42" fullinertia="0.000372681 0.0003958976 0.0002480859 0 0.0001139635 4.265059e-22"/>
+        <joint name="caster_front_swivel" type="hinge" axis="0 0 1" damping="0.01" frictionloss="0.02" armature="0" limited="false"/>
+        <geom mesh="caster_front__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="caster_front_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.026 0.006" pos="0 0 -0.006" class="collision"/>
+        <geom name="caster_front_col1" friction="0.42 0.005 0.0001" type="box" size="0.032 0.023 0.0015" pos="0.012 0 -0.0135" class="collision"/>
+        <geom name="caster_front_col2" friction="0.42 0.005 0.0001" type="mesh" mesh="caster_front_hull2" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="caster_front_col3" friction="0.42 0.005 0.0001" type="mesh" mesh="caster_front_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <body name="wheel_right_front" pos="0.032 0 -0.0752">
+          <inertial pos="0 0 0" mass="0.38" fullinertia="0.0002215407 0.0003850327 0.0002215407 0 0 -1.0011e-20"/>
+          <joint name="wheel_right_front_roll" type="hinge" axis="0 1 0" damping="0.002" frictionloss="0.004" armature="0" limited="false"/>
+          <geom mesh="wheel_right_front__rubber_grey" material="rubber_grey" class="visual"/>
+          <geom mesh="wheel_right_front__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="wheel_right_front_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.0508 0.015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="wheel_left_rear" pos="-0.275 0.165 0.0508">
+        <inertial pos="0 0 0" mass="0.38" fullinertia="0.0002215407 0.0003850327 0.0002215407 0 0 -1.0011e-20"/>
+        <joint name="wheel_left_rear_roll" type="hinge" axis="0 1 0" damping="0.002" frictionloss="0.004" armature="0" limited="false"/>
+        <geom mesh="wheel_left_rear__rubber_grey" material="rubber_grey" class="visual"/>
+        <geom mesh="wheel_left_rear__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="wheel_left_rear_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.0508 0.015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="caster_rear" pos="0.275 0.165 0.126">
+        <inertial pos="0.01135224 0 -0.02474494" mass="0.42" fullinertia="0.000372681 0.0003958976 0.0002480859 0 0.0001139635 4.265059e-22"/>
+        <joint name="caster_rear_swivel" type="hinge" axis="0 0 1" damping="0.01" frictionloss="0.02" armature="0" limited="false"/>
+        <geom mesh="caster_rear__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="caster_rear_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.026 0.006" pos="0 0 -0.006" class="collision"/>
+        <geom name="caster_rear_col1" friction="0.42 0.005 0.0001" type="box" size="0.032 0.023 0.0015" pos="0.012 0 -0.0135" class="collision"/>
+        <geom name="caster_rear_col2" friction="0.42 0.005 0.0001" type="mesh" mesh="caster_rear_hull2" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="caster_rear_col3" friction="0.42 0.005 0.0001" type="mesh" mesh="caster_rear_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <body name="wheel_right_rear" pos="0.032 0 -0.0752">
+          <inertial pos="0 0 0" mass="0.38" fullinertia="0.0002215407 0.0003850327 0.0002215407 0 0 -1.0011e-20"/>
+          <joint name="wheel_right_rear_roll" type="hinge" axis="0 1 0" damping="0.002" frictionloss="0.004" armature="0" limited="false"/>
+          <geom mesh="wheel_right_rear__rubber_grey" material="rubber_grey" class="visual"/>
+          <geom mesh="wheel_right_rear__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="wheel_right_rear_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.0508 0.015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

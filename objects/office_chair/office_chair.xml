@@ -1,0 +1,147 @@
+<mujoco model="office_chair">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="chrome" specular="0.5" shininess="0.9" metallic="1" roughness="0.1" rgba="0.8745098 0.8862745 0.8941176 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="steel_dark" specular="0.5" shininess="0.54" metallic="0.35" roughness="0.46" rgba="0.1686275 0.1803922 0.2 1"/>
+    <material name="fabric_dark" specular="0.1" shininess="0.05" metallic="0" roughness="0.95" rgba="0.1490196 0.1607843 0.1803922 1"/>
+    <mesh name="base__plastic_black" file="base__plastic_black.obj" inertia="shell"/>
+    <mesh name="base__chrome" file="base__chrome.obj" inertia="shell"/>
+    <mesh name="caster_1__steel_zinc" file="caster_1__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_1__plastic_black" file="caster_1__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_1__rubber_black" file="wheel_1__rubber_black.obj" inertia="shell"/>
+    <mesh name="caster_2__steel_zinc" file="caster_2__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_2__plastic_black" file="caster_2__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_2__rubber_black" file="wheel_2__rubber_black.obj" inertia="shell"/>
+    <mesh name="caster_3__steel_zinc" file="caster_3__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_3__plastic_black" file="caster_3__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_3__rubber_black" file="wheel_3__rubber_black.obj" inertia="shell"/>
+    <mesh name="caster_4__steel_zinc" file="caster_4__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_4__plastic_black" file="caster_4__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_4__rubber_black" file="wheel_4__rubber_black.obj" inertia="shell"/>
+    <mesh name="caster_5__steel_zinc" file="caster_5__steel_zinc.obj" inertia="shell"/>
+    <mesh name="caster_5__plastic_black" file="caster_5__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_5__rubber_black" file="wheel_5__rubber_black.obj" inertia="shell"/>
+    <mesh name="seat__steel_dark" file="seat__steel_dark.obj" inertia="shell"/>
+    <mesh name="seat__fabric_dark" file="seat__fabric_dark.obj" inertia="shell"/>
+    <mesh name="seat__plastic_black" file="seat__plastic_black.obj" inertia="shell"/>
+    <mesh name="backrest__plastic_black" file="backrest__plastic_black.obj" inertia="shell"/>
+    <mesh name="backrest__fabric_dark" file="backrest__fabric_dark.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <inertial pos="-5.65648e-18 -5.939304e-18 0.1620846" mass="3.4" fullinertia="0.07328416 0.07328416 0.07152052 2.043403e-18 -1.202002e-18 -2.013353e-18"/>
+      <freejoint name="office_chair_free"/>
+      <geom mesh="base__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="base__chrome" material="chrome" class="visual"/>
+      <geom name="base_col0" friction="0.4 0.005 0.0001" type="cylinder" size="0.034 0.03" pos="0 0 0.098" class="collision"/>
+      <geom name="base_col1" friction="0.4 0.005 0.0001" type="cylinder" size="0.025 0.1" pos="0 0 0.218" class="collision"/>
+      <geom name="base_col2" friction="0.36 0.005 0.0001" type="cylinder" size="0.014 0.06" pos="0 0 0.348" class="collision"/>
+      <geom name="base_col3" friction="0.4 0.005 0.0001" type="box" size="0.135 0.02 0.013" pos="9.797174e-18 0.16 0.094" quat="0.7071068 0 0 0.7071068" class="collision"/>
+      <geom name="base_col4" friction="0.4 0.005 0.0001" type="cylinder" size="0.016 0.015" pos="1.787984e-17 0.292 0.09" class="collision"/>
+      <geom name="base_col5" friction="0.4 0.005 0.0001" type="box" size="0.135 0.02 0.013" pos="-0.152169 0.04944272 0.094" quat="0.1564345 0 0 0.9876883" class="collision"/>
+      <geom name="base_col6" friction="0.4 0.005 0.0001" type="cylinder" size="0.016 0.015" pos="-0.2777085 0.09023296 0.09" class="collision"/>
+      <geom name="base_col7" friction="0.4 0.005 0.0001" type="box" size="0.135 0.02 0.013" pos="-0.09404564 -0.1294427 0.094" quat="0.4539905 0 0 -0.8910065" class="collision"/>
+      <geom name="base_col8" friction="0.4 0.005 0.0001" type="cylinder" size="0.016 0.015" pos="-0.1716333 -0.236233 0.09" class="collision"/>
+      <geom name="base_col9" friction="0.4 0.005 0.0001" type="box" size="0.135 0.02 0.013" pos="0.09404564 -0.1294427 0.094" quat="0.8910065 0 0 -0.4539905" class="collision"/>
+      <geom name="base_col10" friction="0.4 0.005 0.0001" type="cylinder" size="0.016 0.015" pos="0.1716333 -0.236233 0.09" class="collision"/>
+      <geom name="base_col11" friction="0.4 0.005 0.0001" type="box" size="0.135 0.02 0.013" pos="0.152169 0.04944272 0.094" quat="0.9876883 0 0 0.1564345" class="collision"/>
+      <geom name="base_col12" friction="0.4 0.005 0.0001" type="cylinder" size="0.016 0.015" pos="0.2777085 0.09023296 0.09" class="collision"/>
+      <body name="caster_1" pos="1.787984e-17 0.292 0.072">
+        <inertial pos="0.007364627 0 -0.0145209" mass="0.09" fullinertia="1.456881e-05 2.351187e-05 1.072449e-05 0 6.282906e-06 0"/>
+        <joint name="caster_1_swivel" type="hinge" axis="0 0 1" damping="0.004" frictionloss="0.008" armature="0.0002" limited="false"/>
+        <geom mesh="caster_1__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="caster_1__plastic_black" material="plastic_black" class="visual"/>
+        <body name="wheel_1" pos="0.028 0 -0.0445">
+          <inertial pos="0 0 0" mass="0.1" fullinertia="4.233958e-05 3.78125e-05 4.233958e-05 0 0 -1.010206e-21"/>
+          <joint name="wheel_1_roll" type="hinge" axis="0 1 0" damping="0.0008" frictionloss="0.0015" armature="0" limited="false"/>
+          <geom mesh="wheel_1__rubber_black" material="rubber_black" class="visual"/>
+          <geom name="wheel_1_col0" friction="0.95 0.005 0.0001" type="capsule" size="0.0275 0.0015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="caster_2" pos="-0.2777085 0.09023296 0.072">
+        <inertial pos="0.007364627 0 -0.0145209" mass="0.09" fullinertia="1.456881e-05 2.351187e-05 1.072449e-05 0 6.282906e-06 0"/>
+        <joint name="caster_2_swivel" type="hinge" axis="0 0 1" damping="0.004" frictionloss="0.008" armature="0.0002" limited="false"/>
+        <geom mesh="caster_2__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="caster_2__plastic_black" material="plastic_black" class="visual"/>
+        <body name="wheel_2" pos="0.028 0 -0.0445">
+          <inertial pos="0 0 0" mass="0.1" fullinertia="4.233958e-05 3.78125e-05 4.233958e-05 0 0 -1.010206e-21"/>
+          <joint name="wheel_2_roll" type="hinge" axis="0 1 0" damping="0.0008" frictionloss="0.0015" armature="0" limited="false"/>
+          <geom mesh="wheel_2__rubber_black" material="rubber_black" class="visual"/>
+          <geom name="wheel_2_col0" friction="0.95 0.005 0.0001" type="capsule" size="0.0275 0.0015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="caster_3" pos="-0.1716333 -0.236233 0.072">
+        <inertial pos="0.007364627 0 -0.0145209" mass="0.09" fullinertia="1.456881e-05 2.351187e-05 1.072449e-05 0 6.282906e-06 0"/>
+        <joint name="caster_3_swivel" type="hinge" axis="0 0 1" damping="0.004" frictionloss="0.008" armature="0.0002" limited="false"/>
+        <geom mesh="caster_3__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="caster_3__plastic_black" material="plastic_black" class="visual"/>
+        <body name="wheel_3" pos="0.028 0 -0.0445">
+          <inertial pos="0 0 0" mass="0.1" fullinertia="4.233958e-05 3.78125e-05 4.233958e-05 0 0 -1.010206e-21"/>
+          <joint name="wheel_3_roll" type="hinge" axis="0 1 0" damping="0.0008" frictionloss="0.0015" armature="0" limited="false"/>
+          <geom mesh="wheel_3__rubber_black" material="rubber_black" class="visual"/>
+          <geom name="wheel_3_col0" friction="0.95 0.005 0.0001" type="capsule" size="0.0275 0.0015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="caster_4" pos="0.1716333 -0.236233 0.072">
+        <inertial pos="0.007364627 0 -0.0145209" mass="0.09" fullinertia="1.456881e-05 2.351187e-05 1.072449e-05 0 6.282906e-06 0"/>
+        <joint name="caster_4_swivel" type="hinge" axis="0 0 1" damping="0.004" frictionloss="0.008" armature="0.0002" limited="false"/>
+        <geom mesh="caster_4__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="caster_4__plastic_black" material="plastic_black" class="visual"/>
+        <body name="wheel_4" pos="0.028 0 -0.0445">
+          <inertial pos="0 0 0" mass="0.1" fullinertia="4.233958e-05 3.78125e-05 4.233958e-05 0 0 -1.010206e-21"/>
+          <joint name="wheel_4_roll" type="hinge" axis="0 1 0" damping="0.0008" frictionloss="0.0015" armature="0" limited="false"/>
+          <geom mesh="wheel_4__rubber_black" material="rubber_black" class="visual"/>
+          <geom name="wheel_4_col0" friction="0.95 0.005 0.0001" type="capsule" size="0.0275 0.0015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="caster_5" pos="0.2777085 0.09023296 0.072">
+        <inertial pos="0.007364627 0 -0.0145209" mass="0.09" fullinertia="1.456881e-05 2.351187e-05 1.072449e-05 0 6.282906e-06 0"/>
+        <joint name="caster_5_swivel" type="hinge" axis="0 0 1" damping="0.004" frictionloss="0.008" armature="0.0002" limited="false"/>
+        <geom mesh="caster_5__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="caster_5__plastic_black" material="plastic_black" class="visual"/>
+        <body name="wheel_5" pos="0.028 0 -0.0445">
+          <inertial pos="0 0 0" mass="0.1" fullinertia="4.233958e-05 3.78125e-05 4.233958e-05 0 0 -1.010206e-21"/>
+          <joint name="wheel_5_roll" type="hinge" axis="0 1 0" damping="0.0008" frictionloss="0.0015" armature="0" limited="false"/>
+          <geom mesh="wheel_5__rubber_black" material="rubber_black" class="visual"/>
+          <geom name="wheel_5_col0" friction="0.95 0.005 0.0001" type="capsule" size="0.0275 0.0015" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        </body>
+      </body>
+      <body name="seat" pos="0 0 0.408">
+        <inertial pos="1.119176e-18 0.00483871 0.071" mass="6.6" fullinertia="0.1167693 0.2185736 0.2410433 1.154151e-19 2.308301e-19 -0.002580387"/>
+        <joint name="seat_swivel" type="hinge" axis="0 0 1" damping="0.1" frictionloss="0.35" armature="0.01" limited="false"/>
+        <geom mesh="seat__steel_dark" material="steel_dark" class="visual"/>
+        <geom mesh="seat__fabric_dark" material="fabric_dark" class="visual"/>
+        <geom mesh="seat__plastic_black" material="plastic_black" class="visual"/>
+        <geom name="seat_col0" friction="0.45 0.005 0.0001" type="box" size="0.11 0.1 0.015" pos="0 0 0.004" class="collision"/>
+        <geom name="seat_col1" friction="0.65 0.005 0.0001" type="box" size="0.245 0.235 0.037" pos="0 0 0.056" class="collision"/>
+        <geom name="seat_col2" friction="0.4 0.005 0.0001" type="box" size="0.015 0.025 0.12" pos="-0.262 0.03 0.15" class="collision"/>
+        <geom name="seat_col3" friction="0.4 0.005 0.0001" type="box" size="0.03 0.13 0.013" pos="-0.262 0.01 0.283" class="collision"/>
+        <geom name="seat_col4" friction="0.4 0.005 0.0001" type="box" size="0.04 0.023 0.007" pos="-0.235 0.03 0.026" class="collision"/>
+        <geom name="seat_col5" friction="0.4 0.005 0.0001" type="box" size="0.015 0.025 0.12" pos="0.262 0.03 0.15" class="collision"/>
+        <geom name="seat_col6" friction="0.4 0.005 0.0001" type="box" size="0.03 0.13 0.013" pos="0.262 0.01 0.283" class="collision"/>
+        <geom name="seat_col7" friction="0.4 0.005 0.0001" type="box" size="0.04 0.023 0.007" pos="0.235 0.03 0.026" class="collision"/>
+        <body name="backrest" pos="0 0.205 0.06">
+          <inertial pos="0 0.06257143 0.3471429" mass="3" fullinertia="0.1162535 0.1534166 0.03941909 0 0 -0.002747755"/>
+          <joint name="backrest_tilt" type="hinge" axis="-1 0 0" damping="2.5" frictionloss="0.5" armature="0.01" range="0 0.3490659" stiffness="45" springref="-0.3"/>
+          <geom mesh="backrest__plastic_black" material="plastic_black" class="visual"/>
+          <geom mesh="backrest__fabric_dark" material="fabric_dark" class="visual"/>
+          <geom name="backrest_col0" friction="0.4 0.005 0.0001" type="box" size="0.035 0.013 0.13" pos="0 0.05 0.08" class="collision"/>
+          <geom name="backrest_col1" friction="0.65 0.005 0.0001" type="box" size="0.22 0.035 0.26" pos="0 0.066 0.42" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,2360 @@
+{
+ "simulator": "Isaac Sim 5.1.0.rc.19.5, PhysX",
+ "results": {
+  "tool_cabinet_5drawer": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 11.0,
+    "unit": "joints",
+    "need": "11",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide moves through its range",
+    "value": 99.9999,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide comes back",
+    "value": 0.0006,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide moves through its range",
+    "value": 99.9999,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide comes back",
+    "value": 0.0009,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide moves through its range",
+    "value": 99.9999,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide comes back",
+    "value": 0.0016,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide moves through its range",
+    "value": 99.9997,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide comes back",
+    "value": 0.0027,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide moves through its range",
+    "value": 99.9998,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide comes back",
+    "value": 0.0035,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "door_lever_36x80": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lever_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_turn moves latch_slide",
+    "value": 99.9498,
+    "unit": "% of its range",
+    "need": "95 to 105",
+    "ok": true
+   },
+   {
+    "test": "holds shut under a 60 N pull, lever at rest",
+    "value": 0.1548,
+    "unit": "deg open",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "lever pulls the bolt in",
+    "value": 12.4937,
+    "unit": "mm",
+    "need": "> 11.5",
+    "ok": true
+   },
+   {
+    "test": "then the door opens",
+    "value": 100.0,
+    "unit": "deg open",
+    "need": "> 60",
+    "ok": true
+   }
+  ],
+  "microwave_countertop": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 5.0,
+    "unit": "joints",
+    "need": "5",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "button_start_press moves through its range",
+    "value": 99.9989,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "button_start_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "control_panel_estop": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 6.0,
+    "unit": "joints",
+    "need": "6",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "estop_press moves through its range",
+    "value": 99.999,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "estop_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "button_start_press moves through its range",
+    "value": 99.9995,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "button_start_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press moves through its range",
+    "value": 99.9996,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "selector_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "selector_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "latch_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "latch_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "parcel_box_12x9x6": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "flap_front_fold moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "flap_back_fold moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "flap_left_fold moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "flap_right_fold moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   }
+  ],
+  "kitchen_base_cabinet": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "refrigerator_top_freezer": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge comes back",
+    "value": 0.0022,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge comes back",
+    "value": 0.0003,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "dishwasher_24in": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "washer_front_load": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 5.0,
+    "unit": "joints",
+    "need": "5",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 0.0003,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide comes back",
+    "value": 0.0002,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "button_start_press moves through its range",
+    "value": 99.9983,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "button_start_press comes back",
+    "value": 0.0004,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "toaster_2slice": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lever_slide moves through its range",
+    "value": 99.9995,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lever_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press moves through its range",
+    "value": 99.9993,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "pedal_bin_30l": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "pedal_press moves through its range",
+    "value": 99.9967,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "pedal_press comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "pedal_press moves lid_hinge",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "95 to 105",
+    "ok": true
+   }
+  ],
+  "tote_attached_lid": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "kitchen_tap": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_lift moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lever_lift comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "valve_station": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lever_turn moves through its range",
+    "value": 99.3749,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lever_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn moves stem_rise",
+    "value": 99.9999,
+    "unit": "% of its range",
+    "need": "95 to 105",
+    "ok": true
+   }
+  ],
+  "toolbox_19in": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "handle_fold moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "handle_fold comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "oven_range_30in": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 7.0,
+    "unit": "joints",
+    "need": "7",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "rack_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "rack_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "laptop_14in": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 1.0,
+    "unit": "joints",
+    "need": "1",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "office_chair": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 12.0,
+    "unit": "joints",
+    "need": "12",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "breaker_panel": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 14.0,
+    "unit": "joints",
+    "need": "14",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "main_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "main_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "exit_door_push_bar": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "door_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 0.044,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press moves through its range",
+    "value": 99.9987,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press moves latch_slide",
+    "value": 99.9544,
+    "unit": "% of its range",
+    "need": "95 to 105",
+    "ok": true
+   }
+  ],
+  "bench_vise": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "screw_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_turn moves jaw_slide",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "95 to 105",
+    "ok": true
+   }
+  ],
+  "wheelie_bin_120l": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "electric_kettle": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "switch_flip moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "switch_flip comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "parts_rack_9bin": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 9.0,
+    "unit": "joints",
+    "need": "9",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide moves through its range",
+    "value": 99.9999,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide comes back",
+    "value": 0.0001,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "sliding_window": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sash_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "sash_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "latch_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "latch_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "outlet_duplex_5_15": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 11.0,
+    "unit": "joints",
+    "need": "11",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn comes back",
+    "value": -0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "plug_nema_5_15": [
+   {
+    "test": "mass",
+    "value": 0.052,
+    "unit": "kg",
+    "need": "0.052",
+    "ok": true
+   },
+   {
+    "test": "comes to rest after a 2 cm drop",
+    "value": 0.0,
+    "unit": "mm drift in 2 s",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "receptacle_5_15_loose": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 16.0,
+    "unit": "joints",
+    "need": "16",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring moves through its range",
+    "value": 99.8882,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring moves through its range",
+    "value": 99.8881,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring moves through its range",
+    "value": 99.8881,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "a turned screw backs out 0.79 mm per turn",
+    "value": 0.7938,
+    "unit": "mm per turn",
+    "need": "0.794, within 0.03",
+    "ok": true
+   },
+   {
+    "test": "a side tab holds at 0.10 N m",
+    "value": 0.0,
+    "unit": "mm moved",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "it snaps off at 0.20 N m and falls away",
+    "value": 1348.0387,
+    "unit": "mm away after 0.5 s",
+    "need": "5 to 5000",
+    "ok": true
+   }
+  ],
+  "driver_bit_cross": [
+   {
+    "test": "mass",
+    "value": 0.021,
+    "unit": "kg",
+    "need": "0.021",
+    "ok": true
+   },
+   {
+    "test": "comes to rest after a 2 cm drop",
+    "value": 0.0,
+    "unit": "mm drift in 2 s",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "battery_cell_4680": [
+   {
+    "test": "mass",
+    "value": 0.355,
+    "unit": "kg",
+    "need": "0.355",
+    "ok": true
+   },
+   {
+    "test": "comes to rest after a 2 cm drop",
+    "value": 0.0,
+    "unit": "mm drift in 2 s",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "cell_tray_20": [
+   {
+    "test": "mass",
+    "value": 0.62,
+    "unit": "kg",
+    "need": "0.62",
+    "ok": true
+   },
+   {
+    "test": "comes to rest after a 2 cm drop",
+    "value": 0.0,
+    "unit": "mm drift in 2 s",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "window_double_hung_36x60": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "stays still for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "base drift",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lock_turn moves through its range",
+    "value": 100.0,
+    "unit": "%",
+    "need": "97 to 105",
+    "ok": true
+   },
+   {
+    "test": "lock_turn comes back",
+    "value": 0.0,
+    "unit": "% left",
+    "need": "< 4",
+    "ok": true
+   }
+  ]
+ },
+ "passed": 327,
+ "total": 327
+}

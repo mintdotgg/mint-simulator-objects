@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="wheelie_bin_120l">
+  <material name="bin_green">
+    <color rgba="0.172549 0.3529412 0.2196078 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="bin">
+    <inertial>
+      <origin xyz="-3.771138e-18 0.04561685 0.4413083" rpy="0 0 0"/>
+      <mass value="8.2"/>
+      <inertia ixx="1.024257" ixy="3.332259e-18" ixz="2.52344e-17" iyy="0.9882498" iyz="-0.006094368" izz="0.4783827"/>
+    </inertial>
+    <visual name="bin__bin_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin__bin_green.obj"/>
+      </geometry>
+      <material name="bin_green"/>
+    </visual>
+    <visual name="bin__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="bin__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="bin_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_hull0.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col2">
+      <origin xyz="-0.244 0.01 0.862" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.016 0.53 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col3">
+      <origin xyz="0 -0.246 0.862" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.5 0.016 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col4">
+      <origin xyz="-0.15 0.29 0.84" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.036 0.05 0.06"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col5">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_hull5.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col6">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_hull6.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col7">
+      <origin xyz="0.244 0.01 0.862" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.016 0.53 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col8">
+      <origin xyz="0 0.266 0.862" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.5 0.016 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col9">
+      <origin xyz="0.15 0.29 0.84" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.036 0.05 0.06"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col10">
+      <origin xyz="0 0.02 0.049" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.378 0.348 0.008"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col11">
+      <origin xyz="0 -0.125 0.0225" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.24 0.04 0.045"/>
+      </geometry>
+    </collision>
+    <collision name="bin_col12">
+      <origin xyz="0 0.312 0.85" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.013" length="0.42"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="lid">
+    <inertial>
+      <origin xyz="0 -0.3116786 0.01650974" rpy="0 0 0"/>
+      <mass value="1.25"/>
+      <inertia ixx="0.04271313" ixy="0" ixz="0" iyy="0.03192139" iyz="-8.538434e-05" izz="0.07458072"/>
+    </inertial>
+    <visual name="lid__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <collision name="lid_col0">
+      <origin xyz="0 -0.299 0.018" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.524 0.59 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="lid_col1">
+      <origin xyz="-0.259 -0.299 0.008" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.59 0.026"/>
+      </geometry>
+    </collision>
+    <collision name="lid_col2">
+      <origin xyz="0.259 -0.299 0.008" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.59 0.026"/>
+      </geometry>
+    </collision>
+    <collision name="lid_col3">
+      <origin xyz="0 -0.591 0.008" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.524 0.006 0.026"/>
+      </geometry>
+    </collision>
+    <collision name="lid_col4">
+      <origin xyz="0 -0.606 0.014" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.18 0.03 0.012"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lid_hinge" type="revolute">
+    <parent link="bin"/>
+    <child link="lid"/>
+    <origin xyz="0 0.312 0.874" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="20" velocity="8" lower="0" upper="4.572763"/>
+    <dynamics damping="0.12" friction="0.06"/>
+  </joint>
+  <link name="wheel_left">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.75"/>
+      <inertia ixx="0.003501609" ixy="0" ixz="9.96452e-20" iyy="0.001874279" iyz="0" izz="0.001874279"/>
+    </inertial>
+    <visual name="wheel_left__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="wheel_left__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_left__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="wheel_left_col0">
+      <origin xyz="0 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.1" length="0.044"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_left_roll" type="continuous">
+    <parent link="bin"/>
+    <child link="wheel_left"/>
+    <origin xyz="-0.226 0.196 0.1" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.004" friction="0.012"/>
+  </joint>
+  <link name="wheel_right">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.75"/>
+      <inertia ixx="0.003501609" ixy="0" ixz="9.96452e-20" iyy="0.001874279" iyz="0" izz="0.001874279"/>
+    </inertial>
+    <visual name="wheel_right__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="wheel_right__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wheel_right__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="wheel_right_col0">
+      <origin xyz="0 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.1" length="0.044"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_right_roll" type="continuous">
+    <parent link="bin"/>
+    <child link="wheel_right"/>
+    <origin xyz="0.226 0.196 0.1" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="20" velocity="30"/>
+    <dynamics damping="0.004" friction="0.012"/>
+  </joint>
+</robot>

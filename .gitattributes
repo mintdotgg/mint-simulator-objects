@@ -1,0 +1,4 @@
+*.obj -diff linguist-vendored
+*.usdc binary
+*.glb binary
+*.stl binary

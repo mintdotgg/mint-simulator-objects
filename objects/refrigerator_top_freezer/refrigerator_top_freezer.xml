@@ -1,0 +1,113 @@
+<mujoco model="refrigerator_top_freezer">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_grey" specular="0.5" shininess="0.52" metallic="0.1" roughness="0.48" rgba="0.7882353 0.8 0.8078431 1"/>
+    <material name="plastic_white" specular="0.5" shininess="0.66" metallic="0" roughness="0.34" rgba="0.9333333 0.9411765 0.945098 1"/>
+    <material name="glass_clear" specular="0.5" shininess="0.95" metallic="0" roughness="0.05" rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <material name="rubber_grey" specular="0.1" shininess="0.18" metallic="0" roughness="0.82" rgba="0.2941176 0.3098039 0.3254902 1"/>
+    <mesh name="body__steel_grey" file="body__steel_grey.obj" inertia="shell"/>
+    <mesh name="body__plastic_white" file="body__plastic_white.obj" inertia="shell"/>
+    <mesh name="body__glass_clear" file="body__glass_clear.obj" inertia="shell"/>
+    <mesh name="body__ink_white" file="body__ink_white.obj" inertia="shell"/>
+    <mesh name="body__plastic_black" file="body__plastic_black.obj" inertia="shell"/>
+    <mesh name="body__rubber_black" file="body__rubber_black.obj" inertia="shell"/>
+    <mesh name="door_fridge__stainless" file="door_fridge__stainless.obj" inertia="shell"/>
+    <mesh name="door_fridge__plastic_white" file="door_fridge__plastic_white.obj" inertia="shell"/>
+    <mesh name="door_fridge__rubber_grey" file="door_fridge__rubber_grey.obj" inertia="shell"/>
+    <mesh name="door_freezer__stainless" file="door_freezer__stainless.obj" inertia="shell"/>
+    <mesh name="door_freezer__plastic_white" file="door_freezer__plastic_white.obj" inertia="shell"/>
+    <mesh name="door_freezer__rubber_grey" file="door_freezer__rubber_grey.obj" inertia="shell"/>
+    <mesh name="crisper__glass_clear" file="crisper__glass_clear.obj" inertia="shell"/>
+    <mesh name="crisper__plastic_white" file="crisper__plastic_white.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="body" pos="0 0 0">
+      <inertial pos="0 0.09734083 0.8116586" mass="56" fullinertia="20.15313 21.76591 6.448322 0 0 -0.2104648"/>
+      <freejoint name="refrigerator_top_freezer_free"/>
+      <geom mesh="body__steel_grey" material="steel_grey" class="visual"/>
+      <geom mesh="body__plastic_white" material="plastic_white" class="visual"/>
+      <geom mesh="body__glass_clear" material="glass_clear" class="visual"/>
+      <geom mesh="body__ink_white" material="ink_white" class="visual"/>
+      <geom mesh="body__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="body__rubber_black" material="rubber_black" class="visual"/>
+      <geom name="body_col0" friction="0.45 0.005 0.0001" type="box" size="0.0225 0.325 0.823" pos="-0.333 0.03 0.853" class="collision"/>
+      <geom name="body_col1" friction="0.45 0.005 0.0001" type="box" size="0.0225 0.325 0.823" pos="0.333 0.03 0.853" class="collision"/>
+      <geom name="body_col2" friction="0.45 0.005 0.0001" type="box" size="0.3105 0.325 0.0375" pos="0 0.03 0.0675" class="collision"/>
+      <geom name="body_col3" friction="0.45 0.005 0.0001" type="box" size="0.3105 0.325 0.0225" pos="0 0.03 1.6535" class="collision"/>
+      <geom name="body_col4" friction="0.45 0.005 0.0001" type="box" size="0.3105 0.0225 0.763" pos="0 0.3325 0.868" class="collision"/>
+      <geom name="body_col5" friction="0.4 0.005 0.0001" type="box" size="0.3105 0.3025 0.025" pos="0 0.0075 1.185" class="collision"/>
+      <geom name="body_col12" friction="0.35 0.005 0.0001" type="box" size="0.3075 0.215 0.003" pos="0 0.055 0.39" class="collision"/>
+      <geom name="body_col14" friction="0.35 0.005 0.0001" type="box" size="0.3075 0.215 0.003" pos="0 0.055 0.64" class="collision"/>
+      <geom name="body_col16" friction="0.35 0.005 0.0001" type="box" size="0.3075 0.215 0.003" pos="0 0.055 0.89" class="collision"/>
+      <geom name="body_col18" friction="0.4 0.005 0.0001" type="box" size="0.3075 0.2 0.0025" pos="0 0.055 1.4" class="collision"/>
+      <geom name="body_col21" friction="0.95 0.005 0.0001" type="cylinder" size="0.022 0.015" pos="-0.29 -0.245 0.015" class="collision"/>
+      <geom name="body_col22" friction="0.95 0.005 0.0001" type="cylinder" size="0.022 0.015" pos="-0.29 0.305 0.015" class="collision"/>
+      <geom name="body_col23" friction="0.95 0.005 0.0001" type="cylinder" size="0.022 0.015" pos="0.29 -0.245 0.015" class="collision"/>
+      <geom name="body_col24" friction="0.95 0.005 0.0001" type="cylinder" size="0.022 0.015" pos="0.29 0.305 0.015" class="collision"/>
+      <body name="door_fridge" pos="0.3535 -0.301 0.095">
+        <inertial pos="-0.3536047 -0.02860786 0.5423787" mass="10.5" fullinertia="1.032061 1.466447 0.4410775 -7.354594e-05 0.0003492153 0.0002892919"/>
+        <joint name="door_fridge_hinge" type="hinge" axis="0 0 1" damping="1.6" frictionloss="0.9" armature="0.01" range="0 2.181662"/>
+        <geom mesh="door_fridge__stainless" material="stainless" class="visual"/>
+        <geom mesh="door_fridge__plastic_white" material="plastic_white" class="visual"/>
+        <geom mesh="door_fridge__rubber_grey" material="rubber_grey" class="visual"/>
+        <geom name="door_fridge_col0" friction="0.42 0.005 0.0001" type="box" size="0.3535 0.029 0.5425" pos="-0.3535 -0.029 0.5425" class="collision"/>
+        <geom name="door_fridge_col3" friction="0.4 0.005 0.0001" type="box" size="0.27 0.045 0.002" pos="-0.3535 0.051 0.15" class="collision"/>
+        <geom name="door_fridge_col4" friction="0.4 0.005 0.0001" type="box" size="0.27 0.0015 0.035" pos="-0.3535 0.0945 0.185" class="collision"/>
+        <geom name="door_fridge_col5" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.622 0.051 0.185" class="collision"/>
+        <geom name="door_fridge_col6" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.085 0.051 0.185" class="collision"/>
+        <geom name="door_fridge_col7" friction="0.4 0.005 0.0001" type="box" size="0.27 0.045 0.002" pos="-0.3535 0.051 0.47" class="collision"/>
+        <geom name="door_fridge_col8" friction="0.4 0.005 0.0001" type="box" size="0.27 0.0015 0.035" pos="-0.3535 0.0945 0.505" class="collision"/>
+        <geom name="door_fridge_col9" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.622 0.051 0.505" class="collision"/>
+        <geom name="door_fridge_col10" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.085 0.051 0.505" class="collision"/>
+        <geom name="door_fridge_col11" friction="0.4 0.005 0.0001" type="box" size="0.27 0.045 0.002" pos="-0.3535 0.051 0.76" class="collision"/>
+        <geom name="door_fridge_col12" friction="0.4 0.005 0.0001" type="box" size="0.27 0.0015 0.035" pos="-0.3535 0.0945 0.795" class="collision"/>
+        <geom name="door_fridge_col13" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.622 0.051 0.795" class="collision"/>
+        <geom name="door_fridge_col14" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.085 0.051 0.795" class="collision"/>
+        <geom name="door_fridge_col15" friction="0.42 0.005 0.0001" type="capsule" size="0.0105 0.21" pos="-0.662 -0.103 0.86" class="collision"/>
+        <geom name="door_fridge_col16" friction="0.42 0.005 0.0001" type="cylinder" size="0.00861 0.0225" pos="-0.662 -0.0805 0.658" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="door_fridge_col17" friction="0.42 0.005 0.0001" type="cylinder" size="0.00861 0.0225" pos="-0.662 -0.0805 1.062" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="door_freezer" pos="0.3535 -0.301 1.19">
+        <inertial pos="-0.3537345 -0.02867446 0.2415478" mass="5.6" fullinertia="0.1109597 0.3426831 0.2352251 -8.774266e-05 -0.0001202032 0.0001660642"/>
+        <joint name="door_freezer_hinge" type="hinge" axis="0 0 1" damping="1.6" frictionloss="0.9" armature="0.01" range="0 2.181662"/>
+        <geom mesh="door_freezer__stainless" material="stainless" class="visual"/>
+        <geom mesh="door_freezer__plastic_white" material="plastic_white" class="visual"/>
+        <geom mesh="door_freezer__rubber_grey" material="rubber_grey" class="visual"/>
+        <geom name="door_freezer_col0" friction="0.42 0.005 0.0001" type="box" size="0.3535 0.029 0.242" pos="-0.3535 -0.029 0.242" class="collision"/>
+        <geom name="door_freezer_col3" friction="0.4 0.005 0.0001" type="box" size="0.27 0.045 0.002" pos="-0.3535 0.051 0.09" class="collision"/>
+        <geom name="door_freezer_col4" friction="0.4 0.005 0.0001" type="box" size="0.27 0.0015 0.035" pos="-0.3535 0.0945 0.125" class="collision"/>
+        <geom name="door_freezer_col5" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.622 0.051 0.125" class="collision"/>
+        <geom name="door_freezer_col6" friction="0.4 0.005 0.0001" type="box" size="0.0015 0.045 0.035" pos="-0.085 0.051 0.125" class="collision"/>
+        <geom name="door_freezer_col7" friction="0.42 0.005 0.0001" type="capsule" size="0.0105 0.11" pos="-0.662 -0.103 0.15" class="collision"/>
+        <geom name="door_freezer_col8" friction="0.42 0.005 0.0001" type="cylinder" size="0.00861 0.0225" pos="-0.662 -0.0805 0.048" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="door_freezer_col9" friction="0.42 0.005 0.0001" type="cylinder" size="0.00861 0.0225" pos="-0.662 -0.0805 0.252" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="crisper" pos="0 -0.185 0.108">
+        <inertial pos="0 0.1843785 0.0799856" mass="1.7" fullinertia="0.05699917 0.08334716 0.1214134 0 0 0.00423111"/>
+        <joint name="crisper_slide" type="slide" axis="0 -1 0" damping="6" frictionloss="2" armature="0.03" range="0 0.33"/>
+        <geom mesh="crisper__glass_clear" material="glass_clear" class="visual"/>
+        <geom mesh="crisper__plastic_white" material="plastic_white" class="visual"/>
+        <geom name="crisper_col0" friction="0.35 0.005 0.0001" type="box" size="0.303 0.215 0.002" pos="0 0.215 0.006" class="collision"/>
+        <geom name="crisper_col1" friction="0.35 0.005 0.0001" type="box" size="0.303 0.003 0.115" pos="0 0.003 0.12" class="collision"/>
+        <geom name="crisper_col2" friction="0.35 0.005 0.0001" type="box" size="0.303 0.002 0.1" pos="0 0.428 0.105" class="collision"/>
+        <geom name="crisper_col3" friction="0.35 0.005 0.0001" type="box" size="0.002 0.21 0.1" pos="-0.301 0.216 0.105" class="collision"/>
+        <geom name="crisper_col4" friction="0.35 0.005 0.0001" type="box" size="0.002 0.21 0.1" pos="0.301 0.216 0.105" class="collision"/>
+        <geom name="crisper_col5" friction="0.4 0.005 0.0001" type="box" size="0.303 0.011 0.009" pos="0 -0.01 0.226" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

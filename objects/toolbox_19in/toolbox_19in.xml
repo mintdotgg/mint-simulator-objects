@@ -1,0 +1,84 @@
+<mujoco model="toolbox_19in">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_blue" specular="0.5" shininess="0.62" metallic="0.15" roughness="0.38" rgba="0.1411765 0.3176471 0.4980392 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <mesh name="box__steel_blue" file="box__steel_blue.obj" inertia="shell"/>
+    <mesh name="box__rubber_black" file="box__rubber_black.obj" inertia="shell"/>
+    <mesh name="box__steel_zinc" file="box__steel_zinc.obj" inertia="shell"/>
+    <mesh name="lid__steel_blue" file="lid__steel_blue.obj" inertia="shell"/>
+    <mesh name="lid__steel_zinc" file="lid__steel_zinc.obj" inertia="shell"/>
+    <mesh name="latch_left__steel_zinc" file="latch_left__steel_zinc.obj" inertia="shell"/>
+    <mesh name="latch_right__steel_zinc" file="latch_right__steel_zinc.obj" inertia="shell"/>
+    <mesh name="handle__steel_zinc" file="handle__steel_zinc.obj" inertia="shell"/>
+    <mesh name="handle__plastic_black" file="handle__plastic_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="box" pos="0 0 0">
+      <inertial pos="0 -0.0006748608 0.04566988" mass="1.9" fullinertia="0.01877632 0.05442727 0.0660994 0 0 8.569195e-05"/>
+      <freejoint name="toolbox_19in_free"/>
+      <geom mesh="box__steel_blue" material="steel_blue" class="visual"/>
+      <geom mesh="box__rubber_black" material="rubber_black" class="visual"/>
+      <geom mesh="box__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom name="box_col0" friction="0.45 0.005 0.0001" type="box" size="0.24 0.115 0.0015" pos="0 0 0.0055" class="collision"/>
+      <geom name="box_col1" friction="0.45 0.005 0.0001" type="box" size="0.24 0.0015 0.0655" pos="0 -0.1135 0.0695" class="collision"/>
+      <geom name="box_col2" friction="0.45 0.005 0.0001" type="box" size="0.0015 0.112 0.0655" pos="-0.2385 0 0.0695" class="collision"/>
+      <geom name="box_col3" friction="0.45 0.005 0.0001" type="box" size="0.24 0.0015 0.0655" pos="0 0.1135 0.0695" class="collision"/>
+      <geom name="box_col4" friction="0.45 0.005 0.0001" type="box" size="0.0015 0.112 0.0655" pos="0.2385 0 0.0695" class="collision"/>
+      <geom name="box_col5" friction="0.95 0.005 0.0001" type="cylinder" size="0.01 0.002" pos="-0.21 -0.09 0.002" class="collision"/>
+      <geom name="box_col6" friction="0.95 0.005 0.0001" type="cylinder" size="0.01 0.002" pos="-0.21 0.09 0.002" class="collision"/>
+      <geom name="box_col7" friction="0.95 0.005 0.0001" type="cylinder" size="0.01 0.002" pos="0.21 -0.09 0.002" class="collision"/>
+      <geom name="box_col8" friction="0.95 0.005 0.0001" type="cylinder" size="0.01 0.002" pos="0.21 0.09 0.002" class="collision"/>
+      <geom name="box_col9" friction="0.42 0.005 0.0001" type="box" size="0.016 0.0035 0.0025" pos="-0.15 -0.1185 0.1125" class="collision"/>
+      <geom name="box_col10" friction="0.42 0.005 0.0001" type="box" size="0.016 0.0035 0.0025" pos="0.15 -0.1185 0.1125" class="collision"/>
+      <body name="lid" pos="0 0.117 0.1365">
+        <inertial pos="0 -0.115904 0.04035502" mass="1.05" fullinertia="0.007171871 0.02489374 0.03153853 0 -8.226128e-21 4.644202e-05"/>
+        <joint name="lid_hinge" type="hinge" axis="-1 0 0" damping="0.04" frictionloss="0.1" armature="0.002" range="0 1.832596"/>
+        <geom mesh="lid__steel_blue" material="steel_blue" class="visual"/>
+        <geom mesh="lid__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="lid_col0" friction="0.45 0.005 0.0001" type="box" size="0.24 0.115 0.0015" pos="0 -0.117 0.0505" class="collision"/>
+        <geom name="lid_col1" friction="0.45 0.005 0.0001" type="box" size="0.24 0.0015 0.0245" pos="0 -0.2305 0.0245" class="collision"/>
+        <geom name="lid_col2" friction="0.45 0.005 0.0001" type="box" size="0.0015 0.112 0.0245" pos="-0.2385 -0.117 0.0245" class="collision"/>
+        <geom name="lid_col3" friction="0.45 0.005 0.0001" type="box" size="0.24 0.0015 0.0245" pos="0 -0.0035 0.0245" class="collision"/>
+        <geom name="lid_col4" friction="0.45 0.005 0.0001" type="box" size="0.0015 0.112 0.0245" pos="0.2385 -0.117 0.0245" class="collision"/>
+        <geom name="lid_col6" friction="0.42 0.005 0.0001" type="box" size="0.008 0.011 0.005" pos="-0.066 -0.117 0.057" class="collision"/>
+        <geom name="lid_col7" friction="0.42 0.005 0.0001" type="box" size="0.008 0.011 0.005" pos="0.066 -0.117 0.057" class="collision"/>
+        <body name="latch_left" pos="-0.15 -0.2405 0.02">
+          <inertial pos="0 -0.0004937193 -0.02376962" mass="0.035" fullinertia="1.414557e-05 1.642186e-05 2.555349e-06 0 -3.273021e-23 5.273711e-08"/>
+          <joint name="latch_left_open" type="hinge" axis="-1 0 0" damping="0.004" frictionloss="0.045" armature="0.0002" range="0 1.745329"/>
+          <geom mesh="latch_left__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="latch_left_col0" friction="0.42 0.005 0.0001" type="box" size="0.014 0.00125 0.028" pos="0 -0.0015 -0.026" class="collision"/>
+          <geom name="latch_left_col1" friction="0.42 0.005 0.0001" type="box" size="0.014 0.00375 0.0015" pos="0 0.003 -0.052" class="collision"/>
+        </body>
+        <body name="latch_right" pos="0.15 -0.2405 0.02">
+          <inertial pos="0 -0.0004937193 -0.02376962" mass="0.035" fullinertia="1.414557e-05 1.642186e-05 2.555349e-06 0 -3.273021e-23 5.273711e-08"/>
+          <joint name="latch_right_open" type="hinge" axis="-1 0 0" damping="0.004" frictionloss="0.045" armature="0.0002" range="0 1.745329"/>
+          <geom mesh="latch_right__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="latch_right_col0" friction="0.42 0.005 0.0001" type="box" size="0.014 0.00125 0.028" pos="0 -0.0015 -0.026" class="collision"/>
+          <geom name="latch_right_col1" friction="0.42 0.005 0.0001" type="box" size="0.014 0.00375 0.0015" pos="0 0.003 -0.052" class="collision"/>
+        </body>
+        <body name="handle" pos="0 -0.117 0.0582">
+          <inertial pos="0 0 0.03006993" mass="0.11" fullinertia="1.650887e-05 0.000215682 0.0002017645 0 -3.99974e-21 0"/>
+          <joint name="handle_fold" type="hinge" axis="1 0 0" damping="0.004" frictionloss="0.03" armature="0.0002" range="0 1.570796"/>
+          <geom mesh="handle__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom mesh="handle__plastic_black" material="plastic_black" class="visual"/>
+          <geom name="handle_col0" friction="0.42 0.005 0.0001" type="box" size="0.003 0.00325 0.017" pos="-0.054 0 0.019" class="collision"/>
+          <geom name="handle_col1" friction="0.42 0.005 0.0001" type="box" size="0.003 0.00325 0.017" pos="0.054 0 0.019" class="collision"/>
+          <geom name="handle_col2" friction="0.4 0.005 0.0001" type="capsule" size="0.0085 0.05" pos="0 0 0.038" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

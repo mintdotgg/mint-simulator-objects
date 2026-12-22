@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="driver_bit_cross">
+  <material name="steel_dark">
+    <color rgba="0.1686275 0.1803922 0.2 1"/>
+  </material>
+  <link name="bit">
+    <inertial>
+      <origin xyz="4.197801e-20 0 0.02640599" rpy="0 0 0"/>
+      <mass value="0.021"/>
+      <inertia ixx="4.027859e-06" ixy="-6.542667e-24" ixz="-1.56861e-23" iyy="4.027859e-06" iyz="0" izz="1.13848e-07"/>
+    </inertial>
+    <visual name="bit__steel_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bit__steel_dark.obj"/>
+      </geometry>
+      <material name="steel_dark"/>
+    </visual>
+    <collision name="bit_col0">
+      <origin xyz="0 0 0.0017" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0058 0.00106 0.0034"/>
+      </geometry>
+    </collision>
+    <collision name="bit_col1">
+      <origin xyz="0 0 0.0017" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.00106 0.0058 0.0034"/>
+      </geometry>
+    </collision>
+    <collision name="bit_col3">
+      <origin xyz="0 0 0.0084" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.0029" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="bit_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bit_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

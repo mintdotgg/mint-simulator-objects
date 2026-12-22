@@ -1,0 +1,379 @@
+{
+ "name": "bench_vise",
+ "title": "Bench vise, 4 in jaws",
+ "size": [
+  0.188,
+  0.237,
+  0.165
+ ],
+ "fixed": true,
+ "notes": [
+  "One turn of the handle moves the jaw 6 mm, and ten turns open it fully. Turning it back clamps: 2 N m gives 2,090 N. A real vise gives less, because thread friction is not modelled.",
+  "Its origin is on the bench top. Mount it at the front edge, so the handle can swing below the top."
+ ],
+ "couplings": [
+  {
+   "joint": "jaw_slide",
+   "driver": "screw_turn",
+   "ratio": 0.000954929658551372
+  }
+ ],
+ "needs": {},
+ "mass": 15.68,
+ "links": [
+  {
+   "name": "base",
+   "parent": null,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mass": 11.53,
+   "com": [
+    0.0,
+    0.0228,
+    0.06431
+   ],
+   "joint": null,
+   "colliders": [
+    {
+     "kind": "box",
+     "dims": [
+      0.17,
+      0.17,
+      0.014
+     ],
+     "pos": [
+      0,
+      0.01,
+      0.007
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "cyl",
+     "dims": [
+      0.062,
+      0.022
+     ],
+     "pos": [
+      0,
+      0.01,
+      0.025
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.094,
+      0.12,
+      0.05
+     ],
+     "pos": [
+      0,
+      0.02,
+      0.061
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.112,
+      0.04,
+      0.062
+     ],
+     "pos": [
+      0,
+      0.034,
+      0.117
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.11,
+      0.008,
+      0.03
+     ],
+     "pos": [
+      0,
+      0.01,
+      0.131
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.42,
+      0.36
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.08,
+      0.074,
+      0.018
+     ],
+     "pos": [
+      0,
+      0.066,
+      0.156
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    }
+   ]
+  },
+  {
+   "name": "jaw",
+   "parent": "base",
+   "pos": [
+    0,
+    0.0055,
+    0.061
+   ],
+   "mass": 3.6,
+   "com": [
+    0.0,
+    -0.04334,
+    0.026
+   ],
+   "joint": {
+    "name": "jaw_slide",
+    "kind": "slide",
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "lo": 0,
+    "hi": 0.06,
+    "damping": 20,
+    "friction": 2.0,
+    "k": 0.0,
+    "rest": 0.0
+   },
+   "colliders": [
+    {
+     "kind": "box",
+     "dims": [
+      0.094,
+      0.04,
+      0.05
+     ],
+     "pos": [
+      0,
+      -0.066,
+      0.007
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.112,
+      0.036,
+      0.059
+     ],
+     "pos": [
+      0,
+      -0.0275,
+      0.0575
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "kind": "box",
+     "dims": [
+      0.11,
+      0.008,
+      0.03
+     ],
+     "pos": [
+      0,
+      -0.004,
+      0.07
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.42,
+      0.36
+     ]
+    }
+   ]
+  },
+  {
+   "name": "screw",
+   "parent": "jaw",
+   "pos": [
+    0,
+    -0.087,
+    0.003
+   ],
+   "mass": 0.55,
+   "com": [
+    0.0,
+    -0.0348,
+    -0.0
+   ],
+   "joint": {
+    "name": "screw_turn",
+    "kind": "hinge",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "lo": 0,
+    "hi": 62.83185307179586,
+    "damping": 0.004,
+    "friction": 0.1,
+    "k": 0.0,
+    "rest": 0.0
+   },
+   "colliders": [
+    {
+     "kind": "cyl",
+     "dims": [
+      0.0125,
+      0.052
+     ],
+     "pos": [
+      0,
+      -0.026,
+      0
+     ],
+     "quat": [
+      0.7071067811865476,
+      0.7071067811865475,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.42,
+      0.36
+     ]
+    },
+    {
+     "kind": "cyl",
+     "dims": [
+      0.017,
+      0.026
+     ],
+     "pos": [
+      0,
+      -0.04,
+      0
+     ],
+     "quat": [
+      0.7071067811865476,
+      0.7071067811865475,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.42,
+      0.36
+     ]
+    },
+    {
+     "kind": "cyl",
+     "dims": [
+      0.0052,
+      0.17
+     ],
+     "pos": [
+      0,
+      -0.04,
+      0
+     ],
+     "quat": [
+      0.7071067811865476,
+      0.0,
+      0.7071067811865475,
+      0.0
+     ],
+     "friction": [
+      0.42,
+      0.36
+     ]
+    }
+   ]
+  }
+ ]
+}

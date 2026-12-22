@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="window_double_hung_36x60">
+  <material name="glass_clear">
+    <color rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+  </material>
+  <material name="paint_white">
+    <color rgba="0.9254902 0.9176471 0.8941176 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <material name="vinyl_white">
+    <color rgba="0.9529412 0.9568627 0.9529412 1"/>
+  </material>
+  <link name="frame">
+    <inertial>
+      <origin xyz="1.550023e-17 0.03266404 0.7656481" rpy="0 0 0"/>
+      <mass value="25.06918"/>
+      <inertia ixx="8.780014" ixy="1.867838e-18" ixz="1.814115e-19" iyy="12.32494" iyz="-0.01492334" izz="3.591708"/>
+    </inertial>
+    <visual name="frame__vinyl_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__vinyl_white.obj"/>
+      </geometry>
+      <material name="vinyl_white"/>
+    </visual>
+    <visual name="frame__paint_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__paint_white.obj"/>
+      </geometry>
+      <material name="paint_white"/>
+    </visual>
+    <collision name="frame_col0">
+      <origin xyz="0.441 0.0413 0.762" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.0826 1.524"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col1">
+      <origin xyz="0.42 0.0781 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.009 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col2">
+      <origin xyz="0.42 0.0413 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.004 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col3">
+      <origin xyz="0.42 0.0045 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.009 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col4">
+      <origin xyz="-0.441 0.0413 0.762" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.0826 1.524"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col5">
+      <origin xyz="-0.42 0.0781 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.009 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col6">
+      <origin xyz="-0.42 0.0413 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.004 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col7">
+      <origin xyz="-0.42 0.0045 0.76" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.009 1.441"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col8">
+      <origin xyz="0 0.0413 1.502" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.85 0.0826 0.044"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col9">
+      <origin xyz="0 0.0413 0.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.85 0.0826 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col10">
+      <origin xyz="0 0.0506 0.046" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.824 0.018 0.014"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col14">
+      <origin xyz="0 -0.03 -0.011" rpy="0 0 0"/>
+      <geometry>
+        <box size="1.074 0.06 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_sash">
+    <inertial>
+      <origin xyz="0 -1.14802e-05 0.3687761" rpy="0 0 0"/>
+      <mass value="8.2"/>
+      <inertia ixx="0.3712962" ixy="0" ixz="0" iyy="0.8604327" iyz="-2.972641e-05" izz="0.4896923"/>
+    </inertial>
+    <visual name="upper_sash__vinyl_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/upper_sash__vinyl_white.obj"/>
+      </geometry>
+      <material name="vinyl_white"/>
+    </visual>
+    <visual name="upper_sash__glass_clear">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/upper_sash__glass_clear.obj"/>
+      </geometry>
+      <material name="glass_clear"/>
+    </visual>
+    <collision name="upper_sash_col0">
+      <origin xyz="0.403 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.028 0.738"/>
+      </geometry>
+    </collision>
+    <collision name="upper_sash_col1">
+      <origin xyz="-0.403 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.028 0.738"/>
+      </geometry>
+    </collision>
+    <collision name="upper_sash_col2">
+      <origin xyz="0 0 0.021" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.764 0.028 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="upper_sash_col3">
+      <origin xyz="0 0 0.717" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.764 0.028 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="upper_sash_col4">
+      <origin xyz="0 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.776 0.018 0.666"/>
+      </geometry>
+    </collision>
+    <collision name="upper_sash_col5">
+      <origin xyz="0 -0.0162 0.053" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.06 0.0044 0.006"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="upper_sash_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="upper_sash"/>
+    <origin xyz="0 0.0583 0.741" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="300" velocity="1" lower="0" upper="0.6"/>
+    <dynamics damping="45" friction="16"/>
+  </joint>
+  <link name="lower_sash">
+    <inertial>
+      <origin xyz="0 -2.140677e-05 0.3689001" rpy="0 0 0"/>
+      <mass value="8.2"/>
+      <inertia ixx="0.3721316" ixy="0" ixz="0" iyy="0.8610996" iyz="-5.948901e-05" izz="0.4895278"/>
+    </inertial>
+    <visual name="lower_sash__vinyl_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lower_sash__vinyl_white.obj"/>
+      </geometry>
+      <material name="vinyl_white"/>
+    </visual>
+    <visual name="lower_sash__glass_clear">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lower_sash__glass_clear.obj"/>
+      </geometry>
+      <material name="glass_clear"/>
+    </visual>
+    <collision name="lower_sash_col0">
+      <origin xyz="0.403 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.028 0.738"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col1">
+      <origin xyz="-0.403 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.028 0.738"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col2">
+      <origin xyz="0 0 0.021" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.764 0.028 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col3">
+      <origin xyz="0 0 0.717" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.764 0.028 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col4">
+      <origin xyz="0 0 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.776 0.018 0.666"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col5">
+      <origin xyz="0.2 -0.02 0.03" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.012 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="lower_sash_col6">
+      <origin xyz="-0.2 -0.02 0.03" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.012 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lower_sash_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="lower_sash"/>
+    <origin xyz="0 0.0243 0.0405" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="300" velocity="1" lower="0" upper="0.6"/>
+    <dynamics damping="45" friction="16"/>
+  </joint>
+  <link name="lock">
+    <inertial>
+      <origin xyz="-0.005858195 0.005987514 0.005342503" rpy="0 0 0"/>
+      <mass value="0.09"/>
+      <inertia ixx="7.1908e-06" ixy="-4.211317e-06" ixz="2.191989e-06" iyy="1.611144e-05" iyz="9.650936e-07" izz="2.1629e-05"/>
+    </inertial>
+    <visual name="lock__vinyl_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lock__vinyl_white.obj"/>
+      </geometry>
+      <material name="vinyl_white"/>
+    </visual>
+    <visual name="lock__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lock__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="lock_col0">
+      <origin xyz="0 0 0.004" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.011" length="0.008"/>
+      </geometry>
+    </collision>
+    <collision name="lock_col1">
+      <origin xyz="0 0.0115 0.004" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.022 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="lock_col2">
+      <origin xyz="-0.024 -0.002 0.0095" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.011 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lock_turn" type="revolute">
+    <parent link="lower_sash"/>
+    <child link="lock"/>
+    <origin xyz="0 -0 0.743" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="8" lower="0" upper="3.141593"/>
+    <dynamics damping="0.01" friction="0.18"/>
+  </joint>
+</robot>

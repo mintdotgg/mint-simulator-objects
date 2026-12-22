@@ -1,0 +1,74 @@
+<mujoco model="pedal_bin_30l">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <material name="plastic_grey" specular="0.5" shininess="0.55" metallic="0" roughness="0.45" rgba="0.4352941 0.4588235 0.4823529 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <mesh name="body__plastic_black" file="body__plastic_black.obj" inertia="shell"/>
+    <mesh name="body__stainless" file="body__stainless.obj" inertia="shell"/>
+    <mesh name="body__plastic_grey" file="body__plastic_grey.obj" inertia="shell"/>
+    <mesh name="lid__stainless" file="lid__stainless.obj" inertia="shell"/>
+    <mesh name="lid__plastic_black" file="lid__plastic_black.obj" inertia="shell"/>
+    <mesh name="pedal__steel_zinc" file="pedal__steel_zinc.obj" inertia="shell"/>
+    <mesh name="pedal__plastic_black" file="pedal__plastic_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="body" pos="0 0 0">
+      <inertial pos="0 0.003937888 0.218413" mass="3.1" fullinertia="0.1460154 0.1432861 0.03455613 0 0 -0.006174182"/>
+      <freejoint name="pedal_bin_30l_free"/>
+      <geom mesh="body__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="body__stainless" material="stainless" class="visual"/>
+      <geom mesh="body__plastic_grey" material="plastic_grey" class="visual"/>
+      <geom name="body_col0" friction="0.4 0.005 0.0001" type="cylinder" size="0.15 0.015" pos="0 0 0.015" class="collision"/>
+      <geom name="body_col2" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.1455 0 0.321" class="collision"/>
+      <geom name="body_col3" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.1344245 0.05568044 0.321" quat="0.9807853 0 0 0.1950903" class="collision"/>
+      <geom name="body_col4" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.102884 0.102884 0.321" quat="0.9238795 0 0 0.3826834" class="collision"/>
+      <geom name="body_col5" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.05568044 0.1344245 0.321" quat="0.8314696 0 0 0.5555702" class="collision"/>
+      <geom name="body_col6" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="8.909305e-18 0.1455 0.321" quat="0.7071068 0 0 0.7071068" class="collision"/>
+      <geom name="body_col7" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.05568044 0.1344245 0.321" quat="0.5555702 0 0 0.8314696" class="collision"/>
+      <geom name="body_col8" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.102884 0.102884 0.321" quat="0.3826834 0 0 0.9238795" class="collision"/>
+      <geom name="body_col9" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.1344245 0.05568044 0.321" quat="0.1950903 0 0 0.9807853" class="collision"/>
+      <geom name="body_col10" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.1455 1.781861e-17 0.321" quat="6.123234e-17 0 0 1" class="collision"/>
+      <geom name="body_col11" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.1344245 -0.05568044 0.321" quat="0.1950903 0 0 -0.9807853" class="collision"/>
+      <geom name="body_col12" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.102884 -0.102884 0.321" quat="0.3826834 0 0 -0.9238795" class="collision"/>
+      <geom name="body_col13" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-0.05568044 -0.1344245 0.321" quat="0.5555702 0 0 -0.8314696" class="collision"/>
+      <geom name="body_col14" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="-2.672792e-17 -0.1455 0.321" quat="0.7071068 0 0 -0.7071068" class="collision"/>
+      <geom name="body_col15" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.05568044 -0.1344245 0.321" quat="0.8314696 0 0 -0.5555702" class="collision"/>
+      <geom name="body_col16" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.102884 -0.102884 0.321" quat="0.9238795 0 0 -0.3826834" class="collision"/>
+      <geom name="body_col17" friction="0.42 0.005 0.0001" type="box" size="0.0015 0.02949012 0.291" pos="0.1344245 -0.05568044 0.321" quat="0.9807853 0 0 -0.1950903" class="collision"/>
+      <geom name="body_col20" friction="0.4 0.005 0.0001" type="box" size="0.035 0.015 0.0225" pos="0 0.157 0.592" class="collision"/>
+      <body name="lid" pos="0 0.159 0.618">
+        <inertial pos="0 -0.1587476 0.01149837" mass="0.22" fullinertia="0.001088217 0.001079715 0.002145061 0 0 4.16332e-07"/>
+        <joint name="lid_hinge" type="hinge" axis="-1 0 0" damping="0.1" frictionloss="0.02" armature="0.002" range="0 1.361357"/>
+        <geom mesh="lid__stainless" material="stainless" class="visual"/>
+        <geom mesh="lid__plastic_black" material="plastic_black" class="visual"/>
+        <geom name="lid_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.151 0.007" pos="0 -0.159 0.006" class="collision"/>
+      </body>
+      <body name="pedal" pos="0 -0.117 0.037">
+        <inertial pos="0 -0.04364535 0.0001895188" mass="0.16" fullinertia="7.095212e-05 3.669223e-05 0.0001060186 0 0 6.778601e-07"/>
+        <joint name="pedal_press" type="hinge" axis="1 0 0" damping="0.05" frictionloss="0.03" armature="0.002" range="0 0.3316126" stiffness="1" springref="-0.2"/>
+        <geom mesh="pedal__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="pedal__plastic_black" material="plastic_black" class="visual"/>
+        <geom name="pedal_col0" friction="0.42 0.005 0.0001" type="box" size="0.015 0.02 0.003" pos="0 -0.03 0" class="collision"/>
+        <geom name="pedal_col1" friction="0.4 0.005 0.0001" type="box" size="0.0375 0.02 0.005" pos="0 -0.066 0.0005" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+  <tendon>
+    <fixed name="pedal_press_pulls_lid_hinge" limited="true" range="0 1" solreflimit="0.004 1">
+      <joint joint="lid_hinge" coef="1"/>
+      <joint joint="pedal_press" coef="-4.105263"/>
+    </fixed>
+  </tendon>
+</mujoco>

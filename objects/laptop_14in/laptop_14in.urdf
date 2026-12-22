@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="laptop_14in">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="steel_dark">
+    <color rgba="0.1686275 0.1803922 0.2 1"/>
+  </material>
+  <link name="base">
+    <inertial>
+      <origin xyz="0 0 0.008851873" rpy="0 0 0"/>
+      <mass value="1.04"/>
+      <inertia ixx="0.004275903" ixy="0" ixz="0" iyy="0.008480035" iyz="0" izz="0.0127204"/>
+    </inertial>
+    <visual name="base__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <visual name="base__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="base__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="base__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="base__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="base_col0">
+      <origin xyz="0 0 0.0089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.312 0.221 0.0142"/>
+      </geometry>
+    </collision>
+    <collision name="base_col1">
+      <origin xyz="-0.11 -0.09 0.0009" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.008 0.0018"/>
+      </geometry>
+    </collision>
+    <collision name="base_col2">
+      <origin xyz="-0.11 0.09 0.0009" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.008 0.0018"/>
+      </geometry>
+    </collision>
+    <collision name="base_col3">
+      <origin xyz="0.11 -0.09 0.0009" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.008 0.0018"/>
+      </geometry>
+    </collision>
+    <collision name="base_col4">
+      <origin xyz="0.11 0.09 0.0009" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.008 0.0018"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="lid">
+    <inertial>
+      <origin xyz="0 -0.1062666 0.002908813" rpy="0 0 0"/>
+      <mass value="0.36"/>
+      <inertia ixx="0.001388827" ixy="0" ixz="-1.057559e-21" iyy="0.002899023" iyz="1.296596e-06" izz="0.00428643"/>
+    </inertial>
+    <visual name="lid__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <visual name="lid__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="lid__steel_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid__steel_dark.obj"/>
+      </geometry>
+      <material name="steel_dark"/>
+    </visual>
+    <visual name="lid__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <collision name="lid_col0">
+      <origin xyz="0 -0.1075 0.003" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.312 0.213 0.0046"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lid_hinge" type="revolute">
+    <parent link="base"/>
+    <child link="lid"/>
+    <origin xyz="0 0.1065 0.0178" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="8" velocity="2" lower="0" upper="2.356194"/>
+    <dynamics damping="0.03" friction="0.4"/>
+  </joint>
+</robot>

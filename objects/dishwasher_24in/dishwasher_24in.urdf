@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="dishwasher_24in">
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="stainless">
+    <color rgba="0.7647059 0.772549 0.7764706 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="tub">
+    <inertial>
+      <origin xyz="0 0.04401869 0.3995654" rpy="0 0 0"/>
+      <mass value="21.4"/>
+      <inertia ixx="2.34707" ixy="0" ixz="0" iyy="2.645729" iyz="-0.1166284" izz="1.755663"/>
+    </inertial>
+    <visual name="tub__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tub__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="tub__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tub__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="tub__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tub__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="tub__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tub__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="tub_col0">
+      <origin xyz="-0.285 0 0.46" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.028 0.56 0.71"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col1">
+      <origin xyz="0.285 0 0.46" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.028 0.56 0.71"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col2">
+      <origin xyz="0 0 0.118" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.542 0.56 0.026"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col3">
+      <origin xyz="0 0 0.804" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.542 0.56 0.022"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col4">
+      <origin xyz="0 0.27 0.462" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.542 0.02 0.662"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col5">
+      <origin xyz="0 -0.19 0.0475" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.594 0.012 0.075"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col6">
+      <origin xyz="-0.255 -0.16 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.016" length="0.105"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col7">
+      <origin xyz="-0.255 0.24 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.016" length="0.105"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col8">
+      <origin xyz="0.255 -0.16 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.016" length="0.105"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col9">
+      <origin xyz="0.255 0.24 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.016" length="0.105"/>
+      </geometry>
+    </collision>
+    <collision name="tub_col10">
+      <origin xyz="0 0.02 0.141" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="door">
+    <inertial>
+      <origin xyz="4.840263e-05 -0.02498394 0.3513006" rpy="0 0 0"/>
+      <mass value="5.6"/>
+      <inertia ixx="0.2311692" ixy="-8.533871e-06" ixz="-9.432548e-06" iyy="0.3945136" iyz="7.137915e-05" izz="0.1657237"/>
+    </inertial>
+    <visual name="door__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="door__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="door__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <visual name="door__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="door__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0 -0.025 0.351" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.594 0.05 0.702"/>
+      </geometry>
+    </collision>
+    <collision name="door_col5">
+      <origin xyz="0 -0.092 0.602" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0095" length="0.479"/>
+      </geometry>
+    </collision>
+    <collision name="door_col6">
+      <origin xyz="-0.222 -0.071 0.602" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.00779" length="0.042"/>
+      </geometry>
+    </collision>
+    <collision name="door_col7">
+      <origin xyz="0.222 -0.071 0.602" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.00779" length="0.042"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="tub"/>
+    <child link="door"/>
+    <origin xyz="0 -0.284 0.111" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="80" velocity="2" lower="0" upper="1.53589"/>
+    <dynamics damping="2" friction="3.8"/>
+  </joint>
+  <link name="rack_lower">
+    <inertial>
+      <origin xyz="-0.004929518 0.2388082 0.05211639" rpy="0 0 0"/>
+      <mass value="2.1"/>
+      <inertia ixx="0.07865961" ixy="6.409752e-05" ixz="-0.0001254287" iyy="0.07547597" iyz="0.0009550587" izz="0.1475484"/>
+    </inertial>
+    <visual name="rack_lower__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rack_lower__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="rack_lower_col0">
+      <origin xyz="0 0.2475 0.003" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.495 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="rack_lower_col1">
+      <origin xyz="-0.2495 0.2475 0.06" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.495 0.12"/>
+      </geometry>
+    </collision>
+    <collision name="rack_lower_col2">
+      <origin xyz="0 0.003 0.06" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.006 0.12"/>
+      </geometry>
+    </collision>
+    <collision name="rack_lower_col3">
+      <origin xyz="0.2495 0.2475 0.06" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.495 0.12"/>
+      </geometry>
+    </collision>
+    <collision name="rack_lower_col4">
+      <origin xyz="0 0.492 0.06" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.006 0.12"/>
+      </geometry>
+    </collision>
+    <collision name="rack_lower_col109">
+      <origin xyz="0 -0.002 0.106" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.18 0.012 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rack_lower_slide" type="prismatic">
+    <parent link="tub"/>
+    <child link="rack_lower"/>
+    <origin xyz="0 -0.264 0.172" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.46"/>
+    <dynamics damping="5" friction="2.5"/>
+  </joint>
+  <link name="rack_upper">
+    <inertial>
+      <origin xyz="1.033797e-17 0.2386338 0.04617353" rpy="0 0 0"/>
+      <mass value="1.7"/>
+      <inertia ixx="0.06409073" ixy="-3.690515e-19" ixz="-1.963701e-19" iyy="0.06226266" iyz="0.000663439" izz="0.1222427"/>
+    </inertial>
+    <visual name="rack_upper__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rack_upper__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="rack_upper_col0">
+      <origin xyz="0 0.2475 0.003" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.495 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="rack_upper_col1">
+      <origin xyz="-0.2495 0.2475 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.495 0.105"/>
+      </geometry>
+    </collision>
+    <collision name="rack_upper_col2">
+      <origin xyz="0 0.003 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.006 0.105"/>
+      </geometry>
+    </collision>
+    <collision name="rack_upper_col3">
+      <origin xyz="0.2495 0.2475 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.495 0.105"/>
+      </geometry>
+    </collision>
+    <collision name="rack_upper_col4">
+      <origin xyz="0 0.492 0.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.505 0.006 0.105"/>
+      </geometry>
+    </collision>
+    <collision name="rack_upper_col98">
+      <origin xyz="0 -0.002 0.091" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.18 0.012 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rack_upper_slide" type="prismatic">
+    <parent link="tub"/>
+    <child link="rack_upper"/>
+    <origin xyz="0 -0.264 0.475" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.42"/>
+    <dynamics damping="5" friction="2.5"/>
+  </joint>
+</robot>

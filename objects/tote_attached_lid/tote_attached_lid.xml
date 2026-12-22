@@ -1,0 +1,62 @@
+<mujoco model="tote_attached_lid">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="plastic_blue" specular="0.5" shininess="0.64" metallic="0" roughness="0.36" rgba="0.1215686 0.372549 0.6823529 1"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="plastic_yellow" specular="0.5" shininess="0.65" metallic="0" roughness="0.35" rgba="0.9490196 0.7176471 0.01960784 1"/>
+    <mesh name="tote__plastic_blue" file="tote__plastic_blue.obj" inertia="shell"/>
+    <mesh name="tote__ink_white" file="tote__ink_white.obj" inertia="shell"/>
+    <mesh name="tote__ink_black" file="tote__ink_black.obj" inertia="shell"/>
+    <mesh name="lid_front__plastic_yellow" file="lid_front__plastic_yellow.obj" inertia="shell"/>
+    <mesh name="lid_back__plastic_yellow" file="lid_back__plastic_yellow.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="tote" pos="0 0 0">
+      <inertial pos="-1.829551e-18 1.079435e-17 0.1264365" mass="2.3" fullinertia="0.07716267 0.1293243 0.148339 0 -1.577987e-19 -2.281507e-18"/>
+      <freejoint name="tote_attached_lid_free"/>
+      <geom mesh="tote__plastic_blue" material="plastic_blue" class="visual"/>
+      <geom mesh="tote__ink_white" material="ink_white" class="visual"/>
+      <geom mesh="tote__ink_black" material="ink_black" class="visual"/>
+      <geom name="tote_col0" friction="0.4 0.005 0.0001" type="box" size="0.285 0.185 0.003" pos="0 0 0.007" class="collision"/>
+      <geom name="tote_col1" friction="0.4 0.005 0.0001" type="box" size="0.06 0.045 0.002" pos="-0.19 -0.12 0.002" class="collision"/>
+      <geom name="tote_col2" friction="0.4 0.005 0.0001" type="box" size="0.06 0.045 0.002" pos="-0.19 0.12 0.002" class="collision"/>
+      <geom name="tote_col3" friction="0.4 0.005 0.0001" type="box" size="0.06 0.045 0.002" pos="0.19 -0.12 0.002" class="collision"/>
+      <geom name="tote_col4" friction="0.4 0.005 0.0001" type="box" size="0.06 0.045 0.002" pos="0.19 0.12 0.002" class="collision"/>
+      <geom name="tote_col5" friction="0.4 0.005 0.0001" type="box" size="0.288 0.002 0.15" pos="0 -0.186 0.158" class="collision"/>
+      <geom name="tote_col6" friction="0.4 0.005 0.0001" type="box" size="0.002 0.184 0.15" pos="-0.286 0 0.158" class="collision"/>
+      <geom name="tote_col7" friction="0.4 0.005 0.0001" type="box" size="0.3 0.006 0.01" pos="0 -0.194 0.294" class="collision"/>
+      <geom name="tote_col8" friction="0.4 0.005 0.0001" type="box" size="0.006 0.188 0.01" pos="-0.294 0 0.294" class="collision"/>
+      <geom name="tote_col9" friction="0.4 0.005 0.0001" type="box" size="0.015 0.085 0.003" pos="-0.306 0 0.282" class="collision"/>
+      <geom name="tote_col10" friction="0.4 0.005 0.0001" type="box" size="0.003 0.085 0.013" pos="-0.321 0 0.272" class="collision"/>
+      <geom name="tote_col17" friction="0.4 0.005 0.0001" type="box" size="0.288 0.002 0.15" pos="0 0.186 0.158" class="collision"/>
+      <geom name="tote_col18" friction="0.4 0.005 0.0001" type="box" size="0.002 0.184 0.15" pos="0.286 0 0.158" class="collision"/>
+      <geom name="tote_col19" friction="0.4 0.005 0.0001" type="box" size="0.3 0.006 0.01" pos="0 0.194 0.294" class="collision"/>
+      <geom name="tote_col20" friction="0.4 0.005 0.0001" type="box" size="0.006 0.188 0.01" pos="0.294 0 0.294" class="collision"/>
+      <geom name="tote_col21" friction="0.4 0.005 0.0001" type="box" size="0.015 0.085 0.003" pos="0.306 0 0.282" class="collision"/>
+      <geom name="tote_col22" friction="0.4 0.005 0.0001" type="box" size="0.003 0.085 0.013" pos="0.321 0 0.272" class="collision"/>
+      <body name="lid_front" pos="0 -0.203 0.31">
+        <inertial pos="6.842516e-19 0.096172 0.002236667" mass="0.52" fullinertia="0.001891872 0.01539457 0.01728317 0 1.389886e-21 -5.615282e-06"/>
+        <joint name="lid_front_hinge" type="hinge" axis="1 0 0" damping="0.02" frictionloss="0.03" armature="0.0005" range="0 4.572763"/>
+        <geom mesh="lid_front__plastic_yellow" material="plastic_yellow" class="visual"/>
+        <geom name="lid_front_col0" friction="0.4 0.005 0.0001" type="box" size="0.298 0.101 0.002" pos="0 0.101 0.002" class="collision"/>
+      </body>
+      <body name="lid_back" pos="0 0.203 0.31">
+        <inertial pos="6.842516e-19 -0.096172 0.002236667" mass="0.52" fullinertia="0.001891872 0.01539457 0.01728317 0 1.389886e-21 5.615282e-06"/>
+        <joint name="lid_back_hinge" type="hinge" axis="-1 0 0" damping="0.02" frictionloss="0.03" armature="0.0005" range="0 4.572763"/>
+        <geom mesh="lid_back__plastic_yellow" material="plastic_yellow" class="visual"/>
+        <geom name="lid_back_col0" friction="0.4 0.005 0.0001" type="box" size="0.298 0.101 0.002" pos="0 -0.101 0.002" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,57 @@
+#usda 1.0
+(
+    defaultPrim = "battery_cell_4680"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "battery_cell_4680"
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "cell_steel" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.25
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.3
+        }
+    }
+
+    over "cell" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0.040248927)
+        float3 physics:diagonalInertia = (0.000093118346, 0.00023853069, 0.00023853069)
+        float physics:mass = 0.355
+        quatf physics:principalAxes = (-0.70710677, 0, 0.70710677, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.023, -0.023, -0.04), (0.023, 0.023, 0.04)]
+                double height = 0.08
+                rel material:binding:physics = </battery_cell_4680/PhysicsMaterials/cell_steel> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.023
+                double3 xformOp:translate = (0, 0, 0.04)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+    }
+}
+

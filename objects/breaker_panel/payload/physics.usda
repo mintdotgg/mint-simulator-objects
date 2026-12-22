@@ -1,0 +1,1119 @@
+#usda 1.0
+(
+    defaultPrim = "breaker_panel"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "breaker_panel" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "steel_grey" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.45
+        }
+
+        def Material "plastic_black" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "plastic_grey" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "ink_white" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.1
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "plastic_red" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.45
+        }
+    }
+
+    over "box" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0009945055, -0.042652473, 0.0010989011)
+        float3 physics:diagonalInertia = (0.10084223, 0.21283384, 0.30213475)
+        float physics:mass = 7.28
+        quatf physics:principalAxes = (0.49857074, 0.50145847, -0.4991219, 0.5008432)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.36, 0.004, 0.56)
+                double3 xformOp:translate = (0, -0.002, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.004, 0.092, 0.56)
+                double3 xformOp:translate = (-0.178, -0.05, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.352, 0.092, 0.004)
+                double3 xformOp:translate = (0, -0.05, -0.278)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.004, 0.092, 0.56)
+                double3 xformOp:translate = (0.178, -0.05, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.352, 0.092, 0.004)
+                double3 xformOp:translate = (0, -0.05, 0.278)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.35, 0.003, 0.55)
+                double3 xformOp:translate = (0, -0.0555, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_20" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.076, 0.005, 0.096)
+                double3 xformOp:translate = (0, -0.059500000000000004, 0.16)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_22" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, 0.075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_24" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, 0.075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_26" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, 0.024999999999999994)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_28" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, 0.024999999999999994)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_30" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, -0.02500000000000001)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_32" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, -0.02500000000000001)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_34" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, -0.07500000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_36" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, -0.07500000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_38" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, -0.125)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_40" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, -0.125)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_42" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (-0.072, -0.059500000000000004, -0.175)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_44" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.078, 0.005, 0.046)
+                double3 xformOp:translate = (0.072, -0.059500000000000004, -0.175)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "door" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.18244049, -0.00094155705, 0.000051446234)
+        float3 physics:diagonalInertia = (0.021111345, 0.048663486, 0.069766514)
+        float physics:mass = 1.9
+        quatf physics:principalAxes = (-0.5002122, -0.49978516, 0.500213, -0.49978945)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.358, 0.003, 0.558)
+                double3 xformOp:translate = (0.181, -0.001, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.03, 0.012, 0.06)
+                double3 xformOp:translate = (0.321, -0.0075, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "main" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.0085, 0.0065)
+        float3 physics:diagonalInertia = (0.0000024833334, 0.0000056333333, 0.0000064833334)
+        float physics:mass = 0.05
+        quatf physics:principalAxes = (0.190809, 0.98162717, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, -0.190809, 0, 0)
+                float3 xformOp:scale = (0.034, 0.02, 0.014)
+                double3 xformOp:translate = (0, -0.0085, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_1" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_2" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_3" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_4" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_5" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_red> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_6" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_7" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_8" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_9" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_10" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/plastic_red> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_11" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (-0.13492234, 0.6941152, 0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, 0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "breaker_12" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0055, -0.0065, 0)
+        float3 physics:diagonalInertia = (4e-7, 4e-7, 5.12e-7)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.13492234, 0.6941152, -0.13492234, 0.6941152)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </breaker_panel/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                quatf xformOp:orient = (0.98162717, 0, 0, -0.190809)
+                float3 xformOp:scale = (0.012, 0.016, 0.016)
+                double3 xformOp:translate = (-0.0055, -0.0065, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsFixedJoint "mount"
+        {
+            rel physics:body1 = </breaker_panel/box>
+        }
+
+        def PhysicsRevoluteJoint "door_hinge" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0017453292
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/door>
+            point3f physics:localPos0 = (-0.181, -0.0995, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 125
+            custom float physxJointAxis:angular:armature = 0.001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.09
+            custom float physxJointAxis:angular:maxJointVelocity = 572.9578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.1
+        }
+
+        def PhysicsRevoluteJoint "main_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00017453292
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/main>
+            point3f physics:localPos0 = (0, -0.071, 0.16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.004
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.198
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.22
+        }
+
+        def PhysicsRevoluteJoint "breaker_1_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_1>
+            point3f physics:localPos0 = (-0.066, -0.069, 0.075)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_2_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_2>
+            point3f physics:localPos0 = (0.066, -0.069, 0.075)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_3_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_3>
+            point3f physics:localPos0 = (-0.066, -0.069, 0.025)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_4_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_4>
+            point3f physics:localPos0 = (0.066, -0.069, 0.025)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_5_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_5>
+            point3f physics:localPos0 = (-0.066, -0.069, -0.025)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_6_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_6>
+            point3f physics:localPos0 = (0.066, -0.069, -0.025)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_7_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_7>
+            point3f physics:localPos0 = (-0.066, -0.069, -0.075)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_8_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_8>
+            point3f physics:localPos0 = (0.066, -0.069, -0.075)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_9_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_9>
+            point3f physics:localPos0 = (-0.066, -0.069, -0.125)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_10_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_10>
+            point3f physics:localPos0 = (0.066, -0.069, -0.125)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_11_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_11>
+            point3f physics:localPos0 = (-0.066, -0.069, -0.175)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+
+        def PhysicsRevoluteJoint "breaker_12_toggle" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </breaker_panel/box>
+            rel physics:body1 = </breaker_panel/breaker_12>
+            point3f physics:localPos0 = (0.066, -0.069, -0.175)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 44
+            custom float physxJointAxis:angular:armature = 0.0001
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0405
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.045
+        }
+    }
+}
+

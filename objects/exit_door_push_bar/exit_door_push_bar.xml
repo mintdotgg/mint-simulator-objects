@@ -1,0 +1,88 @@
+<mujoco model="exit_door_push_bar">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_dark" specular="0.5" shininess="0.54" metallic="0.35" roughness="0.46" rgba="0.1686275 0.1803922 0.2 1"/>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="aluminium" specular="0.5" shininess="0.67" metallic="1" roughness="0.33" rgba="0.8352941 0.8470588 0.854902 1"/>
+    <material name="steel_grey" specular="0.5" shininess="0.52" metallic="0.1" roughness="0.48" rgba="0.7882353 0.8 0.8078431 1"/>
+    <material name="glass_dark" specular="0.5" shininess="0.94" metallic="0" roughness="0.06" rgba="0.04705882 0.05490196 0.0627451 1"/>
+    <material name="plastic_green" specular="0.5" shininess="0.72" metallic="0" roughness="0.28" rgba="0.1137255 0.5411765 0.2705882 1"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <mesh name="frame__steel_dark" file="frame__steel_dark.obj" inertia="shell"/>
+    <mesh name="frame__stainless" file="frame__stainless.obj" inertia="shell"/>
+    <mesh name="frame__ink_black" file="frame__ink_black.obj" inertia="shell"/>
+    <mesh name="frame__aluminium" file="frame__aluminium.obj" inertia="shell"/>
+    <mesh name="door__steel_grey" file="door__steel_grey.obj" inertia="shell"/>
+    <mesh name="door__glass_dark" file="door__glass_dark.obj" inertia="shell"/>
+    <mesh name="door__stainless" file="door__stainless.obj" inertia="shell"/>
+    <mesh name="door__plastic_green" file="door__plastic_green.obj" inertia="shell"/>
+    <mesh name="door__ink_white" file="door__ink_white.obj" inertia="shell"/>
+    <mesh name="push_bar__plastic_black" file="push_bar__plastic_black.obj" inertia="shell"/>
+    <mesh name="push_bar__ink_white" file="push_bar__ink_white.obj" inertia="shell"/>
+    <mesh name="latch__stainless" file="latch__stainless.obj" inertia="shell"/>
+    <mesh name="latch_hull0" vertex="-0.022 -0.007 -0.013 -0.022 0.007 -0.013 0.0137 0.007 -0.013 0.0137 0.0045 -0.013 0.0015 -0.007 -0.013 -0.022 -0.007 0.013 -0.022 0.007 0.013 0.0137 0.007 0.013 0.0137 0.0045 0.013 0.0015 -0.007 0.013"/>
+  </asset>
+  <worldbody>
+    <body name="frame" pos="0 0 0">
+      <inertial pos="-0.003765164 -0.01310963 1.204492" mass="24.4" fullinertia="13.06285 17.8293 4.822591 0.007203052 -0.01053026 0.004008384"/>
+      <geom mesh="frame__steel_dark" material="steel_dark" class="visual"/>
+      <geom mesh="frame__stainless" material="stainless" class="visual"/>
+      <geom mesh="frame__ink_black" material="ink_black" class="visual"/>
+      <geom mesh="frame__aluminium" material="aluminium" class="visual"/>
+      <geom name="frame_col0" friction="0.45 0.005 0.0001" type="box" size="0.025 0.05875 1.085" pos="-0.482 -0.01425 1.085" class="collision"/>
+      <geom name="frame_col2" friction="0.45 0.005 0.0001" type="box" size="0.4575 0.05845 0.025" pos="0 -0.01425 2.145" class="collision"/>
+      <geom name="frame_col3" friction="0.45 0.005 0.0001" type="box" size="0.025 0.05875 0.5005" pos="0.482 -0.01425 0.5005" class="collision"/>
+      <geom name="frame_col4" friction="0.45 0.005 0.0001" type="box" size="0.025 0.05875 0.5655" pos="0.482 -0.01425 1.6045" class="collision"/>
+      <geom name="frame_col5" friction="0.12 0.005 0.0001" type="box" size="0.025 0.042875 0.019" pos="0.482 -0.030125 1.02" class="collision"/>
+      <geom name="frame_col6" friction="0.12 0.005 0.0001" type="box" size="0.025 0.006375 0.019" pos="0.482 0.038125 1.02" class="collision"/>
+      <geom name="frame_col7" friction="0.4 0.005 0.0001" type="box" size="0.015 0.0095 0.019" pos="0.492 0.02225 1.02" class="collision"/>
+      <geom name="frame_col10" friction="0.45 0.005 0.0001" type="box" size="0.006 0.006 1.054" pos="-0.451 -0.0085 1.066" class="collision"/>
+      <geom name="frame_col11" friction="0.45 0.005 0.0001" type="box" size="0.006 0.006 1.054" pos="0.451 -0.0085 1.066" class="collision"/>
+      <geom name="frame_col12" friction="0.45 0.005 0.0001" type="box" size="0.457 0.05875 0.004" pos="0 -0.01425 0.004" class="collision"/>
+      <body name="door" pos="-0.4585 0.051 0">
+        <inertial pos="0.458555 -0.02887041 1.064029" mass="41" fullinertia="15.09024 17.90363 2.827365 1.571664e-05 -0.001620718 -6.025231e-05"/>
+        <joint name="door_hinge" type="hinge" axis="0 0 1" damping="1.2" frictionloss="0.6" armature="0" range="0 1.745329"/>
+        <geom mesh="door__steel_grey" material="steel_grey" class="visual"/>
+        <geom mesh="door__glass_dark" material="glass_dark" class="visual"/>
+        <geom mesh="door__stainless" material="stainless" class="visual"/>
+        <geom mesh="door__plastic_green" material="plastic_green" class="visual"/>
+        <geom mesh="door__ink_white" material="ink_white" class="visual"/>
+        <geom name="door_col0" friction="0.45 0.005 0.0001" type="box" size="0.454 0.02225 1.052" pos="0.4585 -0.02875 1.064" class="collision"/>
+        <geom name="door_col9" friction="0.42 0.005 0.0001" type="box" size="0.04 0.031 0.033" pos="0.0635 -0.082 1.02" class="collision"/>
+        <geom name="door_col10" friction="0.42 0.005 0.0001" type="box" size="0.05 0.031 0.033" pos="0.8305 -0.082 1.02" class="collision"/>
+        <geom name="door_col11" friction="0.42 0.005 0.0001" type="box" size="0.33 0.006 0.028" pos="0.4425 -0.057 1.02" class="collision"/>
+        <body name="push_bar" pos="0.442 -0.095 1.02">
+          <inertial pos="0 0 0" mass="1.1" fullinertia="0.0002735333 0.04162437 0.04143957 0 0 0"/>
+          <joint name="push_bar_press" type="slide" axis="0 1 0" damping="25" frictionloss="1" armature="0.1" range="0 0.02" stiffness="1500" springref="-0.012"/>
+          <geom mesh="push_bar__plastic_black" material="plastic_black" class="visual"/>
+          <geom mesh="push_bar__ink_white" material="ink_white" class="visual"/>
+          <geom name="push_bar_col0" friction="0.4 0.005 0.0001" type="box" size="0.336 0.011 0.025" class="collision"/>
+        </body>
+        <body name="latch" pos="0.9125 -0.02875 1.02">
+          <inertial pos="-0.006400438 0.0005170294 0" mass="0.055" fullinertia="3.97261e-06 7.834667e-06 5.61061e-06 -4.209492e-07 0 0"/>
+          <joint name="latch_slide" type="slide" axis="-1 0 0" damping="3" frictionloss="0.15" armature="0.02" range="0 0.0135" stiffness="350" springref="-0.0115"/>
+          <geom mesh="latch__stainless" material="stainless" class="visual"/>
+          <geom name="latch_col0" friction="0.12 0.005 0.0001" type="mesh" mesh="latch_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <tendon>
+    <fixed name="push_bar_press_pulls_latch_slide" limited="true" range="0 1" solreflimit="0.004 1">
+      <joint joint="latch_slide" coef="1"/>
+      <joint joint="push_bar_press" coef="-0.675"/>
+    </fixed>
+  </tendon>
+</mujoco>

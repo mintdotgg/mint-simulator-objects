@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "valve_station"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./payload/physics.usda@,
+        @./payload/geometry.usdc@
+    ]
+    upAxis = "Z"
+)
+

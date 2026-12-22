@@ -1,0 +1,724 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="washer_front_load">
+  <material name="chrome">
+    <color rgba="0.8745098 0.8862745 0.8941176 1"/>
+  </material>
+  <material name="enamel_white">
+    <color rgba="0.9137255 0.9215686 0.9254902 1"/>
+  </material>
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_green">
+    <color rgba="0.1137255 0.5411765 0.2705882 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="plastic_white">
+    <color rgba="0.9333333 0.9411765 0.945098 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="rubber_grey">
+    <color rgba="0.2941176 0.3098039 0.3254902 1"/>
+  </material>
+  <material name="stainless">
+    <color rgba="0.7647059 0.772549 0.7764706 1"/>
+  </material>
+  <link name="body">
+    <inertial>
+      <origin xyz="1.841512e-05 -0.007418643 0.4981119" rpy="0 0 0"/>
+      <mass value="58"/>
+      <inertia ixx="7.45139" ixy="0.0002926332" ixz="-0.0002903974" iyy="7.983864" iyz="0.001442429" izz="5.215071"/>
+    </inertial>
+    <visual name="body__enamel_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__enamel_white.obj"/>
+      </geometry>
+      <material name="enamel_white"/>
+    </visual>
+    <visual name="body__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="body__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <visual name="body__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="body__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="body__plastic_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__plastic_green.obj"/>
+      </geometry>
+      <material name="plastic_green"/>
+    </visual>
+    <visual name="body__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="body__rubber_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__rubber_grey.obj"/>
+      </geometry>
+      <material name="rubber_grey"/>
+    </visual>
+    <collision name="body_col0">
+      <origin xyz="-0.294 0 0.43" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.56 0.836"/>
+      </geometry>
+    </collision>
+    <collision name="body_col1">
+      <origin xyz="0.294 0 0.43" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.56 0.836"/>
+      </geometry>
+    </collision>
+    <collision name="body_col2">
+      <origin xyz="0 0 0.838" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.578 0.56 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="body_col3">
+      <origin xyz="0 0 0.047" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.578 0.56 0.07"/>
+      </geometry>
+    </collision>
+    <collision name="body_col4">
+      <origin xyz="0 0.276 0.4565" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.578 0.008 0.743"/>
+      </geometry>
+    </collision>
+    <collision name="body_col5">
+      <origin xyz="0 -0.274 0.166" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.578 0.012 0.168"/>
+      </geometry>
+    </collision>
+    <collision name="body_col6">
+      <origin xyz="0 -0.274 0.709" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.578 0.012 0.238"/>
+      </geometry>
+    </collision>
+    <collision name="body_col7">
+      <origin xyz="-0.2295 -0.274 0.42" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.119 0.012 0.34"/>
+      </geometry>
+    </collision>
+    <collision name="body_col8">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/body_hull8.stl"/>
+      </geometry>
+    </collision>
+    <collision name="body_col9">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/body_hull9.stl"/>
+      </geometry>
+    </collision>
+    <collision name="body_col10">
+      <origin xyz="0.2295 -0.274 0.42" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.119 0.012 0.34"/>
+      </geometry>
+    </collision>
+    <collision name="body_col11">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/body_hull11.stl"/>
+      </geometry>
+    </collision>
+    <collision name="body_col12">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/body_hull12.stl"/>
+      </geometry>
+    </collision>
+    <collision name="body_col13">
+      <origin xyz="-0.24 -0.22 0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.022" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="body_col14">
+      <origin xyz="-0.24 0.22 0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.022" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="body_col15">
+      <origin xyz="0.24 -0.22 0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.022" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="body_col16">
+      <origin xyz="0.24 0.22 0.006" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.022" length="0.012"/>
+      </geometry>
+    </collision>
+    <collision name="body_col26">
+      <origin xyz="0.179 -0.23 0.42" rpy="0 -0 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col27">
+      <origin xyz="0.1653744 -0.23 0.4885003" rpy="0 -0.3926991 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col28">
+      <origin xyz="0.1265721 -0.23 0.5465721" rpy="0 -0.7853982 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col29">
+      <origin xyz="0.06850033 -0.23 0.5853744" rpy="0 -1.178097 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col30">
+      <origin xyz="1.096059e-17 -0.23 0.599" rpy="0 -1.570796 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col31">
+      <origin xyz="-0.06850033 -0.23 0.5853744" rpy="0 -1.963495 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col32">
+      <origin xyz="-0.1265721 -0.23 0.5465721" rpy="0 -2.356194 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col33">
+      <origin xyz="-0.1653744 -0.23 0.4885003" rpy="0 -2.748894 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col34">
+      <origin xyz="-0.179 -0.23 0.42" rpy="0 -3.141593 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col35">
+      <origin xyz="-0.1653744 -0.23 0.3514997" rpy="0 -3.534292 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col36">
+      <origin xyz="-0.1265721 -0.23 0.2934279" rpy="0 -3.926991 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col37">
+      <origin xyz="-0.06850033 -0.23 0.2546256" rpy="0 -4.31969 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col38">
+      <origin xyz="-3.288177e-17 -0.23 0.241" rpy="0 -4.712389 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col39">
+      <origin xyz="0.06850033 -0.23 0.2546256" rpy="0 -5.105088 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col40">
+      <origin xyz="0.1265721 -0.23 0.2934279" rpy="0 -5.497787 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+    <collision name="body_col41">
+      <origin xyz="0.1653744 -0.23 0.3514997" rpy="0 -5.890486 0"/>
+      <geometry>
+        <box size="0.006 0.076 0.07101715"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="drum">
+    <inertial>
+      <origin xyz="-1.309642e-17 0.02019407 -8.271424e-18" rpy="0 0 0"/>
+      <mass value="6.5"/>
+      <inertia ixx="0.2494758" ixy="-4.648368e-18" ixz="3.710294e-18" iyy="0.3008729" iyz="-1.064084e-18" izz="0.2494758"/>
+    </inertial>
+    <visual name="drum__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drum__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="drum__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/drum__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="drum_col0">
+      <origin xyz="0.23 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col1">
+      <origin xyz="0.2124923 0 0.08801719" rpy="0 -0.3926991 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col2">
+      <origin xyz="0.1626346 0 0.1626346" rpy="0 -0.7853982 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col3">
+      <origin xyz="0.08801719 0 0.2124923" rpy="0 -1.178097 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col4">
+      <origin xyz="1.408344e-17 0 0.23" rpy="0 -1.570796 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col5">
+      <origin xyz="-0.08801719 0 0.2124923" rpy="0 -1.963495 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col6">
+      <origin xyz="-0.1626346 0 0.1626346" rpy="0 -2.356194 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col7">
+      <origin xyz="-0.2124923 0 0.08801719" rpy="0 -2.748894 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col8">
+      <origin xyz="-0.23 0 2.816688e-17" rpy="0 -3.141593 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col9">
+      <origin xyz="-0.2124923 0 -0.08801719" rpy="0 -3.534292 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col10">
+      <origin xyz="-0.1626346 0 -0.1626346" rpy="0 -3.926991 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col11">
+      <origin xyz="-0.08801719 0 -0.2124923" rpy="0 -4.31969 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col12">
+      <origin xyz="-4.225031e-17 0 -0.23" rpy="0 -4.712389 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col13">
+      <origin xyz="0.08801719 0 -0.2124923" rpy="0 -5.105088 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col14">
+      <origin xyz="0.1626346 0 -0.1626346" rpy="0 -5.497787 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col15">
+      <origin xyz="0.2124923 0 -0.08801719" rpy="0 -5.890486 0"/>
+      <geometry>
+        <box size="0.004 0.34 0.09329534"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col16">
+      <origin xyz="0 0.172 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.232" length="0.004"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col17">
+      <origin xyz="0.204 -0.172 0" rpy="0 -0 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col18">
+      <origin xyz="0.1884714 -0.172 0.07806742" rpy="0 -0.3926991 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col19">
+      <origin xyz="0.1442498 -0.172 0.1442498" rpy="0 -0.7853982 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col20">
+      <origin xyz="0.07806742 -0.172 0.1884714" rpy="0 -1.178097 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col21">
+      <origin xyz="1.24914e-17 -0.172 0.204" rpy="0 -1.570796 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col22">
+      <origin xyz="-0.07806742 -0.172 0.1884714" rpy="0 -1.963495 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col23">
+      <origin xyz="-0.1442498 -0.172 0.1442498" rpy="0 -2.356194 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col24">
+      <origin xyz="-0.1884714 -0.172 0.07806742" rpy="0 -2.748894 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col25">
+      <origin xyz="-0.204 -0.172 2.498279e-17" rpy="0 -3.141593 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col26">
+      <origin xyz="-0.1884714 -0.172 -0.07806742" rpy="0 -3.534292 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col27">
+      <origin xyz="-0.1442498 -0.172 -0.1442498" rpy="0 -3.926991 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col28">
+      <origin xyz="-0.07806742 -0.172 -0.1884714" rpy="0 -4.31969 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col29">
+      <origin xyz="-3.747419e-17 -0.172 -0.204" rpy="0 -4.712389 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col30">
+      <origin xyz="0.07806742 -0.172 -0.1884714" rpy="0 -5.105088 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col31">
+      <origin xyz="0.1442498 -0.172 -0.1442498" rpy="0 -5.497787 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col32">
+      <origin xyz="0.1884714 -0.172 -0.07806742" rpy="0 -5.890486 0"/>
+      <geometry>
+        <box size="0.056 0.004 0.0843606"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col33">
+      <origin xyz="0.180782 0 0.09876166" rpy="0 -0.5 0"/>
+      <geometry>
+        <box size="0.045 0.3 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col34">
+      <origin xyz="-0.1759211 0 0.107181" rpy="0 -2.594395 0"/>
+      <geometry>
+        <box size="0.045 0.3 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="drum_col35">
+      <origin xyz="-0.004860897 0 -0.2059426" rpy="0 -4.68879 0"/>
+      <geometry>
+        <box size="0.045 0.3 0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="drum_spin" type="continuous">
+    <parent link="body"/>
+    <child link="drum"/>
+    <origin xyz="0 -0.015 0.42" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="40" velocity="20"/>
+    <dynamics damping="0.06" friction="0.12"/>
+  </joint>
+  <link name="door">
+    <inertial>
+      <origin xyz="0.2118622 0.014075 1.066661e-18" rpy="0 0 0"/>
+      <mass value="3.1"/>
+      <inertia ixx="0.02889476" ixy="3.506568e-05" ixz="-4.557533e-22" iyy="0.05739396" iyz="1.705043e-18" izz="0.02948739"/>
+    </inertial>
+    <visual name="door__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <visual name="door__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="door__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0.212 -0.018 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.2" length="0.03"/>
+      </geometry>
+    </collision>
+    <collision name="door_col4">
+      <origin xyz="0.398 -0.04 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.026 0.11"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="body"/>
+    <child link="door"/>
+    <origin xyz="-0.212 -0.294 0.42" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="25" velocity="2" lower="0" upper="2.617994"/>
+    <dynamics damping="0.4" friction="0.45"/>
+  </joint>
+  <link name="soap_drawer">
+    <inertial>
+      <origin xyz="0 0.06637113 -0.01002455" rpy="0 0 0"/>
+      <mass value="0.55"/>
+      <inertia ixx="0.004194851" ixy="0" ixz="0" iyy="0.001411853" iyz="0.0002432853" izz="0.005185452"/>
+    </inertial>
+    <visual name="soap_drawer__plastic_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/soap_drawer__plastic_white.obj"/>
+      </geometry>
+      <material name="plastic_white"/>
+    </visual>
+    <visual name="soap_drawer__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/soap_drawer__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="soap_drawer_col0">
+      <origin xyz="0 -0.007 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.16 0.014 0.076"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col1">
+      <origin xyz="0 0.116 -0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.14 0.23 0.003"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col2">
+      <origin xyz="-0.0685 0.116 -0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.003 0.23 0.044"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col3">
+      <origin xyz="0 0.116 -0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.003 0.23 0.044"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col4">
+      <origin xyz="0.0685 0.116 -0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.003 0.23 0.044"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col5">
+      <origin xyz="0 0.2295 -0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.14 0.003 0.044"/>
+      </geometry>
+    </collision>
+    <collision name="soap_drawer_col6">
+      <origin xyz="0 -0.018 -0.024" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.1 0.01 0.012"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="soap_drawer_slide" type="prismatic">
+    <parent link="body"/>
+    <child link="soap_drawer"/>
+    <origin xyz="-0.2 -0.281 0.77" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="40" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="4" friction="1.6"/>
+  </joint>
+  <link name="knob_program">
+    <inertial>
+      <origin xyz="0 -0.01222049 -7.482893e-19" rpy="0 0 0"/>
+      <mass value="0.05"/>
+      <inertia ixx="1.119847e-05" ixy="0" ixz="0" iyy="1.792884e-05" iyz="4.121164e-22" izz="1.119847e-05"/>
+    </inertial>
+    <visual name="knob_program__chrome">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_program__chrome.obj"/>
+      </geometry>
+      <material name="chrome"/>
+    </visual>
+    <visual name="knob_program__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_program__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="knob_program_col0">
+      <origin xyz="0 -0.012 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.027" length="0.024"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_program_turn" type="revolute">
+    <parent link="body"/>
+    <child link="knob_program"/>
+    <origin xyz="0.03 -0.2812 0.77" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="3" velocity="8" lower="0" upper="5.235988"/>
+    <dynamics damping="0.003" friction="0.03"/>
+  </joint>
+  <link name="button_start">
+    <inertial>
+      <origin xyz="0 -0.005 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="3.7075e-07" ixy="0" ixz="0" iyy="5.415e-07" iyz="-1.045542e-23" izz="3.7075e-07"/>
+    </inertial>
+    <visual name="button_start__plastic_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/button_start__plastic_green.obj"/>
+      </geometry>
+      <material name="plastic_green"/>
+    </visual>
+    <collision name="button_start_col0">
+      <origin xyz="0 -0.005 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0095" length="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="button_start_press" type="prismatic">
+    <parent link="body"/>
+    <child link="button_start"/>
+    <origin xyz="0.268 -0.281 0.77" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.003"/>
+    <dynamics damping="3" friction="0.1"/>
+  </joint>
+</robot>

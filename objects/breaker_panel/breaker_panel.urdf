@@ -1,0 +1,585 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="breaker_panel">
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="plastic_red">
+    <color rgba="0.7686275 0.08627451 0.1098039 1"/>
+  </material>
+  <material name="steel_grey">
+    <color rgba="0.7882353 0.8 0.8078431 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="box">
+    <inertial>
+      <origin xyz="-0.0009945055 -0.04265247 0.001098901" rpy="0 0 0"/>
+      <mass value="7.28"/>
+      <inertia ixx="0.2128357" ixy="-0.0004115761" ixz="-7.956044e-06" iyy="0.3021326" iyz="0.0002347802" izz="0.1008425"/>
+    </inertial>
+    <visual name="box__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/box__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="box__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/box__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="box__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/box__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="box__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/box__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="box_col0">
+      <origin xyz="0 -0.002 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.36 0.004 0.56"/>
+      </geometry>
+    </collision>
+    <collision name="box_col1">
+      <origin xyz="-0.178 -0.05 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.004 0.092 0.56"/>
+      </geometry>
+    </collision>
+    <collision name="box_col2">
+      <origin xyz="0 -0.05 -0.278" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.352 0.092 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="box_col3">
+      <origin xyz="0.178 -0.05 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.004 0.092 0.56"/>
+      </geometry>
+    </collision>
+    <collision name="box_col4">
+      <origin xyz="0 -0.05 0.278" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.352 0.092 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="box_col5">
+      <origin xyz="0 -0.0555 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.35 0.003 0.55"/>
+      </geometry>
+    </collision>
+    <collision name="box_col20">
+      <origin xyz="0 -0.0595 0.16" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.076 0.005 0.096"/>
+      </geometry>
+    </collision>
+    <collision name="box_col22">
+      <origin xyz="-0.072 -0.0595 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col24">
+      <origin xyz="0.072 -0.0595 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col26">
+      <origin xyz="-0.072 -0.0595 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col28">
+      <origin xyz="0.072 -0.0595 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col30">
+      <origin xyz="-0.072 -0.0595 -0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col32">
+      <origin xyz="0.072 -0.0595 -0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col34">
+      <origin xyz="-0.072 -0.0595 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col36">
+      <origin xyz="0.072 -0.0595 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col38">
+      <origin xyz="-0.072 -0.0595 -0.125" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col40">
+      <origin xyz="0.072 -0.0595 -0.125" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col42">
+      <origin xyz="-0.072 -0.0595 -0.175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+    <collision name="box_col44">
+      <origin xyz="0.072 -0.0595 -0.175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.078 0.005 0.046"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="door">
+    <inertial>
+      <origin xyz="0.1824405 -0.0009415571 5.144623e-05" rpy="0 0 0"/>
+      <mass value="1.9"/>
+      <inertia ixx="0.0486635" ixy="1.795006e-05" ixz="1.408052e-07" iyy="0.0697665" iyz="-1.702335e-07" izz="0.02111135"/>
+    </inertial>
+    <visual name="door__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="door__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="door__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0.181 -0.001 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.358 0.003 0.558"/>
+      </geometry>
+    </collision>
+    <collision name="door_col3">
+      <origin xyz="0.321 -0.0075 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.012 0.06"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="box"/>
+    <child link="door"/>
+    <origin xyz="-0.181 -0.0995 0" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="20" velocity="2" lower="0" upper="2.181662"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <link name="main">
+    <inertial>
+      <origin xyz="0 -0.0085 0.0065" rpy="0 0 0"/>
+      <mass value="0.05"/>
+      <inertia ixx="2.483333e-06" ixy="0" ixz="0" iyy="5.752614e-06" iyz="2.952298e-07" izz="6.364053e-06"/>
+    </inertial>
+    <visual name="main__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/main__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="main_col0">
+      <origin xyz="0 -0.0085 0.0065" rpy="-0.3839724 0 0"/>
+      <geometry>
+        <box size="0.034 0.02 0.014"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="main_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="main"/>
+    <origin xyz="0 -0.071 0.16" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.01" friction="0.22"/>
+  </joint>
+  <link name="breaker_1">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_1__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_1__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_1_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_1_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_1"/>
+    <origin xyz="-0.066 -0.069 0.075" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_2">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_2__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_2__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_2_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_2_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_2"/>
+    <origin xyz="0.066 -0.069 0.075" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_3">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_3__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_3__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_3_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_3_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_3"/>
+    <origin xyz="-0.066 -0.069 0.025" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_4">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_4__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_4__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_4_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_4_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_4"/>
+    <origin xyz="0.066 -0.069 0.025" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_5">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_5__plastic_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_5__plastic_red.obj"/>
+      </geometry>
+      <material name="plastic_red"/>
+    </visual>
+    <collision name="breaker_5_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_5_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_5"/>
+    <origin xyz="-0.066 -0.069 -0.025" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_6">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_6__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_6__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_6_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_6_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_6"/>
+    <origin xyz="0.066 -0.069 -0.025" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_7">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_7__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_7__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_7_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_7_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_7"/>
+    <origin xyz="-0.066 -0.069 -0.075" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_8">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_8__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_8__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_8_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_8_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_8"/>
+    <origin xyz="0.066 -0.069 -0.075" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_9">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_9__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_9__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_9_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_9_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_9"/>
+    <origin xyz="-0.066 -0.069 -0.125" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_10">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_10__plastic_red">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_10__plastic_red.obj"/>
+      </geometry>
+      <material name="plastic_red"/>
+    </visual>
+    <collision name="breaker_10_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_10_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_10"/>
+    <origin xyz="0.066 -0.069 -0.125" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_11">
+    <inertial>
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_11__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_11__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_11_col0">
+      <origin xyz="0.0055 -0.0065 0" rpy="0 0 0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_11_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_11"/>
+    <origin xyz="-0.066 -0.069 -0.175" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+  <link name="breaker_12">
+    <inertial>
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="4.96283e-07" ixy="-3.890087e-08" ixz="0" iyy="4.15717e-07" iyz="0" izz="4e-07"/>
+    </inertial>
+    <visual name="breaker_12__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/breaker_12__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="breaker_12_col0">
+      <origin xyz="-0.0055 -0.0065 0" rpy="0 0 -0.3839724"/>
+      <geometry>
+        <box size="0.012 0.016 0.016"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="breaker_12_toggle" type="revolute">
+    <parent link="box"/>
+    <child link="breaker_12"/>
+    <origin xyz="0.066 -0.069 -0.175" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="6" velocity="10" lower="0" upper="0.7679449"/>
+    <dynamics damping="0.002" friction="0.045"/>
+  </joint>
+</robot>

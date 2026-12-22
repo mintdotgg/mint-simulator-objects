@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="battery_cell_4680">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="cell_steel">
+    <color rgba="0.7058824 0.7215686 0.7372549 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <link name="cell">
+    <inertial>
+      <origin xyz="0 0 0.04024893" rpy="0 0 0"/>
+      <mass value="0.355"/>
+      <inertia ixx="0.0002385307" ixy="0" ixz="0" iyy="0.0002385307" iyz="0" izz="9.311835e-05"/>
+    </inertial>
+    <visual name="cell__cell_steel">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/cell__cell_steel.obj"/>
+      </geometry>
+      <material name="cell_steel"/>
+    </visual>
+    <visual name="cell__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/cell__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <visual name="cell__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/cell__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <collision name="cell_col0">
+      <origin xyz="0 0 0.04" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.023" length="0.08"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

@@ -1,0 +1,62 @@
+<mujoco model="sliding_window">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="plastic_white" specular="0.5" shininess="0.66" metallic="0" roughness="0.34" rgba="0.9333333 0.9411765 0.945098 1"/>
+    <material name="glass_clear" specular="0.5" shininess="0.95" metallic="0" roughness="0.05" rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+    <material name="nickel_satin" specular="0.5" shininess="0.7" metallic="1" roughness="0.3" rgba="0.7254902 0.7058824 0.6666667 1"/>
+    <mesh name="frame__plastic_white" file="frame__plastic_white.obj" inertia="shell"/>
+    <mesh name="frame__glass_clear" file="frame__glass_clear.obj" inertia="shell"/>
+    <mesh name="frame__nickel_satin" file="frame__nickel_satin.obj" inertia="shell"/>
+    <mesh name="sash__plastic_white" file="sash__plastic_white.obj" inertia="shell"/>
+    <mesh name="sash__glass_clear" file="sash__glass_clear.obj" inertia="shell"/>
+    <mesh name="latch__nickel_satin" file="latch__nickel_satin.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="frame" pos="0 0 0">
+      <inertial pos="0.09907035 -0.0387715 0.0002444378" mass="16.63" fullinertia="1.63012 3.268254 1.654801 -0.02039193 0.002280751 0.0002448289"/>
+      <geom mesh="frame__plastic_white" material="plastic_white" class="visual"/>
+      <geom mesh="frame__glass_clear" material="glass_clear" class="visual"/>
+      <geom mesh="frame__nickel_satin" material="nickel_satin" class="visual"/>
+      <geom name="frame_col0" friction="0.4 0.005 0.0001" type="box" size="0.025 0.045 0.45" pos="-0.475 -0.049 0" class="collision"/>
+      <geom name="frame_col1" friction="0.4 0.005 0.0001" type="box" size="0.45 0.045 0.025" pos="0 -0.049 -0.425" class="collision"/>
+      <geom name="frame_col2" friction="0.4 0.005 0.0001" type="box" size="0.025 0.045 0.45" pos="0.475 -0.049 0" class="collision"/>
+      <geom name="frame_col3" friction="0.4 0.005 0.0001" type="box" size="0.45 0.045 0.025" pos="0 -0.049 0.425" class="collision"/>
+      <geom name="frame_col4" friction="0.4 0.005 0.0001" type="box" size="0.021 0.015 0.398" pos="-0.002 -0.027 0" class="collision"/>
+      <geom name="frame_col5" friction="0.4 0.005 0.0001" type="box" size="0.194 0.015 0.021" pos="0.213 -0.027 -0.377" class="collision"/>
+      <geom name="frame_col6" friction="0.4 0.005 0.0001" type="box" size="0.021 0.015 0.398" pos="0.428 -0.027 0" class="collision"/>
+      <geom name="frame_col7" friction="0.4 0.005 0.0001" type="box" size="0.194 0.015 0.021" pos="0.213 -0.027 0.377" class="collision"/>
+      <geom name="frame_col8" friction="0.35 0.005 0.0001" type="box" size="0.194 0.003 0.356" pos="0.213 -0.027 0" class="collision"/>
+      <geom name="frame_col9" friction="0.4 0.005 0.0001" type="box" size="0.005 0.005 0.0075" pos="-0.462 -0.099 0.1355" class="collision"/>
+      <body name="sash" pos="-0.213 -0.069 0">
+        <inertial pos="-0.001388535 -0.0001401274 -0.0001273885" mass="8.8" fullinertia="0.5930552 0.7733101 0.1809448 -0.0002671082 -0.0002428256 -2.450533e-05"/>
+        <joint name="sash_slide" type="slide" axis="1 0 0" damping="18" frictionloss="6" armature="0.05" range="0 0.4"/>
+        <geom mesh="sash__plastic_white" material="plastic_white" class="visual"/>
+        <geom mesh="sash__glass_clear" material="glass_clear" class="visual"/>
+        <geom name="sash_col0" friction="0.4 0.005 0.0001" type="box" size="0.021 0.015 0.398" pos="-0.215 0 0" class="collision"/>
+        <geom name="sash_col1" friction="0.4 0.005 0.0001" type="box" size="0.194 0.015 0.021" pos="0 0 -0.377" class="collision"/>
+        <geom name="sash_col2" friction="0.4 0.005 0.0001" type="box" size="0.021 0.015 0.398" pos="0.215 0 0" class="collision"/>
+        <geom name="sash_col3" friction="0.4 0.005 0.0001" type="box" size="0.194 0.015 0.021" pos="0 0 0.377" class="collision"/>
+        <geom name="sash_col4" friction="0.35 0.005 0.0001" type="box" size="0.194 0.003 0.356" class="collision"/>
+        <geom name="sash_col5" friction="0.4 0.005 0.0001" type="box" size="0.006 0.008 0.09" pos="-0.218 -0.022 -0.02" class="collision"/>
+        <body name="latch" pos="-0.215 -0.0155 0.15">
+          <inertial pos="-0.0129983 -0.01051742 -0.00111183" mass="0.06" fullinertia="3.617507e-06 2.286827e-05 2.239934e-05 -3.495951e-06 -2.201536e-06 -2.990316e-07"/>
+          <joint name="latch_turn" type="hinge" axis="0 1 0" damping="0.003" frictionloss="0.1" armature="0.0002" range="0 1.570796"/>
+          <geom mesh="latch__nickel_satin" material="nickel_satin" class="visual"/>
+          <geom name="latch_col0" friction="0.4 0.005 0.0001" type="cylinder" size="0.011 0.007" pos="0 -0.007 0" quat="0.7071068 0.7071068 0 0" class="collision"/>
+          <geom name="latch_col1" friction="0.4 0.005 0.0001" type="box" size="0.026 0.003 0.005" pos="-0.024 -0.015 0" class="collision"/>
+          <geom name="latch_col2" friction="0.4 0.005 0.0001" type="box" size="0.004 0.003 0.011" pos="-0.046 -0.015 -0.01" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

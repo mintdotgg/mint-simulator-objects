@@ -1,0 +1,570 @@
+#usda 1.0
+(
+    defaultPrim = "microwave_countertop"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "microwave_countertop" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "steel_dark" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.45
+        }
+
+        def Material "enamel_white" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.32
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.38
+        }
+
+        def Material "rubber_black" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.8
+            float physics:restitution = 0.25
+            float physics:staticFriction = 0.95
+        }
+
+        def Material "plastic_black" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "stainless" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.36
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.42
+        }
+
+        def Material "glass_clear" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.28
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.35
+        }
+
+        def Material "plastic_grey" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+    }
+
+    over "body" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.08509958, 0.025524577, 0.14269173)
+        float3 physics:diagonalInertia = (0.1815396, 0.28501603, 0.3199235)
+        float physics:mass = 9.44
+        quatf physics:principalAxes = (0.9952582, 0.007759858, -0.011906731, -0.09622398)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/steel_dark> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.483, 0.336, 0.01)
+                double3 xformOp:translate = (0, 0.017, 0.276)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/steel_dark> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.483, 0.336, 0.014)
+                double3 xformOp:translate = (0, 0.017, 0.017)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/steel_dark> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.012, 0.336, 0.261)
+                double3 xformOp:translate = (-0.2355, 0.017, 0.1405)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/steel_dark> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.137, 0.335, 0.259)
+                double3 xformOp:translate = (0.173, 0.0175, 0.14450000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/steel_dark> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.463, 0.012, 0.259)
+                double3 xformOp:translate = (0, 0.179, 0.14450000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/enamel_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.334, 0.322, 0.008)
+                double3 xformOp:translate = (-0.0625, 0.011000000000000001, 0.028)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "cyl_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.013, -0.013, -0.005), (0.013, 0.013, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/rubber_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.013
+                double3 xformOp:translate = (-0.2, -0.113, 0.005)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_11" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.013, -0.013, -0.005), (0.013, 0.013, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/rubber_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.013
+                double3 xformOp:translate = (-0.2, 0.14700000000000002, 0.005)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_12" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.013, -0.013, -0.005), (0.013, 0.013, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/rubber_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.013
+                double3 xformOp:translate = (0.2, -0.113, 0.005)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_13" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.013, -0.013, -0.005), (0.013, 0.013, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/rubber_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.013
+                double3 xformOp:translate = (0.2, 0.14700000000000002, 0.005)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "box_23" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.12, 0.033, 0.27)
+                double3 xformOp:translate = (0.1815, -0.1685, 0.14550000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "door" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.18129043, -0.0023996104, 0.1345)
+        float3 physics:diagonalInertia = (0.011113854, 0.022071203, 0.03234622)
+        float physics:mass = 1.95
+        quatf physics:principalAxes = (0.013960503, 0.013960503, 0.70696896, 0.70696896)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.3585, 0.032, 0.269)
+                double3 xformOp:translate = (0.17124999999999999, 0, 0.1345)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Capsule "capsule_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0075, -0.0075, -0.0925), (0.0075, 0.0075, 0.0925)]
+                double height = 0.17
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0075
+                double3 xformOp:translate = (0.32849999999999996, -0.046, 0.1345)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0058, -0.0058, -0.015), (0.0058, 0.0058, 0.015)]
+                double height = 0.03
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0058
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.32849999999999996, -0.031, 0.05850000000000001)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0058, -0.0058, -0.015), (0.0058, 0.0058, 0.015)]
+                double height = 0.03
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0058
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.32849999999999996, -0.031, 0.21050000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "turntable" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0.013554006)
+        float3 physics:diagonalInertia = (0.0039988635, 0.0039988635, 0.007987718)
+        float physics:mass = 1.05
+        quatf physics:principalAxes = (1, 0, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.128, -0.128, -0.003), (0.128, 0.128, 0.003)]
+                double height = 0.006
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/glass_clear> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.128
+                double3 xformOp:translate = (0, 0, 0.013)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+
+    over "knob_power" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.008708006, -5.332116e-19)
+        float3 physics:diagonalInertia = (0.0000036035972, 0.0000036035972, 0.000005710188)
+        float physics:mass = 0.028
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0205, -0.0205, -0.009), (0.0205, 0.0205, 0.009)]
+                double height = 0.018
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0205
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.009, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "knob_timer" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.008708006, -5.332116e-19)
+        float3 physics:diagonalInertia = (0.0000036035972, 0.0000036035972, 0.000005710188)
+        float physics:mass = 0.028
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0205, -0.0205, -0.009), (0.0205, 0.0205, 0.009)]
+                double height = 0.018
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0205
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.009, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "button_start" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.0005, 0)
+        float3 physics:diagonalInertia = (7.2e-7, 0.00000562, 0.000006052)
+        float physics:mass = 0.012
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </microwave_countertop/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.074, 0.012, 0.024)
+                double3 xformOp:translate = (0, -0.0005, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsRevoluteJoint "door_hinge" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.002094395
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </microwave_countertop/body>
+            rel physics:body1 = </microwave_countertop/door>
+            point3f physics:localPos0 = (-0.2335, -0.169, 0.011)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 105
+            custom float physxJointAxis:angular:armature = 0.002
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.27
+            custom float physxJointAxis:angular:maxJointVelocity = 572.9578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.3
+        }
+
+        def PhysicsRevoluteJoint "turntable_spin" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00005235988
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </microwave_countertop/body>
+            rel physics:body1 = </microwave_countertop/turntable>
+            point3f physics:localPos0 = (-0.0625, 0.013, 0.032)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            custom float physxJointAxis:angular:armature = 0
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0054
+            custom float physxJointAxis:angular:maxJointVelocity = 2864.789
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.006
+        }
+
+        def PhysicsRevoluteJoint "knob_power_turn" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </microwave_countertop/body>
+            rel physics:body1 = </microwave_countertop/knob_power>
+            point3f physics:localPos0 = (0.1815, -0.1852, 0.18)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 300
+            custom float physxJointAxis:angular:armature = 0.0002
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0162
+            custom float physxJointAxis:angular:maxJointVelocity = 2291.8313
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.018
+        }
+
+        def PhysicsRevoluteJoint "knob_timer_turn" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.000034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </microwave_countertop/body>
+            rel physics:body1 = </microwave_countertop/knob_timer>
+            point3f physics:localPos0 = (0.1815, -0.1852, 0.109)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 300
+            custom float physxJointAxis:angular:armature = 0.0002
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0162
+            custom float physxJointAxis:angular:maxJointVelocity = 2291.8313
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.018
+        }
+
+        def PhysicsPrismaticJoint "button_start_press" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 3
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 900
+            float drive:linear:physics:targetPosition = -0.0025
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </microwave_countertop/body>
+            rel physics:body1 = </microwave_countertop/button_start>
+            point3f physics:localPos0 = (0.1815, -0.185, 0.048)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.0035
+            custom float physxJointAxis:linear:armature = 0.02
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 0.09
+            custom float physxJointAxis:linear:maxJointVelocity = 2.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 0.1
+        }
+    }
+}
+

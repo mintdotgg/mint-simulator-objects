@@ -1,0 +1,56 @@
+<mujoco model="laptop_14in">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="aluminium" specular="0.5" shininess="0.67" metallic="1" roughness="0.33" rgba="0.8352941 0.8470588 0.854902 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="plastic_grey" specular="0.5" shininess="0.55" metallic="0" roughness="0.45" rgba="0.4352941 0.4588235 0.4823529 1"/>
+    <material name="glass_dark" specular="0.5" shininess="0.94" metallic="0" roughness="0.06" rgba="0.04705882 0.05490196 0.0627451 1"/>
+    <material name="steel_dark" specular="0.5" shininess="0.54" metallic="0.35" roughness="0.46" rgba="0.1686275 0.1803922 0.2 1"/>
+    <mesh name="base__aluminium" file="base__aluminium.obj" inertia="shell"/>
+    <mesh name="base__rubber_black" file="base__rubber_black.obj" inertia="shell"/>
+    <mesh name="base__plastic_black" file="base__plastic_black.obj" inertia="shell"/>
+    <mesh name="base__ink_black" file="base__ink_black.obj" inertia="shell"/>
+    <mesh name="base__plastic_grey" file="base__plastic_grey.obj" inertia="shell"/>
+    <mesh name="lid__aluminium" file="lid__aluminium.obj" inertia="shell"/>
+    <mesh name="lid__glass_dark" file="lid__glass_dark.obj" inertia="shell"/>
+    <mesh name="lid__steel_dark" file="lid__steel_dark.obj" inertia="shell"/>
+    <mesh name="lid__plastic_black" file="lid__plastic_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <inertial pos="0 0 0.008851873" mass="1.04" fullinertia="0.004275903 0.008480035 0.0127204 0 0 0"/>
+      <freejoint name="laptop_14in_free"/>
+      <geom mesh="base__aluminium" material="aluminium" class="visual"/>
+      <geom mesh="base__rubber_black" material="rubber_black" class="visual"/>
+      <geom mesh="base__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="base__ink_black" material="ink_black" class="visual"/>
+      <geom mesh="base__plastic_grey" material="plastic_grey" class="visual"/>
+      <geom name="base_col0" friction="0.45 0.005 0.0001" type="box" size="0.156 0.1105 0.0071" pos="0 0 0.0089" class="collision"/>
+      <geom name="base_col1" friction="0.95 0.005 0.0001" type="box" size="0.02 0.004 0.0009" pos="-0.11 -0.09 0.0009" class="collision"/>
+      <geom name="base_col2" friction="0.95 0.005 0.0001" type="box" size="0.02 0.004 0.0009" pos="-0.11 0.09 0.0009" class="collision"/>
+      <geom name="base_col3" friction="0.95 0.005 0.0001" type="box" size="0.02 0.004 0.0009" pos="0.11 -0.09 0.0009" class="collision"/>
+      <geom name="base_col4" friction="0.95 0.005 0.0001" type="box" size="0.02 0.004 0.0009" pos="0.11 0.09 0.0009" class="collision"/>
+      <body name="lid" pos="0 0.1065 0.0178">
+        <inertial pos="0 -0.1062666 0.002908813" mass="0.36" fullinertia="0.001388827 0.002899023 0.00428643 0 -1.057559e-21 1.296596e-06"/>
+        <joint name="lid_hinge" type="hinge" axis="-1 0 0" damping="0.03" frictionloss="0.4" armature="0.0008" range="0 2.356194"/>
+        <geom mesh="lid__aluminium" material="aluminium" class="visual"/>
+        <geom mesh="lid__glass_dark" material="glass_dark" class="visual"/>
+        <geom mesh="lid__steel_dark" material="steel_dark" class="visual"/>
+        <geom mesh="lid__plastic_black" material="plastic_black" class="visual"/>
+        <geom name="lid_col0" friction="0.45 0.005 0.0001" type="box" size="0.156 0.1065 0.0023" pos="0 -0.1075 0.003" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

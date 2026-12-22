@@ -1,0 +1,857 @@
+#usda 1.0
+(
+    defaultPrim = "control_panel_estop"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "control_panel_estop" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "steel_grey" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.45
+        }
+
+        def Material "ink_white" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.1
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "plastic_black" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "steel_zinc" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.36
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.42
+        }
+
+        def Material "plastic_red" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.45
+        }
+
+        def Material "plastic_green" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.45
+        }
+    }
+
+    over "enclosure" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0022925977, -0.06487214, 0.0073701213)
+        float3 physics:diagonalInertia = (0.10632666, 0.15598811, 0.19904947)
+        float physics:mass = 7.43
+        quatf physics:principalAxes = (0.501159, 0.5052815, -0.48896766, 0.5044213)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.3, 0.006, 0.4)
+                double3 xformOp:translate = (0, -0.003, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.194, 0.4)
+                double3 xformOp:translate = (-0.147, -0.10300000000000001, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.3, 0.194, 0.006)
+                double3 xformOp:translate = (0, -0.10300000000000001, -0.197)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.016, 0.003, 0.388)
+                double3 xformOp:translate = (-0.13599999999999998, -0.1985, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.288, 0.003, 0.016)
+                double3 xformOp:translate = (0, -0.1985, -0.186)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.194, 0.4)
+                double3 xformOp:translate = (0.147, -0.10300000000000001, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.3, 0.194, 0.006)
+                double3 xformOp:translate = (0, -0.10300000000000001, 0.197)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.016, 0.003, 0.388)
+                double3 xformOp:translate = (0.13599999999999998, -0.1985, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_8" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.288, 0.003, 0.016)
+                double3 xformOp:translate = (0, -0.1985, 0.186)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_11" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (-0.09, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_13" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (-0.0718, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_15" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (-0.053599999999999995, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_17" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (-0.035399999999999994, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_19" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (-0.017199999999999993, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_21" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/ink_white> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0174, 0.062, 0.082)
+                double3 xformOp:translate = (0.0010000000000000009, -0.052, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_23" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.052, 0.078, 0.078)
+                double3 xformOp:translate = (0.066, -0.061, 0.085)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "cyl_43" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0135, -0.0135, -0.008), (0.0135, 0.0135, 0.008)]
+                double height = 0.016
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0135
+                double3 xformOp:translate = (-0.07, -0.09, -0.20800000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_44" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.01, -0.01, -0.007), (0.01, 0.01, 0.007)]
+                double height = 0.014
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.01
+                double3 xformOp:translate = (-0.07, -0.09, -0.222)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_45" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0135, -0.0135, -0.008), (0.0135, 0.0135, 0.008)]
+                double height = 0.016
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0135
+                double3 xformOp:translate = (0, -0.09, -0.20800000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_46" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.01, -0.01, -0.007), (0.01, 0.01, 0.007)]
+                double height = 0.014
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.01
+                double3 xformOp:translate = (0, -0.09, -0.222)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_47" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0135, -0.0135, -0.008), (0.0135, 0.0135, 0.008)]
+                double height = 0.016
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0135
+                double3 xformOp:translate = (0.07, -0.09, -0.20800000000000002)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_48" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.01, -0.01, -0.007), (0.01, 0.01, 0.007)]
+                double height = 0.014
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.01
+                double3 xformOp:translate = (0.07, -0.09, -0.222)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+
+    over "door" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.152, -0.0055610756, 0.00005298133)
+        float3 physics:diagonalInertia = (0.01527053, 0.02734099, 0.042528134)
+        float physics:mass = 2.1
+        quatf physics:principalAxes = (0.49998876, 0.50001127, 0.50001127, -0.49998876)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.296, 0.015, 0.396)
+                double3 xformOp:translate = (0.152, -0.0055, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "cyl_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0148, -0.0148, -0.005), (0.0148, 0.0148, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0148
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.152, -0.018, 0.108)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0148, -0.0148, -0.0035), (0.0148, 0.0148, 0.0035)]
+                double height = 0.007
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0148
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.08399999999999999, -0.0165, -0.004)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_9" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0148, -0.0148, -0.0035), (0.0148, 0.0148, 0.0035)]
+                double height = 0.007
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0148
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.152, -0.0165, -0.004)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_12" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0148, -0.0148, -0.0035), (0.0148, 0.0148, 0.0035)]
+                double height = 0.007
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0148
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.22, -0.0165, -0.004)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_16" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0148, -0.0148, -0.0035), (0.0148, 0.0148, 0.0035)]
+                double height = 0.007
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0148
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.152, -0.0165, -0.112)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "estop" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.018825706, -1.152742e-18)
+        float3 physics:diagonalInertia = (0.0000022402137, 0.0000022402137, 0.0000025997074)
+        float physics:mass = 0.018
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.02, -0.02, -0.007), (0.02, 0.02, 0.007)]
+                double height = 0.014
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_red> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.02
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.023, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "button_start" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.006, 0)
+        float3 physics:diagonalInertia = (7.8048e-7, 7.8048e-7, 0.00000112896)
+        float physics:mass = 0.018
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0112, -0.0112, -0.006), (0.0112, 0.0112, 0.006)]
+                double height = 0.012
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_green> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0112
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.006, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "button_stop" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.006, 0)
+        float3 physics:diagonalInertia = (7.8048e-7, 7.8048e-7, 0.00000112896)
+        float physics:mass = 0.018
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0112, -0.0112, -0.006), (0.0112, 0.0112, 0.006)]
+                double height = 0.012
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_red> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0112
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.006, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "selector" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, -0.010339295, 0)
+        float3 physics:diagonalInertia = (0.0000012819863, 0.000001363882, 0.0000018593686)
+        float physics:mass = 0.02
+        quatf physics:principalAxes = (0.5, 0.5, 0.5, 0.5)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0112, -0.0112, -0.005), (0.0112, 0.0112, 0.005)]
+                double height = 0.01
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0112
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.005, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0078, 0.015, 0.027)
+                double3 xformOp:translate = (0, -0.017, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "latch" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0012346139, 0.0015314089, 0)
+        float3 physics:diagonalInertia = (0.0000042420575, 0.000011715367, 0.0000141181945)
+        float physics:mass = 0.06
+        quatf physics:principalAxes = (6.123234e-17, -0.62741035, 0.77868885, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cylinder "cyl_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0115, -0.0115, -0.003), (0.0115, 0.0115, 0.003)]
+                double height = 0.006
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0115
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0, -0.003, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.032, 0.012, 0.0085)
+                double3 xformOp:translate = (0, -0.011, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </control_panel_estop/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.0305, 0.003, 0.015)
+                double3 xformOp:translate = (0.00825, 0.0225, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsFixedJoint "mount"
+        {
+            rel physics:body1 = </control_panel_estop/enclosure>
+        }
+
+        def PhysicsRevoluteJoint "door_hinge" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0026179939
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/enclosure>
+            rel physics:body1 = </control_panel_estop/door>
+            point3f physics:localPos0 = (-0.152, -0.204, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -0, 0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, -0, 0.70710677, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 125
+            custom float physxJointAxis:angular:armature = 0
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.108
+            custom float physxJointAxis:angular:maxJointVelocity = 572.9578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.12
+        }
+
+        def PhysicsPrismaticJoint "estop_press" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 6
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 2200
+            float drive:linear:physics:targetPosition = -0.0045454544
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/door>
+            rel physics:body1 = </control_panel_estop/estop>
+            point3f physics:localPos0 = (0.152, -0.013, 0.108)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.005
+            custom float physxJointAxis:linear:armature = 0.03
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 0.18
+            custom float physxJointAxis:linear:maxJointVelocity = 2.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 0.2
+        }
+
+        def PhysicsPrismaticJoint "button_start_press" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 6
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 1100
+            float drive:linear:physics:targetPosition = -0.0022727272
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/door>
+            rel physics:body1 = </control_panel_estop/button_start>
+            point3f physics:localPos0 = (0.084, -0.013, -0.004)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.004
+            custom float physxJointAxis:linear:armature = 0.03
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 0.18
+            custom float physxJointAxis:linear:maxJointVelocity = 2.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 0.2
+        }
+
+        def PhysicsPrismaticJoint "button_stop_press" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 6
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 1100
+            float drive:linear:physics:targetPosition = -0.0022727272
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/door>
+            rel physics:body1 = </control_panel_estop/button_stop>
+            point3f physics:localPos0 = (0.22, -0.013, -0.004)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.004
+            custom float physxJointAxis:linear:armature = 0.03
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 0.18
+            custom float physxJointAxis:linear:maxJointVelocity = 2.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 0.2
+        }
+
+        def PhysicsRevoluteJoint "selector_turn" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00005235988
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/door>
+            rel physics:body1 = </control_panel_estop/selector>
+            point3f physics:localPos0 = (0.152, -0.013, -0.112)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = -45
+            float physics:upperLimit = 45
+            custom float physxJointAxis:angular:armature = 0.0002
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.045
+            custom float physxJointAxis:angular:maxJointVelocity = 2291.8313
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.05
+        }
+
+        def PhysicsRevoluteJoint "latch_turn" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00005235988
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </control_panel_estop/door>
+            rel physics:body1 = </control_panel_estop/latch>
+            point3f physics:localPos0 = (0.27, -0.013, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 90
+            custom float physxJointAxis:angular:armature = 0.0002
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.072
+            custom float physxJointAxis:angular:maxJointVelocity = 2291.8313
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.08
+        }
+    }
+}
+

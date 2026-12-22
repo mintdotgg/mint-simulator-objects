@@ -1,0 +1,4887 @@
+{
+ "simulator": "MuJoCo 4.2.0",
+ "results": {
+  "tool_cabinet_5drawer": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 46.96,
+    "unit": "kg",
+    "need": "within 0.2% of 46.960",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0002,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0025,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0172,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide reaches its full range",
+    "value": 99.3621,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide comes back",
+    "value": 99.3619,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide stops at its limit",
+    "value": 0.0103,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide reaches its full range",
+    "value": 99.3562,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide comes back",
+    "value": 99.3559,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide stops at its limit",
+    "value": 0.0115,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide reaches its full range",
+    "value": 99.3496,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide comes back",
+    "value": 99.3494,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide stops at its limit",
+    "value": 0.0151,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide reaches its full range",
+    "value": 99.3496,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide comes back",
+    "value": 99.3495,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide stops at its limit",
+    "value": 0.0153,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide reaches its full range",
+    "value": 99.3497,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide comes back",
+    "value": 99.3495,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide stops at its limit",
+    "value": 0.0158,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull to start a drawer",
+    "value": 4.62,
+    "unit": "N",
+    "need": "2.5 to 8",
+    "ok": true
+   },
+   {
+    "test": "a drawer with 5 kg inside opens fully",
+    "value": 380.0,
+    "unit": "mm",
+    "need": "> 370",
+    "ok": true
+   },
+   {
+    "test": "its load rides along",
+    "value": 0.9666,
+    "unit": "mm slip",
+    "need": "< 50",
+    "ok": true
+   },
+   {
+    "test": "rolls when pushed by its handle, 55 N",
+    "value": 3.4083,
+    "unit": "m in 2.5 s",
+    "need": "> 0.8",
+    "ok": true
+   },
+   {
+    "test": "does not tip while rolling",
+    "value": 0.0025,
+    "unit": "deg",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "its wheels roll instead of sliding",
+    "value": 0.0073,
+    "unit": "% slip",
+    "need": "< 5",
+    "ok": true
+   }
+  ],
+  "door_lever_36x80": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 54.8632,
+    "unit": "kg",
+    "need": "within 0.2% of 54.863",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.1331,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.9948,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.9948,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its full range",
+    "value": 100.0215,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_turn springs back",
+    "value": -0.0169,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "lever_turn stops at its limit under twice that force",
+    "value": 0.017,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "latch_slide reaches its full range",
+    "value": 100.1627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_slide springs back",
+    "value": -0.2942,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "latch_slide stops at its limit under twice that force",
+    "value": 0.108,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "holds shut against a 60 N pull, lever at rest",
+    "value": 0.1592,
+    "unit": "deg open",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "push on the lever tip to unlatch it",
+    "value": 24.22,
+    "unit": "N",
+    "need": "8 to 30",
+    "ok": true
+   },
+   {
+    "test": "the lever draws the bolt in",
+    "value": 12.2348,
+    "unit": "mm",
+    "need": "> 11.8",
+    "ok": true
+   },
+   {
+    "test": "then a 14 N pull opens the door",
+    "value": 79.466,
+    "unit": "deg open after 4 s",
+    "need": "> 60",
+    "ok": true
+   },
+   {
+    "test": "pushed shut, it latches by itself",
+    "value": 0.0,
+    "unit": "deg open",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "and holds against 60 N again",
+    "value": 0.1592,
+    "unit": "deg open",
+    "need": "< 0.8",
+    "ok": true
+   }
+  ],
+  "microwave_countertop": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 12.508,
+    "unit": "kg",
+    "need": "within 0.2% of 12.508",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0001,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0012,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0587,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.4192,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.419,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0023,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn reaches its full range",
+    "value": 99.3503,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn comes back",
+    "value": 99.3503,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn stops at its limit",
+    "value": 0.0178,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn reaches its full range",
+    "value": 99.3503,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn comes back",
+    "value": 99.3503,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn stops at its limit",
+    "value": 0.0178,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its full range",
+    "value": 100.7478,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "button_start_press springs back",
+    "value": -1.6758,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press stops at its limit under twice that force",
+    "value": 0.1322,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open the door",
+    "value": 1.698,
+    "unit": "N",
+    "need": "0.5 to 5",
+    "ok": true
+   },
+   {
+    "test": "stays put on the counter while it is opened",
+    "value": 0.0028,
+    "unit": "mm",
+    "need": "< 2",
+    "ok": true
+   },
+   {
+    "test": "the door stays where you leave it",
+    "value": 0.0,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "a 0.45 kg load turns with the plate",
+    "value": 0.0689,
+    "unit": "deg slip",
+    "need": "< 6",
+    "ok": true
+   },
+   {
+    "test": "start button travel at 6 N",
+    "value": 3.516,
+    "unit": "mm",
+    "need": "> 3.2",
+    "ok": true
+   },
+   {
+    "test": "the heavy side is the control side",
+    "value": 51.8269,
+    "unit": "mm right of centre",
+    "need": "> 40",
+    "ok": true
+   }
+  ],
+  "control_panel_estop": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 9.664,
+    "unit": "kg",
+    "need": "within 0.2% of 9.664",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.1472,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.761,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.7609,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0011,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "estop_press reaches its full range",
+    "value": 101.1975,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "estop_press springs back",
+    "value": -2.9442,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "estop_press stops at its limit under twice that force",
+    "value": 0.23,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its full range",
+    "value": 100.6158,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "button_start_press springs back",
+    "value": -1.1039,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press stops at its limit under twice that force",
+    "value": 0.1196,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press reaches its full range",
+    "value": 100.6182,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press springs back",
+    "value": -1.1081,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press stops at its limit under twice that force",
+    "value": 0.12,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "selector_turn reaches its full range",
+    "value": 99.497,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "selector_turn comes back",
+    "value": 99.4961,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "selector_turn stops at its limit",
+    "value": 0.0231,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its full range",
+    "value": 99.577,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_turn comes back",
+    "value": 99.583,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_turn stops at its limit",
+    "value": 0.0257,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "latched, the door holds against a 60 N pull",
+    "value": 0.1969,
+    "unit": "deg open",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "latch turned, a 4 N pull opens it",
+    "value": 87.1417,
+    "unit": "deg open after 4 s",
+    "need": "> 60",
+    "ok": true
+   },
+   {
+    "test": "the E-stop ignores an 8 N touch",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.15",
+    "ok": true
+   },
+   {
+    "test": "the E-stop bottoms out at 25 N",
+    "value": 5.068,
+    "unit": "mm",
+    "need": "4.8 to 5.3",
+    "ok": true
+   },
+   {
+    "test": "start button travel at 8 N",
+    "value": 4.0197,
+    "unit": "mm",
+    "need": "> 3.7",
+    "ok": true
+   }
+  ],
+  "parcel_box_12x9x6": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 0.2287,
+    "unit": "kg",
+    "need": "within 0.2% of 0.229",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.3188,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0037,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "flap_front_fold reaches its full range",
+    "value": 100.0048,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "flap_front_fold stops at its limit under twice that force",
+    "value": 0.0164,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "flap_back_fold reaches its full range",
+    "value": 100.0048,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "flap_back_fold stops at its limit under twice that force",
+    "value": 0.0164,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "flap_left_fold reaches its full range",
+    "value": 100.0048,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "flap_left_fold stops at its limit under twice that force",
+    "value": 0.017,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "flap_right_fold reaches its full range",
+    "value": 100.0048,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "flap_right_fold stops at its limit under twice that force",
+    "value": 0.017,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.1573,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "its flaps spring open like fresh cardboard",
+    "value": 103.2385,
+    "unit": "deg, the smallest",
+    "need": "60 to 120",
+    "ok": true
+   },
+   {
+    "test": "folds shut, short flaps under long ones",
+    "value": 0.0001,
+    "unit": "deg from flat",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "standing, it holds 5 kg",
+    "value": -0.1681,
+    "unit": "mm from resting on the bottom",
+    "need": "within 2",
+    "ok": true
+   },
+   {
+    "test": "lifted by its ends with 2 kg inside",
+    "value": 355.7099,
+    "unit": "mm high",
+    "need": "> 200",
+    "ok": true
+   }
+  ],
+  "kitchen_base_cabinet": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 80.6,
+    "unit": "kg",
+    "need": "within 0.2% of 80.600",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge reaches its full range",
+    "value": 99.7558,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge comes back",
+    "value": 99.7557,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge stops at its limit",
+    "value": 0.0009,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge reaches its full range",
+    "value": 99.7558,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge comes back",
+    "value": 99.7557,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge stops at its limit",
+    "value": 0.0009,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its full range",
+    "value": 99.4497,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide comes back",
+    "value": 99.4496,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide stops at its limit",
+    "value": 0.0076,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull to start the drawer",
+    "value": 6.18,
+    "unit": "N",
+    "need": "3 to 12",
+    "ok": true
+   },
+   {
+    "test": "a drawer with 10 kg inside opens fully",
+    "value": 420.0,
+    "unit": "mm",
+    "need": "> 410",
+    "ok": true
+   },
+   {
+    "test": "its load rides along",
+    "value": 0.0,
+    "unit": "mm slip",
+    "need": "< 50",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open a door",
+    "value": 1.955,
+    "unit": "N",
+    "need": "0.4 to 5",
+    "ok": true
+   },
+   {
+    "test": "a door stays where you leave it",
+    "value": 0.0,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "the shelf holds 20 kg",
+    "value": -0.0032,
+    "unit": "mm from resting on it",
+    "need": "within 1",
+    "ok": true
+   }
+  ],
+  "refrigerator_top_freezer": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 73.8,
+    "unit": "kg",
+    "need": "within 0.2% of 73.800",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0012,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0001,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge reaches its full range",
+    "value": 99.9702,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge comes back",
+    "value": 99.9702,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge stops at its limit",
+    "value": 0.0004,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge reaches its full range",
+    "value": 99.8856,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge comes back",
+    "value": 99.8856,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge stops at its limit",
+    "value": 0.0007,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide reaches its full range",
+    "value": 99.3459,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide comes back",
+    "value": 99.3459,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide stops at its limit",
+    "value": 0.0128,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open the fridge",
+    "value": 3.066,
+    "unit": "N",
+    "need": "0.8 to 8",
+    "ok": true
+   },
+   {
+    "test": "stays put while it is opened",
+    "value": 0.0009,
+    "unit": "mm",
+    "need": "< 2",
+    "ok": true
+   },
+   {
+    "test": "a 1 kg bottle stays in the door as it swings open",
+    "value": 0.4386,
+    "unit": "mm moved in the bin",
+    "need": "< 25",
+    "ok": true
+   },
+   {
+    "test": "the door stays where you leave it",
+    "value": 0.0002,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "a glass shelf holds 10 kg",
+    "value": -0.0051,
+    "unit": "mm from resting on it",
+    "need": "within 1",
+    "ok": true
+   },
+   {
+    "test": "with the door fully open, the crisper slides out with 3 kg",
+    "value": 318.7384,
+    "unit": "mm",
+    "need": "> 310",
+    "ok": true
+   }
+  ],
+  "dishwasher_24in": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 30.8,
+    "unit": "kg",
+    "need": "within 0.2% of 30.800",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.117,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 100.0033,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit under twice that force",
+    "value": 0.0049,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide reaches its full range",
+    "value": 99.3545,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide comes back",
+    "value": 99.3544,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide stops at its limit",
+    "value": 0.0123,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide reaches its full range",
+    "value": 99.3504,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide comes back",
+    "value": 99.3503,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide stops at its limit",
+    "value": 0.0152,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open the door",
+    "value": 6.912,
+    "unit": "N",
+    "need": "3 to 35",
+    "ok": true
+   },
+   {
+    "test": "the door stays half open",
+    "value": 0.0091,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "a closed door keeps the racks in against 20 N",
+    "value": 28.5911,
+    "unit": "mm moved",
+    "need": "< 30",
+    "ok": true
+   },
+   {
+    "test": "with the door down, the lower rack rolls out with 6 kg",
+    "value": 459.4667,
+    "unit": "mm",
+    "need": "> 450",
+    "ok": true
+   },
+   {
+    "test": "the plates ride along",
+    "value": 0.0,
+    "unit": "mm slip",
+    "need": "< 50",
+    "ok": true
+   }
+  ],
+  "washer_front_load": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 68.212,
+    "unit": "kg",
+    "need": "within 0.2% of 68.212",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0011,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0586,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.6868,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.6868,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0016,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide reaches its full range",
+    "value": 99.3501,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide comes back",
+    "value": 99.3501,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide stops at its limit",
+    "value": 0.0298,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn reaches its full range",
+    "value": 99.3595,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn comes back",
+    "value": 99.3595,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn stops at its limit",
+    "value": 0.0201,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its full range",
+    "value": 100.8127,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "button_start_press springs back",
+    "value": -1.9541,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press stops at its limit under twice that force",
+    "value": 0.1239,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open the door",
+    "value": 2.076,
+    "unit": "N",
+    "need": "0.4 to 6",
+    "ok": true
+   },
+   {
+    "test": "stays put while it is opened",
+    "value": 0.0006,
+    "unit": "mm",
+    "need": "< 2",
+    "ok": true
+   },
+   {
+    "test": "the drum turns at 45 rpm with 1 kg inside",
+    "value": 44.5487,
+    "unit": "rpm",
+    "need": "40 to 50",
+    "ok": true
+   },
+   {
+    "test": "its lifters carry the load up and drop it",
+    "value": 205.3095,
+    "unit": "mm of rise",
+    "need": "> 100",
+    "ok": true
+   },
+   {
+    "test": "the load stays in the drum",
+    "value": 30.7259,
+    "unit": "mm from its middle",
+    "need": "< 170",
+    "ok": true
+   },
+   {
+    "test": "start button travel at 6 N",
+    "value": 3.0279,
+    "unit": "mm",
+    "need": "> 2.7",
+    "ok": true
+   }
+  ],
+  "toaster_2slice": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 1.533,
+    "unit": "kg",
+    "need": "within 0.2% of 1.533",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0011,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0499,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_slide reaches its full range",
+    "value": 100.0395,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_slide springs back",
+    "value": -0.0282,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "lever_slide stops at its limit under twice that force",
+    "value": 0.08,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn reaches its full range",
+    "value": 99.3585,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn comes back",
+    "value": 99.3585,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn stops at its limit",
+    "value": 0.0184,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press reaches its full range",
+    "value": 100.7498,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press springs back",
+    "value": -1.662,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press stops at its limit under twice that force",
+    "value": 0.115,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide reaches its full range",
+    "value": 99.3612,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide comes back",
+    "value": 99.3612,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide stops at its limit",
+    "value": 0.0563,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "lever travel at 9 N",
+    "value": 72.0394,
+    "unit": "mm",
+    "need": "> 70",
+    "ok": true
+   },
+   {
+    "test": "stands firm while the lever is pressed",
+    "value": 0.0005,
+    "unit": "deg",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "the lever springs back",
+    "value": -0.0203,
+    "unit": "mm left",
+    "need": "< 2",
+    "ok": true
+   },
+   {
+    "test": "the lever lowers a slice of bread",
+    "value": 66.9587,
+    "unit": "mm",
+    "need": "> 60",
+    "ok": true
+   },
+   {
+    "test": "and brings it back up",
+    "value": -0.0,
+    "unit": "mm from where it was",
+    "need": "within 12",
+    "ok": true
+   }
+  ],
+  "pedal_bin_30l": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 3.48,
+    "unit": "kg",
+    "need": "within 0.2% of 3.480",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0001,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0044,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0481,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its full range",
+    "value": 99.6346,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 99.9974,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge stops at its limit",
+    "value": 0.0064,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "pedal_press reaches its full range",
+    "value": 100.0804,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "pedal_press springs back",
+    "value": -0.0145,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "pedal_press stops at its limit under twice that force",
+    "value": 0.0194,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "press on the pedal to open the lid",
+    "value": 41.88,
+    "unit": "N",
+    "need": "12 to 50",
+    "ok": true
+   },
+   {
+    "test": "a 50 N press opens it fully",
+    "value": 78.0009,
+    "unit": "deg",
+    "need": "> 70",
+    "ok": true
+   },
+   {
+    "test": "the bin does not tip",
+    "value": 0.0059,
+    "unit": "deg",
+    "need": "< 1.5",
+    "ok": true
+   },
+   {
+    "test": "let go, the lid falls shut",
+    "value": -0.0021,
+    "unit": "deg open",
+    "need": "< 1.5",
+    "ok": true
+   },
+   {
+    "test": "what you drop in lands in the bin",
+    "value": 64.9835,
+    "unit": "mm high",
+    "need": "< 120",
+    "ok": true
+   }
+  ],
+  "tote_attached_lid": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 3.34,
+    "unit": "kg",
+    "need": "within 0.2% of 3.340",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0009,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.066,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge reaches its full range",
+    "value": 99.9998,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge comes back",
+    "value": 99.9986,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge stops at its limit",
+    "value": 0.0109,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge reaches its full range",
+    "value": 99.9998,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge comes back",
+    "value": 99.9986,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge stops at its limit",
+    "value": 0.0109,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "lifted by its grips with 25 kg inside",
+    "value": 399.9715,
+    "unit": "mm high",
+    "need": "> 250",
+    "ok": true
+   },
+   {
+    "test": "the lids fold back and hang down the sides",
+    "value": 262.0005,
+    "unit": "deg, smaller of the two",
+    "need": "> 240",
+    "ok": true
+   },
+   {
+    "test": "it closes over a 250 mm tall load",
+    "value": 0.0038,
+    "unit": "deg open",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "kitchen_tap": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 1.615,
+    "unit": "kg",
+    "need": "within 0.2% of 1.615",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel reaches its full range",
+    "value": 99.3474,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel comes back",
+    "value": 99.3477,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel stops at its limit",
+    "value": 0.0129,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn reaches its full range",
+    "value": 99.6246,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn comes back",
+    "value": 99.624,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn stops at its limit",
+    "value": 0.0211,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "lever_lift reaches its full range",
+    "value": 99.7766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_lift comes back",
+    "value": 99.71,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_lift stops at its limit",
+    "value": 0.0212,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "push at the spout tip to swing it",
+    "value": 2.02,
+    "unit": "N",
+    "need": "0.8 to 5",
+    "ok": true
+   },
+   {
+    "test": "the spout stays where you leave it",
+    "value": 0.0,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "push to open the lever",
+    "value": 1.53,
+    "unit": "N",
+    "need": "0.5 to 4",
+    "ok": true
+   },
+   {
+    "test": "the lever stays where you leave it",
+    "value": 0.0188,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   }
+  ],
+  "valve_station": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 4.37,
+    "unit": "kg",
+    "need": "within 0.2% of 4.370",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0048,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its full range",
+    "value": 99.7026,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_turn comes back",
+    "value": 99.7026,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lever_turn stops at its limit",
+    "value": 0.0383,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn reaches its full range",
+    "value": 99.3367,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn comes back",
+    "value": 99.3376,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn stops at its limit",
+    "value": 0.0204,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "stem_rise reaches its full range",
+    "value": 99.0092,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "stem_rise comes back",
+    "value": 99.9616,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "stem_rise stops at its limit",
+    "value": 0.023,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "push at the end of the lever to turn it",
+    "value": 14.82,
+    "unit": "N",
+    "need": "8 to 22",
+    "ok": true
+   },
+   {
+    "test": "the lever stays half open",
+    "value": 0.0,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "it stops at a quarter turn",
+    "value": 90.0224,
+    "unit": "deg",
+    "need": "89 to 91",
+    "ok": true
+   },
+   {
+    "test": "four turns of the wheel lift the stem",
+    "value": 11.9645,
+    "unit": "mm",
+    "need": "11.5 to 12.5",
+    "ok": true
+   },
+   {
+    "test": "two turns back lower it by half",
+    "value": 6.0061,
+    "unit": "mm",
+    "need": "5.5 to 6.6",
+    "ok": true
+   }
+  ],
+  "toolbox_19in": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 3.13,
+    "unit": "kg",
+    "need": "within 0.2% of 3.130",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0004,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0013,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0667,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its full range",
+    "value": 99.9977,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 99.9963,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge stops at its limit",
+    "value": 0.0113,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open reaches its full range",
+    "value": 99.4071,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open comes back",
+    "value": 99.5178,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open stops at its limit",
+    "value": 0.0219,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open reaches its full range",
+    "value": 99.4071,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open comes back",
+    "value": 99.5178,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open stops at its limit",
+    "value": 0.0219,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "handle_fold reaches its full range",
+    "value": 99.9945,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "handle_fold comes back",
+    "value": 99.6588,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "handle_fold stops at its limit",
+    "value": 0.0199,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "latched, the lid holds against a 40 N lift",
+    "value": 0.9666,
+    "unit": "deg open",
+    "need": "< 1.5",
+    "ok": true
+   },
+   {
+    "test": "unlatched, lift at the front edge to open it",
+    "value": 7.94,
+    "unit": "N",
+    "need": "2 to 14",
+    "ok": true
+   },
+   {
+    "test": "carried by its handle with 8 kg inside",
+    "value": 435.2631,
+    "unit": "mm high",
+    "need": "> 250",
+    "ok": true
+   },
+   {
+    "test": "and the lid stays shut",
+    "value": -0.0121,
+    "unit": "deg open",
+    "need": "< 1.5",
+    "ok": true
+   }
+  ],
+  "oven_range_30in": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 81.72,
+    "unit": "kg",
+    "need": "within 0.2% of 81.720",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.1872,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0012,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn reaches its full range",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn comes back",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn stops at its limit",
+    "value": 0.023,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn reaches its full range",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn comes back",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn stops at its limit",
+    "value": 0.023,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn reaches its full range",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn comes back",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn stops at its limit",
+    "value": 0.023,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn reaches its full range",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn comes back",
+    "value": 99.3879,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn stops at its limit",
+    "value": 0.023,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 100.0047,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit under twice that force",
+    "value": 0.0067,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "rack_slide reaches its full range",
+    "value": 99.3491,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_slide comes back",
+    "value": 99.3491,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "rack_slide stops at its limit",
+    "value": 0.0198,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its full range",
+    "value": 99.3485,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide comes back",
+    "value": 99.3484,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide stops at its limit",
+    "value": 0.0128,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull at the handle to open the door",
+    "value": 9.57,
+    "unit": "N",
+    "need": "5 to 45",
+    "ok": true
+   },
+   {
+    "test": "the door stays down",
+    "value": 0.006,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "it does not tip with the door down",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "a closed door keeps the rack in against 12 N",
+    "value": 40.5414,
+    "unit": "mm moved",
+    "need": "< 50",
+    "ok": true
+   },
+   {
+    "test": "with the door down, the rack slides out with 6 kg",
+    "value": 298.995,
+    "unit": "mm",
+    "need": "> 290",
+    "ok": true
+   },
+   {
+    "test": "the load rides along",
+    "value": 0.0016,
+    "unit": "mm slip",
+    "need": "< 50",
+    "ok": true
+   }
+  ],
+  "laptop_14in": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 1.4,
+    "unit": "kg",
+    "need": "within 0.2% of 1.400",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0009,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0653,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its full range",
+    "value": 99.9042,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 99.9973,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge stops at its limit",
+    "value": 0.0187,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "lift at the front edge to open it",
+    "value": 4.092,
+    "unit": "N",
+    "need": "1 to 6",
+    "ok": true
+   },
+   {
+    "test": "the base stays down while it opens",
+    "value": 0.0001,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "the screen stays at 40 degrees",
+    "value": 0.1375,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "the screen stays at 110 degrees",
+    "value": 0.0568,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   }
+  ],
+  "office_chair": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 13.95,
+    "unit": "kg",
+    "need": "within 0.2% of 13.950",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0035,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0017,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0198,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0497,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt reaches its full range",
+    "value": 100.0208,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt springs back",
+    "value": -0.0142,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt stops at its limit under twice that force",
+    "value": 0.0094,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "rolls when pushed at the seat, 30 N",
+    "value": 4.1404,
+    "unit": "m in 3 s",
+    "need": "> 0.4",
+    "ok": true
+   },
+   {
+    "test": "does not tip over while rolling",
+    "value": 1.3013,
+    "unit": "deg",
+    "need": "< 6",
+    "ok": true
+   },
+   {
+    "test": "push on an armrest to turn the seat",
+    "value": 3.078,
+    "unit": "N",
+    "need": "0.5 to 8",
+    "ok": true
+   },
+   {
+    "test": "the backrest leans under 40 N",
+    "value": 14.541,
+    "unit": "deg",
+    "need": "> 5",
+    "ok": true
+   },
+   {
+    "test": "and comes back up",
+    "value": -0.0028,
+    "unit": "deg left",
+    "need": "< 1",
+    "ok": true
+   }
+  ],
+  "breaker_panel": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 9.374,
+    "unit": "kg",
+    "need": "within 0.2% of 9.374",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.063,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.126,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.8624,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.8623,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0007,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "main_toggle reaches its full range",
+    "value": 99.4399,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "main_toggle comes back",
+    "value": 99.4118,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "main_toggle stops at its limit",
+    "value": 0.0154,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle reaches its full range",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle comes back",
+    "value": 99.769,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle stops at its limit",
+    "value": 0.0266,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "pull to open the door",
+    "value": 0.807,
+    "unit": "N",
+    "need": "0.2 to 3",
+    "ok": true
+   },
+   {
+    "test": "push to flip a breaker",
+    "value": 4.192,
+    "unit": "N",
+    "need": "1.5 to 10",
+    "ok": true
+   },
+   {
+    "test": "its neighbours do not move",
+    "value": 0.0,
+    "unit": "deg, the largest",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "it stays where it is put",
+    "value": 0.0,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "push to throw the main breaker",
+    "value": 15.664,
+    "unit": "N",
+    "need": "8 to 30",
+    "ok": true
+   }
+  ],
+  "exit_door_push_bar": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 66.555,
+    "unit": "kg",
+    "need": "within 0.2% of 66.555",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0346,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its full range",
+    "value": 99.9987,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge comes back",
+    "value": 99.9986,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "door_hinge stops at its limit",
+    "value": 0.0,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press reaches its full range",
+    "value": 100.0372,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press springs back",
+    "value": -0.0693,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press stops at its limit under twice that force",
+    "value": 0.0419,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "latch_slide reaches its full range",
+    "value": 100.1353,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_slide springs back",
+    "value": -0.256,
+    "unit": "% left",
+    "need": "< 3",
+    "ok": true
+   },
+   {
+    "test": "latch_slide stops at its limit under twice that force",
+    "value": 0.0989,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "holds shut against a 100 N push beside the bar",
+    "value": 0.1607,
+    "unit": "deg open",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "press on the bar to unlatch it",
+    "value": 53.4,
+    "unit": "N",
+    "need": "25 to 75",
+    "ok": true
+   },
+   {
+    "test": "a steady 75 N on the bar opens the door",
+    "value": 100.0,
+    "unit": "deg open after 3 s",
+    "need": "> 45",
+    "ok": true
+   },
+   {
+    "test": "pressed at its far end, the bar still draws the bolt",
+    "value": 13.3048,
+    "unit": "mm",
+    "need": "> 12.5",
+    "ok": true
+   }
+  ],
+  "bench_vise": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 15.68,
+    "unit": "kg",
+    "need": "within 0.2% of 15.680",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_turn reaches its full range",
+    "value": 99.6246,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_turn comes back",
+    "value": 99.6246,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_turn stops at its limit",
+    "value": 0.0165,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "ten turns of the handle open the jaw",
+    "value": 59.9999,
+    "unit": "mm",
+    "need": "59.4 to 60.6",
+    "ok": true
+   },
+   {
+    "test": "2 N m on the handle clamps a 40 mm block",
+    "value": 2090.2903,
+    "unit": "N",
+    "need": "1200 to 2200",
+    "ok": true
+   }
+  ],
+  "wheelie_bin_120l": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 10.95,
+    "unit": "kg",
+    "need": "within 0.2% of 10.950",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0005,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0024,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0224,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its full range",
+    "value": 99.9999,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 99.9995,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge stops at its limit",
+    "value": 0.0121,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "lift at the front edge to open the lid",
+    "value": 7.71,
+    "unit": "N",
+    "need": "3 to 14",
+    "ok": true
+   },
+   {
+    "test": "a foot on the axle and 45 N on the handle tip it back",
+    "value": 87.2697,
+    "unit": "deg",
+    "need": "> 15",
+    "ok": true
+   },
+   {
+    "test": "the lid folds back and hangs behind the bin",
+    "value": 262.0001,
+    "unit": "deg",
+    "need": "> 240",
+    "ok": true
+   },
+   {
+    "test": "it stands with 8 kg inside and the lid back",
+    "value": 0.0007,
+    "unit": "deg",
+    "need": "< 1",
+    "ok": true
+   }
+  ],
+  "electric_kettle": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 0.936,
+    "unit": "kg",
+    "need": "within 0.2% of 0.936",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.4219,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0014,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0044,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.8438,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its full range",
+    "value": 99.5726,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge comes back",
+    "value": 99.9691,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge stops at its limit",
+    "value": 0.0197,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "switch_flip reaches its full range",
+    "value": 99.9251,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "switch_flip comes back",
+    "value": 99.8948,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "switch_flip stops at its limit",
+    "value": 0.0241,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "lift at the knob to open the lid",
+    "value": 1.7856,
+    "unit": "N",
+    "need": "0.4 to 3",
+    "ok": true
+   },
+   {
+    "test": "the lid stays open",
+    "value": 0.0602,
+    "unit": "deg drift",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "lifted by its handle with 1 kg inside",
+    "value": 300.0,
+    "unit": "mm high",
+    "need": "> 200",
+    "ok": true
+   },
+   {
+    "test": "press to flip the switch",
+    "value": 1.473,
+    "unit": "N",
+    "need": "0.6 to 4",
+    "ok": true
+   }
+  ],
+  "parts_rack_9bin": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 19.08,
+    "unit": "kg",
+    "need": "within 0.2% of 19.080",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0001,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0018,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide reaches its full range",
+    "value": 99.3541,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide comes back",
+    "value": 99.3541,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide stops at its limit",
+    "value": 0.0292,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide reaches its full range",
+    "value": 99.3538,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide comes back",
+    "value": 99.3538,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide stops at its limit",
+    "value": 0.0286,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide reaches its full range",
+    "value": 99.3541,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide comes back",
+    "value": 99.3541,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide stops at its limit",
+    "value": 0.0292,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide reaches its full range",
+    "value": 99.3536,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide comes back",
+    "value": 99.3535,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide stops at its limit",
+    "value": 0.028,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide reaches its full range",
+    "value": 99.3533,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide comes back",
+    "value": 99.3532,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide stops at its limit",
+    "value": 0.0274,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide reaches its full range",
+    "value": 99.3536,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide comes back",
+    "value": 99.3535,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide stops at its limit",
+    "value": 0.028,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide reaches its full range",
+    "value": 99.3538,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide comes back",
+    "value": 99.3537,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide stops at its limit",
+    "value": 0.0285,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide reaches its full range",
+    "value": 99.3535,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide comes back",
+    "value": 99.3534,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide stops at its limit",
+    "value": 0.0278,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide reaches its full range",
+    "value": 99.3538,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide comes back",
+    "value": 99.3537,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide stops at its limit",
+    "value": 0.0285,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "a bin with 3 kg of parts slides out",
+    "value": 199.0599,
+    "unit": "mm",
+    "need": "> 190",
+    "ok": true
+   },
+   {
+    "test": "its parts ride along",
+    "value": 0.0013,
+    "unit": "mm slip",
+    "need": "< 50",
+    "ok": true
+   },
+   {
+    "test": "the other bins stay in",
+    "value": 0.0002,
+    "unit": "mm, the largest",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "stands firm with the three top bins out",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   }
+  ],
+  "sliding_window": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass is the one in asset.json",
+    "value": 25.49,
+    "unit": "kg",
+    "need": "within 0.2% of 25.490",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0286,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "sash_slide reaches its full range",
+    "value": 99.4636,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "sash_slide comes back",
+    "value": 99.4635,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "sash_slide stops at its limit",
+    "value": 0.0071,
+    "unit": "mm from the stop",
+    "need": "within 0.3",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its full range",
+    "value": 99.6146,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_turn comes back",
+    "value": 99.6681,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "latch_turn stops at its limit",
+    "value": 0.0265,
+    "unit": "deg from the stop",
+    "need": "within 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "latched, the sash holds against 60 N",
+    "value": 3.0115,
+    "unit": "mm moved",
+    "need": "< 6",
+    "ok": true
+   },
+   {
+    "test": "unlatched, push to slide it",
+    "value": 8.892,
+    "unit": "N",
+    "need": "4 to 15",
+    "ok": true
+   }
+  ],
+  "outlet_duplex_5_15": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.914,
+    "unit": "kg",
+    "need": "same as asset.json, 0.914",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0611,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its full range",
+    "value": 101.1766,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring springs back",
+    "value": -4.3678,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its full range",
+    "value": 99.3658,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn comes back",
+    "value": 99.3656,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn stops at its limit",
+    "value": 0.0208,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its full range",
+    "value": 99.3658,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn comes back",
+    "value": 99.3656,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn stops at its limit",
+    "value": 0.0208,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its full range",
+    "value": 99.3658,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn comes back",
+    "value": 99.3656,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn stops at its limit",
+    "value": 0.0208,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its full range",
+    "value": 99.3658,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn comes back",
+    "value": 99.3656,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn stops at its limit",
+    "value": 0.0208,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its full range",
+    "value": 99.3658,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn comes back",
+    "value": 99.3656,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn stops at its limit",
+    "value": 0.0208,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "plug goes fully into the top socket",
+    "value": 16.5171,
+    "unit": "mm of blade",
+    "need": "> 15.3",
+    "ok": true
+   },
+   {
+    "test": "push needed to seat it, top",
+    "value": 33.78,
+    "unit": "N",
+    "need": "8 to 60",
+    "ok": true
+   },
+   {
+    "test": "holds against a 10 N pull, top",
+    "value": 0.2546,
+    "unit": "mm moved",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "pull that takes it out, top",
+    "value": 23.632,
+    "unit": "N",
+    "need": "12 to 67",
+    "ok": true
+   },
+   {
+    "test": "plug goes fully into the bottom socket",
+    "value": 16.5171,
+    "unit": "mm of blade",
+    "need": "> 15.3",
+    "ok": true
+   },
+   {
+    "test": "push needed to seat it, bottom",
+    "value": 33.78,
+    "unit": "N",
+    "need": "8 to 60",
+    "ok": true
+   },
+   {
+    "test": "holds against a 10 N pull, bottom",
+    "value": 0.2546,
+    "unit": "mm moved",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "pull that takes it out, bottom",
+    "value": 23.632,
+    "unit": "N",
+    "need": "12 to 67",
+    "ok": true
+   },
+   {
+    "test": "terminal screw ignores 0.03 N m and turns at 0.09 N m",
+    "value": 3.0,
+    "unit": "turns",
+    "need": "> 1",
+    "ok": true
+   }
+  ],
+  "plug_nema_5_15": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.052,
+    "unit": "kg",
+    "need": "same as asset.json, 0.052",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "comes to rest on a table",
+    "value": 0.0,
+    "unit": "m/s or rad/s",
+    "need": "< 0.01",
+    "ok": true
+   }
+  ],
+  "receptacle_5_15_loose": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.0758,
+    "unit": "kg",
+    "need": "same as asset.json, 0.0758",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0612,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its full range",
+    "value": 101.1774,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring springs back",
+    "value": -4.3704,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring stops at its limit under twice that force",
+    "value": 0.0997,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its full range",
+    "value": 101.1774,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring springs back",
+    "value": -4.3704,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring stops at its limit under twice that force",
+    "value": 0.0997,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its full range",
+    "value": 101.1771,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring springs back",
+    "value": -4.3694,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its full range",
+    "value": 101.1771,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring springs back",
+    "value": -4.3695,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its full range",
+    "value": 101.1771,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring springs back",
+    "value": -4.3695,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring stops at its limit under twice that force",
+    "value": 0.0996,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its full range",
+    "value": 101.1774,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring springs back",
+    "value": -4.3706,
+    "unit": "% left",
+    "need": "< 3, or 0.1 mm",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring stops at its limit under twice that force",
+    "value": 0.0997,
+    "unit": "mm past the stop",
+    "need": "-0.028 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its full range",
+    "value": 99.3627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn comes back",
+    "value": 99.3626,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn stops at its limit",
+    "value": 0.0229,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its full range",
+    "value": 99.3627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn comes back",
+    "value": 99.3626,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn stops at its limit",
+    "value": 0.0229,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its full range",
+    "value": 99.3627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn comes back",
+    "value": 99.3626,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn stops at its limit",
+    "value": 0.0229,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its full range",
+    "value": 99.3627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn comes back",
+    "value": 99.3626,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn stops at its limit",
+    "value": 0.0229,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its full range",
+    "value": 99.3627,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn comes back",
+    "value": 99.3626,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn stops at its limit",
+    "value": 0.0229,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "dropped 2 cm, it comes to rest on a table",
+    "value": 0.0,
+    "unit": "m/s or rad/s",
+    "need": "< 0.02",
+    "ok": true
+   },
+   {
+    "test": "a driver bit, 35 deg off at first, finds the recess and backs the screw out",
+    "value": 5.0001,
+    "unit": "turns",
+    "need": "> 4.9",
+    "ok": true
+   },
+   {
+    "test": "travel of the screw after five turns",
+    "value": 3.9635,
+    "unit": "mm",
+    "need": "3.97, within 0.1",
+    "ok": true
+   },
+   {
+    "test": "the bit drives it back in until the head seats",
+    "value": -0.0037,
+    "unit": "mm left",
+    "need": "< 0.1",
+    "ok": true
+   },
+   {
+    "test": "the bit is still in the recess at 0.45 N m",
+    "value": -0.1238,
+    "unit": "mm from the bottom of the recess",
+    "need": "< 0.6",
+    "ok": true
+   },
+   {
+    "test": "a side tab does not give at 0.10 N m",
+    "value": 0.1156,
+    "unit": "deg",
+    "need": "< 1",
+    "ok": true
+   },
+   {
+    "test": "it bends at 0.18 N m",
+    "value": 81.9541,
+    "unit": "deg",
+    "need": "> 60",
+    "ok": true
+   },
+   {
+    "test": "and stays bent",
+    "value": 0.0,
+    "unit": "deg back",
+    "need": "< 2",
+    "ok": true
+   }
+  ],
+  "driver_bit_cross": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.021,
+    "unit": "kg",
+    "need": "same as asset.json, 0.021",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "comes to rest on a table",
+    "value": 0.0,
+    "unit": "m/s or rad/s",
+    "need": "< 0.02",
+    "ok": true
+   }
+  ],
+  "battery_cell_4680": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.355,
+    "unit": "kg",
+    "need": "same as asset.json, 0.355",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0043,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "stays standing under a 0.8 N push near the top",
+    "value": 0.0,
+    "unit": "deg tilt",
+    "need": "< 0.8",
+    "ok": true
+   }
+  ],
+  "cell_tray_20": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.62,
+    "unit": "kg",
+    "need": "same as asset.json, 0.62",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "stands level",
+    "value": 0.0,
+    "unit": "deg",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "sink or float at rest",
+    "value": -0.0008,
+    "unit": "mm",
+    "need": "within 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "a cell dropped 0.9 mm off centre and tilted 1.5 deg drops into its pocket",
+    "value": 7.9953,
+    "unit": "mm above the table",
+    "need": "8, seated",
+    "ok": true
+   },
+   {
+    "test": "lifted by its handles, height",
+    "value": 261.4929,
+    "unit": "mm",
+    "need": "> 200",
+    "ok": true
+   },
+   {
+    "test": "all 20 cells still seated",
+    "value": 20.0,
+    "unit": "cells",
+    "need": "20",
+    "ok": true
+   }
+  ],
+  "window_double_hung_36x60": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 41.5592,
+    "unit": "kg",
+    "need": "same as asset.json, 41.56",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0001,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide reaches its full range",
+    "value": 99.3361,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide comes back",
+    "value": 99.3361,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide stops at its limit",
+    "value": 0.0224,
+    "unit": "mm past the stop",
+    "need": "-0.5 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide reaches its full range",
+    "value": 99.2994,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide comes back",
+    "value": 99.3729,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide stops at its limit",
+    "value": 0.0221,
+    "unit": "mm past the stop",
+    "need": "-0.5 to 0.3",
+    "ok": true
+   },
+   {
+    "test": "lock_turn reaches its full range",
+    "value": 99.4475,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lock_turn comes back",
+    "value": 99.4475,
+    "unit": "%",
+    "need": "> 97",
+    "ok": true
+   },
+   {
+    "test": "lock_turn stops at its limit",
+    "value": 0.0249,
+    "unit": "deg past the stop",
+    "need": "-0.5 to 0.6",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "locked, an 80 N lift does not open it",
+    "value": 0.5105,
+    "unit": "mm open",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "locked, an 80 N pull does not lower the top sash",
+    "value": 0.5106,
+    "unit": "mm open",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lock turns half way round",
+    "value": 180.0161,
+    "unit": "deg",
+    "need": "> 175",
+    "ok": true
+   },
+   {
+    "test": "unlocked, a 38 N lift raises it",
+    "value": 412.4048,
+    "unit": "mm in 1 s",
+    "need": "> 150",
+    "ok": true
+   },
+   {
+    "test": "stays where it is left",
+    "value": 0.0064,
+    "unit": "mm in 3 s",
+    "need": "< 1",
+    "ok": true
+   }
+  ]
+ },
+ "passed": 688,
+ "total": 688
+}

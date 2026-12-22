@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="bench_vise">
+  <material name="steel_blue">
+    <color rgba="0.1411765 0.3176471 0.4980392 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="base">
+    <inertial>
+      <origin xyz="0 0.02280139 0.06431136" rpy="0 0 0"/>
+      <mass value="11.53"/>
+      <inertia ixx="0.04554703" ixy="0" ixz="0" iyy="0.0435182" iyz="-0.008056843" izz="0.03035035"/>
+    </inertial>
+    <visual name="base__steel_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__steel_blue.obj"/>
+      </geometry>
+      <material name="steel_blue"/>
+    </visual>
+    <visual name="base__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="base_col0">
+      <origin xyz="0 0.01 0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.17 0.17 0.014"/>
+      </geometry>
+    </collision>
+    <collision name="base_col1">
+      <origin xyz="0 0.01 0.025" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.062" length="0.022"/>
+      </geometry>
+    </collision>
+    <collision name="base_col6">
+      <origin xyz="0 0.02 0.061" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.094 0.12 0.05"/>
+      </geometry>
+    </collision>
+    <collision name="base_col7">
+      <origin xyz="0 0.034 0.117" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.112 0.04 0.062"/>
+      </geometry>
+    </collision>
+    <collision name="base_col8">
+      <origin xyz="0 0.01 0.131" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.11 0.008 0.03"/>
+      </geometry>
+    </collision>
+    <collision name="base_col9">
+      <origin xyz="0 0.066 0.156" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.08 0.074 0.018"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="jaw">
+    <inertial>
+      <origin xyz="0 -0.04334247 0.026" rpy="0 0 0"/>
+      <mass value="3.6"/>
+      <inertia ixx="0.005669857" ixy="0" ixz="0" iyy="0.005959397" iyz="-0.001569501" izz="0.004772981"/>
+    </inertial>
+    <visual name="jaw__steel_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/jaw__steel_blue.obj"/>
+      </geometry>
+      <material name="steel_blue"/>
+    </visual>
+    <visual name="jaw__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/jaw__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="jaw_col1">
+      <origin xyz="0 -0.066 0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.094 0.04 0.05"/>
+      </geometry>
+    </collision>
+    <collision name="jaw_col2">
+      <origin xyz="0 -0.0275 0.0575" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.112 0.036 0.059"/>
+      </geometry>
+    </collision>
+    <collision name="jaw_col3">
+      <origin xyz="0 -0.004 0.07" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.11 0.008 0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="jaw_slide" type="prismatic">
+    <parent link="base"/>
+    <child link="jaw"/>
+    <origin xyz="0 0.0055 0.061" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="4000" velocity="0.4" lower="0" upper="0.06"/>
+    <dynamics damping="20" friction="2"/>
+    <mimic joint="screw_turn" multiplier="0.0009549297" offset="0"/>
+  </joint>
+  <link name="screw">
+    <inertial>
+      <origin xyz="0 -0.0347959 -1.493607e-36" rpy="0 0 0"/>
+      <mass value="0.55"/>
+      <inertia ixx="0.0001062715" ixy="0" ixz="-1.700951e-20" iyy="0.0006186819" iyz="2.147607e-21" izz="0.000678931"/>
+    </inertial>
+    <visual name="screw__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="screw_col0">
+      <origin xyz="0 -0.026 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0125" length="0.052"/>
+      </geometry>
+    </collision>
+    <collision name="screw_col1">
+      <origin xyz="0 -0.04 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.017" length="0.026"/>
+      </geometry>
+    </collision>
+    <collision name="screw_col2">
+      <origin xyz="0 -0.04 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0052" length="0.17"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_turn" type="revolute">
+    <parent link="jaw"/>
+    <child link="screw"/>
+    <origin xyz="0 -0.087 0.003" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="40" velocity="14" lower="0" upper="62.83185"/>
+    <dynamics damping="0.004" friction="0.1"/>
+  </joint>
+</robot>

@@ -1,0 +1,55 @@
+<mujoco model="bench_vise">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_blue" specular="0.5" shininess="0.62" metallic="0.15" roughness="0.38" rgba="0.1411765 0.3176471 0.4980392 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <mesh name="base__steel_blue" file="base__steel_blue.obj" inertia="shell"/>
+    <mesh name="base__steel_zinc" file="base__steel_zinc.obj" inertia="shell"/>
+    <mesh name="jaw__steel_blue" file="jaw__steel_blue.obj" inertia="shell"/>
+    <mesh name="jaw__steel_zinc" file="jaw__steel_zinc.obj" inertia="shell"/>
+    <mesh name="screw__steel_zinc" file="screw__steel_zinc.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <inertial pos="0 0.02280139 0.06431136" mass="11.53" fullinertia="0.04554703 0.0435182 0.03035035 0 0 -0.008056843"/>
+      <geom mesh="base__steel_blue" material="steel_blue" class="visual"/>
+      <geom mesh="base__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom name="base_col0" friction="0.45 0.005 0.0001" type="box" size="0.085 0.085 0.007" pos="0 0.01 0.007" class="collision"/>
+      <geom name="base_col1" friction="0.45 0.005 0.0001" type="cylinder" size="0.062 0.011" pos="0 0.01 0.025" class="collision"/>
+      <geom name="base_col6" friction="0.45 0.005 0.0001" type="box" size="0.047 0.06 0.025" pos="0 0.02 0.061" class="collision"/>
+      <geom name="base_col7" friction="0.45 0.005 0.0001" type="box" size="0.056 0.02 0.031" pos="0 0.034 0.117" class="collision"/>
+      <geom name="base_col8" friction="0.42 0.005 0.0001" type="box" size="0.055 0.004 0.015" pos="0 0.01 0.131" class="collision"/>
+      <geom name="base_col9" friction="0.45 0.005 0.0001" type="box" size="0.04 0.037 0.009" pos="0 0.066 0.156" class="collision"/>
+      <body name="jaw" pos="0 0.0055 0.061">
+        <inertial pos="0 -0.04334247 0.026" mass="3.6" fullinertia="0.005669857 0.005959397 0.004772981 0 0 -0.001569501"/>
+        <joint name="jaw_slide" type="slide" axis="0 -1 0" damping="20" frictionloss="2" armature="0.1" range="0 0.06"/>
+        <geom mesh="jaw__steel_blue" material="steel_blue" class="visual"/>
+        <geom mesh="jaw__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom name="jaw_col1" friction="0.45 0.005 0.0001" type="box" size="0.047 0.02 0.025" pos="0 -0.066 0.007" class="collision"/>
+        <geom name="jaw_col2" friction="0.45 0.005 0.0001" type="box" size="0.056 0.018 0.0295" pos="0 -0.0275 0.0575" class="collision"/>
+        <geom name="jaw_col3" friction="0.42 0.005 0.0001" type="box" size="0.055 0.004 0.015" pos="0 -0.004 0.07" class="collision"/>
+        <body name="screw" pos="0 -0.087 0.003">
+          <inertial pos="0 -0.0347959 -1.493607e-36" mass="0.55" fullinertia="0.0001062715 0.0006186819 0.000678931 0 -1.700951e-20 2.147607e-21"/>
+          <joint name="screw_turn" type="hinge" axis="0 1 0" damping="0.004" frictionloss="0.1" armature="0.0008" range="0 62.83185"/>
+          <geom mesh="screw__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="screw_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.0125 0.026" pos="0 -0.026 0" quat="0.7071068 0.7071068 0 0" class="collision"/>
+          <geom name="screw_col1" friction="0.42 0.005 0.0001" type="cylinder" size="0.017 0.013" pos="0 -0.04 0" quat="0.7071068 0.7071068 0 0" class="collision"/>
+          <geom name="screw_col2" friction="0.42 0.005 0.0001" type="cylinder" size="0.0052 0.085" pos="0 -0.04 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="screw_turn_moves_jaw_slide" joint1="jaw_slide" joint2="screw_turn" polycoef="0 0.0009549297 0 0 0" solref="0.004 1" solimp="0.98 0.999 0.0001"/>
+  </equality>
+</mujoco>

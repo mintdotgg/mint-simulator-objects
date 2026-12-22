@@ -1,0 +1,722 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="parts_rack_9bin">
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_blue">
+    <color rgba="0.1215686 0.372549 0.6823529 1"/>
+  </material>
+  <material name="plastic_yellow">
+    <color rgba="0.9490196 0.7176471 0.01960784 1"/>
+  </material>
+  <material name="steel_grey">
+    <color rgba="0.7882353 0.8 0.8078431 1"/>
+  </material>
+  <link name="frame">
+    <inertial>
+      <origin xyz="0 0.02231806 0.3097715" rpy="0 0 0"/>
+      <mass value="13.5"/>
+      <inertia ixx="0.6619694" ixy="0" ixz="0" iyy="1.320748" iyz="-7.501929e-05" izz="0.9064818"/>
+    </inertial>
+    <visual name="frame__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <collision name="frame_col0">
+      <origin xyz="-0.315 0 0.31" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.3 0.62"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col1">
+      <origin xyz="0.315 0 0.31" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.3 0.62"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col2">
+      <origin xyz="0 0.148 0.31" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.62 0.004 0.61"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col3">
+      <origin xyz="0 -0.002 0.013" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.62 0.296 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col4">
+      <origin xyz="0 -0.002 0.209" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.62 0.296 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col5">
+      <origin xyz="0 -0.002 0.405" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.62 0.296 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col6">
+      <origin xyz="0 -0.002 0.611" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.62 0.296 0.006"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="bin_1">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_1__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_1__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_1__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_1__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_1__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_1__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_1_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_1_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_1_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_1_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_1_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_1_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_1_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_1_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_1_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_1"/>
+    <origin xyz="-0.2055 -0.154 0.018" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_2">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_2__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_2__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_2__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_2__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_2__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_2__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_2_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_2_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_2_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_2_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_2_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_2_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_2_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_2_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_2_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_2"/>
+    <origin xyz="0 -0.154 0.018" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_3">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_3__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_3__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_3__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_3__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_3__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_3__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_3_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_3_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_3_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_3_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_3_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_3_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_3_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_3_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_3_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_3"/>
+    <origin xyz="0.2055 -0.154 0.018" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_4">
+    <inertial>
+      <origin xyz="0 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="0" ixz="-4.069384e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_4__plastic_yellow">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_4__plastic_yellow.obj"/>
+      </geometry>
+      <material name="plastic_yellow"/>
+    </visual>
+    <visual name="bin_4__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_4__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_4__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_4__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_4_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_4_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_4_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_4_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_4_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_4_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_4_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_4_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_4_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_4"/>
+    <origin xyz="-0.2055 -0.154 0.214" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_5">
+    <inertial>
+      <origin xyz="0 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="0" ixz="-4.069384e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_5__plastic_yellow">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_5__plastic_yellow.obj"/>
+      </geometry>
+      <material name="plastic_yellow"/>
+    </visual>
+    <visual name="bin_5__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_5__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_5__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_5__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_5_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_5_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_5_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_5_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_5_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_5_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_5_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_5_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_5_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_5"/>
+    <origin xyz="0 -0.154 0.214" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_6">
+    <inertial>
+      <origin xyz="0 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="0" ixz="-4.069384e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_6__plastic_yellow">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_6__plastic_yellow.obj"/>
+      </geometry>
+      <material name="plastic_yellow"/>
+    </visual>
+    <visual name="bin_6__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_6__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_6__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_6__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_6_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_6_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_6_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_6_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_6_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_6_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_6_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_6_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_6_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_6"/>
+    <origin xyz="0.2055 -0.154 0.214" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_7">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_7__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_7__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_7__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_7__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_7__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_7__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_7_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_7_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_7_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_7_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_7_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_7_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_7_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_7_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_7_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_7"/>
+    <origin xyz="-0.2055 -0.154 0.41" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_8">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_8__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_8__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_8__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_8__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_8__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_8__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_8_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_8_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_8_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_8_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_8_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_8_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_8_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_8_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_8_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_8"/>
+    <origin xyz="0 -0.154 0.41" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+  <link name="bin_9">
+    <inertial>
+      <origin xyz="2.300359e-18 0.1494398 0.0493463" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.007317628" ixy="7.990864e-21" ixz="-4.377569e-20" iyy="0.00483375" iyz="-0.0004791046" izz="0.009505762"/>
+    </inertial>
+    <visual name="bin_9__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_9__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="bin_9__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_9__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="bin_9__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bin_9__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="bin_9_col0">
+      <origin xyz="0 0.14 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.28 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="bin_9_col1">
+      <origin xyz="0 0.278 0.075" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.15"/>
+      </geometry>
+    </collision>
+    <collision name="bin_9_col2">
+      <origin xyz="0 0.002 0.0465" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.196 0.004 0.093"/>
+      </geometry>
+    </collision>
+    <collision name="bin_9_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_9_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_9_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/bin_9_hull4.stl"/>
+      </geometry>
+    </collision>
+    <collision name="bin_9_col5">
+      <origin xyz="0 -0.008 0.089" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.09 0.016 0.007"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bin_9_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="bin_9"/>
+    <origin xyz="0.2055 -0.154 0.41" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="60" velocity="1.5" lower="0" upper="0.2"/>
+    <dynamics damping="3" friction="1.6"/>
+  </joint>
+</robot>

@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="door_lever_36x80">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="nickel_satin">
+    <color rgba="0.7254902 0.7058824 0.6666667 1"/>
+  </material>
+  <material name="paint_navy">
+    <color rgba="0.1215686 0.227451 0.3019608 1"/>
+  </material>
+  <material name="paint_white">
+    <color rgba="0.9254902 0.9176471 0.8941176 1"/>
+  </material>
+  <material name="weatherstrip">
+    <color rgba="0.3647059 0.3529412 0.3333333 1"/>
+  </material>
+  <link name="frame">
+    <inertial>
+      <origin xyz="-0.004660107 -0.01276469 1.198729" rpy="0 0 0"/>
+      <mass value="23.79822"/>
+      <inertia ixx="12.66625" ixy="0.007442315" ixz="-0.01589868" iyy="16.96671" iyz="0.01580598" izz="4.395863"/>
+    </inertial>
+    <visual name="frame__paint_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__paint_white.obj"/>
+      </geometry>
+      <material name="paint_white"/>
+    </visual>
+    <visual name="frame__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <visual name="frame__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="frame__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="frame_col0">
+      <origin xyz="-0.473 -0.01425 1.037" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.1175 2.074"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col2">
+      <origin xyz="0 -0.01425 2.058" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.915 0.1169 0.032"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col3">
+      <origin xyz="0.473 -0.01425 0.474" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.1175 0.948"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col4">
+      <origin xyz="0.473 -0.01425 1.528" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.1175 1.092"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col5">
+      <origin xyz="0.473 -0.029625 0.965" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.08675 0.034"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col6">
+      <origin xyz="0.473 0.037625 0.965" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.032 0.01375 0.034"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col7">
+      <origin xyz="0.482 0.02225 0.965" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.014 0.017 0.034"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col10">
+      <origin xyz="-0.451 -0.0085 1.027" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.012 2.03"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col11">
+      <origin xyz="0.451 -0.0085 1.027" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.012 2.03"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col12">
+      <origin xyz="0 -0.0085 2.036" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.89 0.012 0.012"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col13">
+      <origin xyz="-0.4915 -0.08175 1.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.057 0.0175 2.105"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col14">
+      <origin xyz="0.4915 -0.08175 1.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.057 0.0175 2.105"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col16">
+      <origin xyz="-0.4915 0.05325 1.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.057 0.0175 2.105"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col17">
+      <origin xyz="0.4915 0.05325 1.0525" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.057 0.0175 2.105"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col19">
+      <origin xyz="0 -0.01425 0.005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.914 0.1175 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="door">
+    <inertial>
+      <origin xyz="0.4590428 -0.0287527 1.024593" rpy="0 0 0"/>
+      <mass value="30.5"/>
+      <inertia ixx="11.69191" ixy="0.000166676" ixz="0.004833898" iyy="13.96935" iyz="0.0002169747" izz="2.288402"/>
+    </inertial>
+    <visual name="door__paint_navy">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__paint_navy.obj"/>
+      </geometry>
+      <material name="paint_navy"/>
+    </visual>
+    <visual name="door__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <visual name="door__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="door__weatherstrip">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__weatherstrip.obj"/>
+      </geometry>
+      <material name="weatherstrip"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0.4585 -0.02875 1.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.908 0.0445 2.02"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="frame"/>
+    <child link="door"/>
+    <origin xyz="-0.4585 0.051 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="80" velocity="2" lower="0" upper="1.745329"/>
+    <dynamics damping="0.6" friction="0.25"/>
+  </joint>
+  <link name="lever">
+    <inertial>
+      <origin xyz="-0.038088 0 0" rpy="0 0 0"/>
+      <mass value="0.52"/>
+      <inertia ixx="0.002506674" ixy="0" ixz="0" iyy="0.0008413178" iyz="1.377584e-21" izz="0.003315216"/>
+    </inertial>
+    <visual name="lever__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lever__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <collision name="lever_col0">
+      <origin xyz="0 -0.05225 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0095" length="0.046"/>
+      </geometry>
+    </collision>
+    <collision name="lever_col1">
+      <origin xyz="-0.053 -0.07425 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.13 0.0125 0.0205"/>
+      </geometry>
+    </collision>
+    <collision name="lever_col2">
+      <origin xyz="0 0.05225 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0095" length="0.046"/>
+      </geometry>
+    </collision>
+    <collision name="lever_col3">
+      <origin xyz="-0.053 0.07425 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.13 0.0125 0.0205"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lever_turn" type="revolute">
+    <parent link="door"/>
+    <child link="lever"/>
+    <origin xyz="0.8525 -0.02875 0.965" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="20" velocity="2" lower="0" upper="0.7853982"/>
+    <dynamics damping="0.02" friction="0.03"/>
+  </joint>
+  <link name="latch">
+    <inertial>
+      <origin xyz="-0.005750277 0.000443916 0" rpy="0 0 0"/>
+      <mass value="0.045"/>
+      <inertia ixx="2.341138e-06" ixy="-2.706833e-07" ixz="0" iyy="5.04921e-06" iyz="0" izz="3.760348e-06"/>
+    </inertial>
+    <visual name="latch__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/latch__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <collision name="latch_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/latch_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="latch_slide" type="prismatic">
+    <parent link="door"/>
+    <child link="latch"/>
+    <origin xyz="0.9125 -0.02875 0.965" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="1" lower="0" upper="0.0125"/>
+    <dynamics damping="3" friction="0.15"/>
+    <mimic joint="lever_turn" multiplier="0.01591549" offset="0"/>
+  </joint>
+</robot>

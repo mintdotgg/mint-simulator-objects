@@ -1,0 +1,581 @@
+#usda 1.0
+(
+    defaultPrim = "dishwasher_24in"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "dishwasher_24in" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "stainless" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.36
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.42
+        }
+
+        def Material "plastic_black" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "steel_zinc" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.36
+            float physics:restitution = 0.15
+            float physics:staticFriction = 0.42
+        }
+
+        def Material "plastic_grey" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.33
+            float physics:restitution = 0.2
+            float physics:staticFriction = 0.4
+        }
+    }
+
+    over "tub" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0.044018693, 0.39956543)
+        float3 physics:diagonalInertia = (1.7406342, 2.3470697, 2.6607578)
+        float physics:mass = 21.4
+        quatf physics:principalAxes = (-0.5309899, -0.466958, -0.466958, 0.5309899)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.028, 0.56, 0.71)
+                double3 xformOp:translate = (-0.285, 0, 0.45999999999999996)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.028, 0.56, 0.71)
+                double3 xformOp:translate = (0.285, 0, 0.45999999999999996)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.542, 0.56, 0.026)
+                double3 xformOp:translate = (0, 0, 0.118)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.542, 0.56, 0.022)
+                double3 xformOp:translate = (0, 0, 0.8039999999999999)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.542, 0.02, 0.662)
+                double3 xformOp:translate = (0, 0.27, 0.46199999999999997)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_black> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.594, 0.012, 0.075)
+                double3 xformOp:translate = (0, -0.19000000000000003, 0.0475)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "cyl_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.016, -0.016, -0.0525), (0.016, 0.016, 0.0525)]
+                double height = 0.105
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.016
+                double3 xformOp:translate = (-0.255, -0.16000000000000003, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.016, -0.016, -0.0525), (0.016, 0.016, 0.0525)]
+                double height = 0.105
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.016
+                double3 xformOp:translate = (-0.255, 0.24000000000000002, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_8" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.016, -0.016, -0.0525), (0.016, 0.016, 0.0525)]
+                double height = 0.105
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.016
+                double3 xformOp:translate = (0.255, -0.16000000000000003, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_9" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.016, -0.016, -0.0525), (0.016, 0.016, 0.0525)]
+                double height = 0.105
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/steel_zinc> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.016
+                double3 xformOp:translate = (0.255, 0.24000000000000002, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "cyl_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.03, -0.03, -0.01), (0.03, 0.03, 0.01)]
+                double height = 0.02
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.03
+                double3 xformOp:translate = (0, 0.02, 0.141)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+
+    over "door" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.000048402635, -0.024983937, 0.35130057)
+        float3 physics:diagonalInertia = (0.1657237, 0.2311692, 0.39451367)
+        float physics:mass = 5.6
+        quatf physics:principalAxes = (0.5001271, -0.49994496, -0.49989906, -0.5000289)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.594, 0.05, 0.702)
+                double3 xformOp:translate = (0, -0.025, 0.351)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Capsule "capsule_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0095, -0.0095, -0.2395), (0.0095, 0.0095, 0.2395)]
+                double height = 0.46
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.0095
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0, -0.092, 0.602)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00779, -0.00779, -0.021), (0.00779, 0.00779, 0.021)]
+                double height = 0.042
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.007789999999999999
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (-0.222, -0.07100000000000001, 0.602)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cylinder "cyl_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00779, -0.00779, -0.021), (0.00779, 0.00779, 0.021)]
+                double height = 0.042
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/stainless> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.007789999999999999
+                quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                double3 xformOp:translate = (0.222, -0.07100000000000001, 0.602)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "rack_lower" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.004929518, 0.23880818, 0.052116387)
+        float3 physics:diagonalInertia = (0.07546197, 0.07866074, 0.1475613)
+        float physics:mass = 2.1
+        quatf physics:principalAxes = (0.0052806744, 0.69978, 0.71432716, -0.0040986757)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.495, 0.006)
+                double3 xformOp:translate = (0, 0.2475, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.495, 0.12)
+                double3 xformOp:translate = (-0.2495, 0.2475, 0.06)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.006, 0.12)
+                double3 xformOp:translate = (0, 0.0030000000000000027, 0.06)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.495, 0.12)
+                double3 xformOp:translate = (0.2495, 0.2475, 0.06)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.006, 0.12)
+                double3 xformOp:translate = (0, 0.492, 0.06)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_109" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.18, 0.012, 0.022)
+                double3 xformOp:translate = (0, -0.002, 0.106)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "rack_upper" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (1.0337973e-17, 0.23863384, 0.046173524)
+        float3 physics:diagonalInertia = (0.06225532, 0.06409073, 0.12224999)
+        float physics:mass = 1.7
+        quatf physics:principalAxes = (0.003909998, 0.707096, 0.707096, -0.003909998)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "box_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.495, 0.006)
+                double3 xformOp:translate = (0, 0.2475, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.495, 0.105)
+                double3 xformOp:translate = (-0.2495, 0.2475, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.006, 0.105)
+                double3 xformOp:translate = (0, 0.0030000000000000027, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.006, 0.495, 0.105)
+                double3 xformOp:translate = (0.2495, 0.2475, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.505, 0.006, 0.105)
+                double3 xformOp:translate = (0, 0.492, 0.0525)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "box_98" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding:physics = </dishwasher_24in/PhysicsMaterials/plastic_grey> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double size = 1
+                float3 xformOp:scale = (0.18, 0.012, 0.022)
+                double3 xformOp:translate = (0, -0.002, 0.091)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsFixedJoint "mount"
+        {
+            rel physics:body1 = </dishwasher_24in/tub>
+        }
+
+        def PhysicsRevoluteJoint "door_hinge" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.034906585
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0.25307274
+            float drive:angular:physics:targetPosition = 1.7188734
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </dishwasher_24in/tub>
+            rel physics:body1 = </dishwasher_24in/door>
+            point3f physics:localPos0 = (0, -0.284, 0.111)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 88
+            custom float physxJointAxis:angular:armature = 0.01
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 3.42
+            custom float physxJointAxis:angular:maxJointVelocity = 572.9578
+            custom float physxJointAxis:angular:staticFrictionEffort = 3.8
+        }
+
+        def PhysicsPrismaticJoint "rack_lower_slide" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 5
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 0
+            float drive:linear:physics:targetPosition = 0
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </dishwasher_24in/tub>
+            rel physics:body1 = </dishwasher_24in/rack_lower>
+            point3f physics:localPos0 = (0, -0.264, 0.172)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.46
+            custom float physxJointAxis:linear:armature = 0.03
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 2.25
+            custom float physxJointAxis:linear:maxJointVelocity = 7.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 2.5
+        }
+
+        def PhysicsPrismaticJoint "rack_upper_slide" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysxJointAxisAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 5
+            float drive:linear:physics:maxForce = 10000
+            float drive:linear:physics:stiffness = 0
+            float drive:linear:physics:targetPosition = 0
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </dishwasher_24in/tub>
+            rel physics:body1 = </dishwasher_24in/rack_upper>
+            point3f physics:localPos0 = (0, -0.264, 0.475)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, -0.70710677)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.42
+            custom float physxJointAxis:linear:armature = 0.03
+            custom float physxJointAxis:linear:dynamicFrictionEffort = 2.25
+            custom float physxJointAxis:linear:maxJointVelocity = 7.5
+            custom float physxJointAxis:linear:staticFrictionEffort = 2.5
+        }
+    }
+}
+

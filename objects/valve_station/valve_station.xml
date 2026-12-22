@@ -1,0 +1,100 @@
+<mujoco model="valve_station">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="steel_dark" specular="0.5" shininess="0.54" metallic="0.35" roughness="0.46" rgba="0.1686275 0.1803922 0.2 1"/>
+    <material name="brass" specular="0.5" shininess="0.72" metallic="1" roughness="0.28" rgba="0.7882353 0.6352941 0.3058824 1"/>
+    <material name="plastic_blue" specular="0.5" shininess="0.64" metallic="0" roughness="0.36" rgba="0.1215686 0.372549 0.6823529 1"/>
+    <material name="plastic_red" specular="0.5" shininess="0.72" metallic="0" roughness="0.28" rgba="0.7686275 0.08627451 0.1098039 1"/>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <mesh name="pipe__steel_zinc" file="pipe__steel_zinc.obj" inertia="shell"/>
+    <mesh name="pipe__steel_dark" file="pipe__steel_dark.obj" inertia="shell"/>
+    <mesh name="pipe__brass" file="pipe__brass.obj" inertia="shell"/>
+    <mesh name="pipe_hull7" vertex="-0.173 -0.05 0 -0.173 -0.0625 0.02165064 -0.173 -0.0875 0.02165064 -0.173 -0.1 3.061617e-18 -0.173 -0.0875 -0.02165064 -0.173 -0.0625 -0.02165064 -0.151 -0.05 0 -0.151 -0.0625 0.02165064 -0.151 -0.0875 0.02165064 -0.151 -0.1 3.061617e-18 -0.151 -0.0875 -0.02165064 -0.151 -0.0625 -0.02165064"/>
+    <mesh name="pipe_hull8" vertex="-0.109 -0.05 0 -0.109 -0.0625 0.02165064 -0.109 -0.0875 0.02165064 -0.109 -0.1 3.061617e-18 -0.109 -0.0875 -0.02165064 -0.109 -0.0625 -0.02165064 -0.087 -0.05 0 -0.087 -0.0625 0.02165064 -0.087 -0.0875 0.02165064 -0.087 -0.1 3.061617e-18 -0.087 -0.0875 -0.02165064 -0.087 -0.0625 -0.02165064"/>
+    <mesh name="pipe_hull9" vertex="0.069 -0.05 0 0.069 -0.0625 0.02165064 0.069 -0.0875 0.02165064 0.069 -0.1 3.061617e-18 0.069 -0.0875 -0.02165064 0.069 -0.0625 -0.02165064 0.091 -0.05 0 0.091 -0.0625 0.02165064 0.091 -0.0875 0.02165064 0.091 -0.1 3.061617e-18 0.091 -0.0875 -0.02165064 0.091 -0.0625 -0.02165064"/>
+    <mesh name="pipe_hull10" vertex="0.149 -0.05 0 0.149 -0.0625 0.02165064 0.149 -0.0875 0.02165064 0.149 -0.1 3.061617e-18 0.149 -0.0875 -0.02165064 0.149 -0.0625 -0.02165064 0.171 -0.05 0 0.171 -0.0625 0.02165064 0.171 -0.0875 0.02165064 0.171 -0.1 3.061617e-18 0.171 -0.0875 -0.02165064 0.171 -0.0625 -0.02165064"/>
+    <mesh name="lever__steel_zinc" file="lever__steel_zinc.obj" inertia="shell"/>
+    <mesh name="lever__plastic_blue" file="lever__plastic_blue.obj" inertia="shell"/>
+    <mesh name="handwheel__plastic_red" file="handwheel__plastic_red.obj" inertia="shell"/>
+    <mesh name="stem__stainless" file="stem__stainless.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="pipe" pos="0 0 0">
+      <inertial pos="0.008931298 -0.06899491 0.004274809" mass="3.93" fullinertia="0.003092802 0.1235835 0.1240724 0.0002107786 -0.001440954 0.0001008855"/>
+      <geom mesh="pipe__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom mesh="pipe__steel_dark" material="steel_dark" class="visual"/>
+      <geom mesh="pipe__brass" material="brass" class="visual"/>
+      <geom name="pipe_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.0167 0.31" pos="0 -0.075 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="pipe_col1" friction="0.45 0.005 0.0001" type="box" size="0.014 0.03 0.006" pos="-0.27 -0.03 0" class="collision"/>
+      <geom name="pipe_col2" friction="0.45 0.005 0.0001" type="cylinder" size="0.0225 0.013" pos="-0.27 -0.075 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="pipe_col3" friction="0.45 0.005 0.0001" type="box" size="0.0225 0.002 0.035" pos="-0.27 -0.002 0" class="collision"/>
+      <geom name="pipe_col4" friction="0.45 0.005 0.0001" type="box" size="0.014 0.03 0.006" pos="0.27 -0.03 0" class="collision"/>
+      <geom name="pipe_col5" friction="0.45 0.005 0.0001" type="cylinder" size="0.0225 0.013" pos="0.27 -0.075 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="pipe_col6" friction="0.45 0.005 0.0001" type="box" size="0.0225 0.002 0.035" pos="0.27 -0.002 0" class="collision"/>
+      <geom name="pipe_col7" friction="0.4 0.005 0.0001" type="mesh" mesh="pipe_hull7" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="pipe_col8" friction="0.4 0.005 0.0001" type="mesh" mesh="pipe_hull8" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="pipe_col9" friction="0.4 0.005 0.0001" type="mesh" mesh="pipe_hull9" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="pipe_col10" friction="0.4 0.005 0.0001" type="mesh" mesh="pipe_hull10" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="pipe_col11" friction="0.4 0.005 0.0001" type="cylinder" size="0.0265 0.023" pos="-0.13 -0.075 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="pipe_col12" friction="0.4 0.005 0.0001" type="cylinder" size="0.011 0.012" pos="-0.13 -0.075 0.034" class="collision"/>
+      <geom name="pipe_col13" friction="0.4 0.005 0.0001" type="cylinder" size="0.029 0.031" pos="0.12 -0.075 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <geom name="pipe_col14" friction="0.4 0.005 0.0001" type="cylinder" size="0.02 0.02" pos="0.12 -0.075 0.04" class="collision"/>
+      <geom name="pipe_col15" friction="0.4 0.005 0.0001" type="cylinder" size="0.0145 0.011" pos="0.12 -0.075 0.071" class="collision"/>
+      <body name="lever" pos="-0.13 -0.075 0.0465">
+        <inertial pos="0.03035897 0 0.005430488" mass="0.13" fullinertia="5.696639e-06 0.0001731793 0.0001773173 0 -4.475738e-06 0"/>
+        <joint name="lever_turn" type="hinge" axis="0 0 1" damping="0.05" frictionloss="1.6" armature="0.002" range="0 1.570796"/>
+        <geom mesh="lever__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="lever__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom name="lever_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.0125 0.0035" pos="0 0 0.004" class="collision"/>
+        <geom name="lever_col1" friction="0.42 0.005 0.0001" type="box" size="0.025 0.01 0.0025" pos="0.02 0 0.0055" class="collision"/>
+        <geom name="lever_col2" friction="0.4 0.005 0.0001" type="box" size="0.043 0.0115 0.0055" pos="0.084 0 0.007" class="collision"/>
+      </body>
+      <body name="handwheel" pos="0.12 -0.075 0.0835">
+        <inertial pos="-1.152314e-19 -1.085971e-18 0.009669867" mass="0.26" fullinertia="0.0001745477 0.0001745477 0.000343371 1.031447e-21 -2.168129e-23 1.002672e-22"/>
+        <joint name="handwheel_turn" type="hinge" axis="0 0 1" damping="0.02" frictionloss="0.35" armature="0.002" range="0 25.13274"/>
+        <geom mesh="handwheel__plastic_red" material="plastic_red" class="visual"/>
+        <geom name="handwheel_col0" friction="0.45 0.005 0.0001" type="cylinder" size="0.014 0.008" pos="0 0 0.008" class="collision"/>
+        <geom name="handwheel_col1" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.03899712 0.008900837 0.01" quat="0.4408739 -0.5528383 0.4408739 0.5528383" class="collision"/>
+        <geom name="handwheel_col2" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.03127326 0.02493959 0.01" quat="0.3068021 -0.6370812 0.3068021 0.6370812" class="collision"/>
+        <geom name="handwheel_col3" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.01735535 0.03603875 0.01" quat="0.1573461 -0.6893781 0.1573461 0.6893781" class="collision"/>
+        <geom name="handwheel_col4" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="2.449294e-18 0.04 0.01" quat="4.32978e-17 -0.7071068 4.32978e-17 0.7071068" class="collision"/>
+        <geom name="handwheel_col5" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.01735535 0.03603875 0.01" quat="0.1573461 0.6893781 0.1573461 -0.6893781" class="collision"/>
+        <geom name="handwheel_col6" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.03127326 0.02493959 0.01" quat="0.3068021 0.6370812 0.3068021 -0.6370812" class="collision"/>
+        <geom name="handwheel_col7" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.03899712 0.008900837 0.01" quat="0.4408739 0.5528383 0.4408739 -0.5528383" class="collision"/>
+        <geom name="handwheel_col8" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.03899712 -0.008900837 0.01" quat="0.5528383 0.4408739 0.5528383 -0.4408739" class="collision"/>
+        <geom name="handwheel_col9" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.03127326 -0.02493959 0.01" quat="0.6370812 0.3068021 0.6370812 -0.3068021" class="collision"/>
+        <geom name="handwheel_col10" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-0.01735535 -0.03603875 0.01" quat="0.6893781 0.1573461 0.6893781 -0.1573461" class="collision"/>
+        <geom name="handwheel_col11" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="-7.347881e-18 -0.04 0.01" quat="0.7071068 8.659561e-17 0.7071068 -8.659561e-17" class="collision"/>
+        <geom name="handwheel_col12" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.01735535 -0.03603875 0.01" quat="0.6893781 -0.1573461 0.6893781 0.1573461" class="collision"/>
+        <geom name="handwheel_col13" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.03127326 -0.02493959 0.01" quat="0.6370812 -0.3068021 0.6370812 0.3068021" class="collision"/>
+        <geom name="handwheel_col14" friction="0.45 0.005 0.0001" type="capsule" size="0.0062 0.008900837" pos="0.03899712 -0.008900837 0.01" quat="0.5528383 -0.4408739 0.5528383 0.4408739" class="collision"/>
+        <geom name="handwheel_col15" friction="0.45 0.005 0.0001" type="box" size="0.015 0.004 0.003" pos="0.026 0 0.01" class="collision"/>
+        <geom name="handwheel_col16" friction="0.45 0.005 0.0001" type="box" size="0.015 0.004 0.003" pos="1.592041e-18 0.026 0.01" quat="0.7071068 0 0 0.7071068" class="collision"/>
+        <geom name="handwheel_col17" friction="0.45 0.005 0.0001" type="box" size="0.015 0.004 0.003" pos="-0.026 3.184082e-18 0.01" quat="6.123234e-17 0 0 1" class="collision"/>
+        <geom name="handwheel_col18" friction="0.45 0.005 0.0001" type="box" size="0.015 0.004 0.003" pos="-4.776123e-18 -0.026 0.01" quat="0.7071068 0 0 -0.7071068" class="collision"/>
+      </body>
+      <body name="stem" pos="0.12 -0.075 0.088">
+        <inertial pos="0 0 0.004" mass="0.05" fullinertia="4.003125e-06 4.003125e-06 5.0625e-07 0 0 0"/>
+        <joint name="stem_rise" type="slide" axis="0 0 1" damping="2" frictionloss="0.05" armature="0.01" range="0 0.012"/>
+        <geom mesh="stem__stainless" material="stainless" class="visual"/>
+      </body>
+    </body>
+  </worldbody>
+  <tendon>
+    <fixed name="handwheel_turn_pulls_stem_rise" limited="true" range="0 1" solreflimit="0.004 1">
+      <joint joint="stem_rise" coef="1"/>
+      <joint joint="handwheel_turn" coef="-0.0004774648"/>
+    </fixed>
+  </tendon>
+</mujoco>

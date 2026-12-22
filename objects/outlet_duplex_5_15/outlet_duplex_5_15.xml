@@ -1,0 +1,185 @@
+<mujoco model="outlet_duplex_5_15">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="drywall" specular="0.1" shininess="0.1" metallic="0" roughness="0.9" rgba="0.7686275 0.7921569 0.7843137 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="nylon_white" specular="0.5" shininess="0.64" metallic="0" roughness="0.36" rgba="0.9254902 0.9176471 0.8901961 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="brass" specular="0.5" shininess="0.72" metallic="1" roughness="0.28" rgba="0.7843137 0.6352941 0.2901961 1"/>
+    <material name="screw_green" specular="0.5" shininess="0.65" metallic="0.8" roughness="0.35" rgba="0.1843137 0.5607843 0.3372549 1"/>
+    <mesh name="wall_box__drywall" file="wall_box__drywall.obj" inertia="shell"/>
+    <mesh name="wall_box__steel_zinc" file="wall_box__steel_zinc.obj" inertia="shell"/>
+    <mesh name="wall_box__nylon_white" file="wall_box__nylon_white.obj" inertia="shell"/>
+    <mesh name="wall_box__ink_black" file="wall_box__ink_black.obj" inertia="shell"/>
+    <mesh name="wall_box__brass" file="wall_box__brass.obj" inertia="shell"/>
+    <mesh name="contact_top_neutral__brass" file="contact_top_neutral__brass.obj" inertia="shell"/>
+    <mesh name="contact_top_neutral_hull0" vertex="-0.0018 -0.008 -0.0033 -0 -0.0055 -0.0033 -0 0.007 -0.0033 -0.002 0.009 -0.0033 -0.0022 -0.008 -0.0033 -0.0018 -0.008 0.0033 -0 -0.0055 0.0033 -0 0.007 0.0033 -0.002 0.009 0.0033 -0.0022 -0.008 0.0033"/>
+    <mesh name="contact_top_hot__brass" file="contact_top_hot__brass.obj" inertia="shell"/>
+    <mesh name="contact_top_hot_hull0" vertex="0.0018 -0.008 -0.0029 0 -0.0055 -0.0029 0 0.007 -0.0029 0.002 0.009 -0.0029 0.0022 -0.008 -0.0029 0.0018 -0.008 0.0029 0 -0.0055 0.0029 0 0.007 0.0029 0.002 0.009 0.0029 0.0022 -0.008 0.0029"/>
+    <mesh name="contact_top_ground__brass" file="contact_top_ground__brass.obj" inertia="shell"/>
+    <mesh name="contact_top_ground_hull0" vertex="0.0018 -0.008 -0.0022 0 -0.0055 -0.0022 0 0.007 -0.0022 0.002 0.009 -0.0022 0.0022 -0.008 -0.0022 0.0018 -0.008 0.0022 0 -0.0055 0.0022 0 0.007 0.0022 0.002 0.009 0.0022 0.0022 -0.008 0.0022"/>
+    <mesh name="contact_bottom_neutral__brass" file="contact_bottom_neutral__brass.obj" inertia="shell"/>
+    <mesh name="contact_bottom_neutral_hull0" vertex="-0.0018 -0.008 -0.0033 -0 -0.0055 -0.0033 -0 0.007 -0.0033 -0.002 0.009 -0.0033 -0.0022 -0.008 -0.0033 -0.0018 -0.008 0.0033 -0 -0.0055 0.0033 -0 0.007 0.0033 -0.002 0.009 0.0033 -0.0022 -0.008 0.0033"/>
+    <mesh name="contact_bottom_hot__brass" file="contact_bottom_hot__brass.obj" inertia="shell"/>
+    <mesh name="contact_bottom_hot_hull0" vertex="0.0018 -0.008 -0.0029 0 -0.0055 -0.0029 0 0.007 -0.0029 0.002 0.009 -0.0029 0.0022 -0.008 -0.0029 0.0018 -0.008 0.0029 0 -0.0055 0.0029 0 0.007 0.0029 0.002 0.009 0.0029 0.0022 -0.008 0.0029"/>
+    <mesh name="contact_bottom_ground__brass" file="contact_bottom_ground__brass.obj" inertia="shell"/>
+    <mesh name="contact_bottom_ground_hull0" vertex="0.0018 -0.008 -0.0022 0 -0.0055 -0.0022 0 0.007 -0.0022 0.002 0.009 -0.0022 0.0022 -0.008 -0.0022 0.0018 -0.008 0.0022 0 -0.0055 0.0022 0 0.007 0.0022 0.002 0.009 0.0022 0.0022 -0.008 0.0022"/>
+    <mesh name="screw_1__brass" file="screw_1__brass.obj" inertia="shell"/>
+    <mesh name="screw_1__ink_black" file="screw_1__ink_black.obj" inertia="shell"/>
+    <mesh name="screw_2__brass" file="screw_2__brass.obj" inertia="shell"/>
+    <mesh name="screw_2__ink_black" file="screw_2__ink_black.obj" inertia="shell"/>
+    <mesh name="screw_3__steel_zinc" file="screw_3__steel_zinc.obj" inertia="shell"/>
+    <mesh name="screw_3__ink_black" file="screw_3__ink_black.obj" inertia="shell"/>
+    <mesh name="screw_4__steel_zinc" file="screw_4__steel_zinc.obj" inertia="shell"/>
+    <mesh name="screw_4__ink_black" file="screw_4__ink_black.obj" inertia="shell"/>
+    <mesh name="screw_5__screw_green" file="screw_5__screw_green.obj" inertia="shell"/>
+    <mesh name="screw_5__ink_black" file="screw_5__ink_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="wall_box" pos="0 0 0">
+      <inertial pos="0.0002257271 0.01510397 -0.0001590604" mass="0.894" fullinertia="0.002466224 0.004242531 0.002382899 2.776981e-06 -2.128998e-06 -8.547847e-07"/>
+      <geom mesh="wall_box__drywall" material="drywall" class="visual"/>
+      <geom mesh="wall_box__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom mesh="wall_box__nylon_white" material="nylon_white" class="visual"/>
+      <geom mesh="wall_box__ink_black" material="ink_black" class="visual"/>
+      <geom mesh="wall_box__brass" material="brass" class="visual"/>
+      <geom name="wall_box_col0" friction="0.6 0.005 0.0001" type="box" size="0.11 0.0065 0.0285" pos="0 0.0065 0.0815" class="collision"/>
+      <geom name="wall_box_col1" friction="0.6 0.005 0.0001" type="box" size="0.11 0.0065 0.0285" pos="0 0.0065 -0.0815" class="collision"/>
+      <geom name="wall_box_col2" friction="0.6 0.005 0.0001" type="box" size="0.0395 0.0065 0.053" pos="-0.0705 0.0065 0" class="collision"/>
+      <geom name="wall_box_col3" friction="0.6 0.005 0.0001" type="box" size="0.0395 0.0065 0.053" pos="0.0705 0.0065 0" class="collision"/>
+      <geom name="wall_box_col4" friction="0.42 0.005 0.0001" type="box" size="0.031 0.0008 0.053" pos="0 0.0585 0" class="collision"/>
+      <geom name="wall_box_col5" friction="0.42 0.005 0.0001" type="box" size="0.0008 0.023 0.053" pos="-0.0302 0.036 0" class="collision"/>
+      <geom name="wall_box_col6" friction="0.42 0.005 0.0001" type="box" size="0.0294 0.023 0.0008" pos="0 0.036 -0.0522" class="collision"/>
+      <geom name="wall_box_col7" friction="0.42 0.005 0.0001" type="box" size="0.0008 0.023 0.053" pos="0.0302 0.036 0" class="collision"/>
+      <geom name="wall_box_col8" friction="0.42 0.005 0.0001" type="box" size="0.0294 0.023 0.0008" pos="0 0.036 0.0522" class="collision"/>
+      <geom name="wall_box_col10" friction="0.35 0.005 0.0001" type="box" size="0.0085 0.00225 0.05715" pos="-0.0265 -0.00225 0" class="collision"/>
+      <geom name="wall_box_col11" friction="0.35 0.005 0.0001" type="box" size="0.0181 0.00225 0.0111" pos="0 -0.00225 -0.04605" class="collision"/>
+      <geom name="wall_box_col12" friction="0.35 0.005 0.0001" type="box" size="0.0085 0.00225 0.05715" pos="0.0265 -0.00225 0" class="collision"/>
+      <geom name="wall_box_col13" friction="0.35 0.005 0.0001" type="box" size="0.0181 0.00225 0.0111" pos="0 -0.00225 0.04605" class="collision"/>
+      <geom name="wall_box_col14" friction="0.35 0.005 0.0001" type="box" size="0.0181 0.00225 0.0035" pos="0 -0.00225 0" class="collision"/>
+      <geom name="wall_box_col19" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0033" pos="0 -0.004 0.03005" class="collision"/>
+      <geom name="wall_box_col20" friction="0.4 0.005 0.0001" type="box" size="0.00485 0.002 0.0042" pos="-0.01235 -0.004 0.02255" class="collision"/>
+      <geom name="wall_box_col21" friction="0.4 0.005 0.0001" type="box" size="0.0052 0.002 0.0042" pos="0 -0.004 0.02255" class="collision"/>
+      <geom name="wall_box_col22" friction="0.4 0.005 0.0001" type="box" size="0.00485 0.002 0.0042" pos="0.01235 -0.004 0.02255" class="collision"/>
+      <geom name="wall_box_col23" friction="0.4 0.005 0.0001" type="box" size="0.00115 0.002 0.00035" pos="0.00635 -0.004 0.0264" class="collision"/>
+      <geom name="wall_box_col24" friction="0.4 0.005 0.0001" type="box" size="0.00115 0.002 0.00035" pos="0.00635 -0.004 0.0187" class="collision"/>
+      <geom name="wall_box_col25" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0025" pos="0 -0.004 0.01585" class="collision"/>
+      <geom name="wall_box_col26" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.002 0.0027" pos="-0.00995 -0.004 0.01065" class="collision"/>
+      <geom name="wall_box_col27" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.002 0.0027" pos="0.00995 -0.004 0.01065" class="collision"/>
+      <geom name="wall_box_col28" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0016" pos="0 -0.004 0.00635" class="collision"/>
+      <geom name="wall_box_col29" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0033" pos="0 0.009 0.03005" class="collision"/>
+      <geom name="wall_box_col30" friction="0.4 0.005 0.0001" type="box" size="0.00335 0.011 0.0042" pos="-0.01385 0.009 0.02255" class="collision"/>
+      <geom name="wall_box_col31" friction="0.4 0.005 0.0001" type="box" size="0.0052 0.011 0.0042" pos="0 0.009 0.02255" class="collision"/>
+      <geom name="wall_box_col32" friction="0.4 0.005 0.0001" type="box" size="0.00335 0.011 0.0042" pos="0.01385 0.009 0.02255" class="collision"/>
+      <geom name="wall_box_col33" friction="0.4 0.005 0.0001" type="box" size="0.00265 0.011 0.00035" pos="0.00785 0.009 0.0264" class="collision"/>
+      <geom name="wall_box_col34" friction="0.4 0.005 0.0001" type="box" size="0.00265 0.011 0.00035" pos="0.00785 0.009 0.0187" class="collision"/>
+      <geom name="wall_box_col35" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0025" pos="0 0.009 0.01585" class="collision"/>
+      <geom name="wall_box_col36" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.011 0.0027" pos="-0.00995 0.009 0.01065" class="collision"/>
+      <geom name="wall_box_col37" friction="0.4 0.005 0.0001" type="box" size="0.00575 0.011 0.0027" pos="0.01145 0.009 0.01065" class="collision"/>
+      <geom name="wall_box_col38" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0016" pos="0 0.009 0.00635" class="collision"/>
+      <geom name="wall_box_col39" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.003 0.0143" pos="0 0.023 0.01905" class="collision"/>
+      <geom name="wall_box_col40" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0033" pos="0 -0.004 -0.00805" class="collision"/>
+      <geom name="wall_box_col41" friction="0.4 0.005 0.0001" type="box" size="0.00485 0.002 0.0042" pos="-0.01235 -0.004 -0.01555" class="collision"/>
+      <geom name="wall_box_col42" friction="0.4 0.005 0.0001" type="box" size="0.0052 0.002 0.0042" pos="0 -0.004 -0.01555" class="collision"/>
+      <geom name="wall_box_col43" friction="0.4 0.005 0.0001" type="box" size="0.00485 0.002 0.0042" pos="0.01235 -0.004 -0.01555" class="collision"/>
+      <geom name="wall_box_col44" friction="0.4 0.005 0.0001" type="box" size="0.00115 0.002 0.00035" pos="0.00635 -0.004 -0.0117" class="collision"/>
+      <geom name="wall_box_col45" friction="0.4 0.005 0.0001" type="box" size="0.00115 0.002 0.00035" pos="0.00635 -0.004 -0.0194" class="collision"/>
+      <geom name="wall_box_col46" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0025" pos="0 -0.004 -0.02225" class="collision"/>
+      <geom name="wall_box_col47" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.002 0.0027" pos="-0.00995 -0.004 -0.02745" class="collision"/>
+      <geom name="wall_box_col48" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.002 0.0027" pos="0.00995 -0.004 -0.02745" class="collision"/>
+      <geom name="wall_box_col49" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.002 0.0016" pos="0 -0.004 -0.03175" class="collision"/>
+      <geom name="wall_box_col50" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0033" pos="0 0.009 -0.00805" class="collision"/>
+      <geom name="wall_box_col51" friction="0.4 0.005 0.0001" type="box" size="0.00335 0.011 0.0042" pos="-0.01385 0.009 -0.01555" class="collision"/>
+      <geom name="wall_box_col52" friction="0.4 0.005 0.0001" type="box" size="0.0052 0.011 0.0042" pos="0 0.009 -0.01555" class="collision"/>
+      <geom name="wall_box_col53" friction="0.4 0.005 0.0001" type="box" size="0.00335 0.011 0.0042" pos="0.01385 0.009 -0.01555" class="collision"/>
+      <geom name="wall_box_col54" friction="0.4 0.005 0.0001" type="box" size="0.00265 0.011 0.00035" pos="0.00785 0.009 -0.0117" class="collision"/>
+      <geom name="wall_box_col55" friction="0.4 0.005 0.0001" type="box" size="0.00265 0.011 0.00035" pos="0.00785 0.009 -0.0194" class="collision"/>
+      <geom name="wall_box_col56" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0025" pos="0 0.009 -0.02225" class="collision"/>
+      <geom name="wall_box_col57" friction="0.4 0.005 0.0001" type="box" size="0.00725 0.011 0.0027" pos="-0.00995 0.009 -0.02745" class="collision"/>
+      <geom name="wall_box_col58" friction="0.4 0.005 0.0001" type="box" size="0.00575 0.011 0.0027" pos="0.01145 0.009 -0.02745" class="collision"/>
+      <geom name="wall_box_col59" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.011 0.0016" pos="0 0.009 -0.03175" class="collision"/>
+      <geom name="wall_box_col60" friction="0.4 0.005 0.0001" type="box" size="0.0172 0.003 0.0143" pos="0 0.023 -0.01905" class="collision"/>
+      <body name="contact_top_neutral" pos="-0.00656 0.0085 0.02255">
+        <inertial pos="-0.001107472 0.0003971913 4.151113e-20" mass="0.002" fullinertia="4.562214e-08 7.989819e-09 3.909196e-08 -4.1778e-10 -4.926621e-26 5.103537e-25"/>
+        <joint name="contact_top_neutral_spring" type="slide" axis="-1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_top_neutral__brass" material="brass" class="visual"/>
+        <geom name="contact_top_neutral_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_top_neutral_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="contact_top_hot" pos="0.00656 0.0085 0.02255">
+        <inertial pos="0.001107472 0.0003971913 -1.653288e-19" mass="0.002" fullinertia="4.396881e-08 6.336486e-09 3.909196e-08 4.1778e-10 4.365896e-26 3.399448e-26"/>
+        <joint name="contact_top_hot_spring" type="slide" axis="1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_top_hot__brass" material="brass" class="visual"/>
+        <geom name="contact_top_hot_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_top_hot_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="contact_top_ground" pos="0.00185 0.0085 0.01065">
+        <inertial pos="0.001107472 0.0003971913 -3.891668e-20" mass="0.002" fullinertia="4.158881e-08 3.956486e-09 3.909196e-08 4.1778e-10 9.671012e-26 -3.811649e-25"/>
+        <joint name="contact_top_ground_spring" type="slide" axis="1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_top_ground__brass" material="brass" class="visual"/>
+        <geom name="contact_top_ground_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_top_ground_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="contact_bottom_neutral" pos="-0.00656 0.0085 -0.01555">
+        <inertial pos="-0.001107472 0.0003971913 4.151113e-20" mass="0.002" fullinertia="4.562214e-08 7.989819e-09 3.909196e-08 -4.1778e-10 -4.926621e-26 5.103537e-25"/>
+        <joint name="contact_bottom_neutral_spring" type="slide" axis="-1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_bottom_neutral__brass" material="brass" class="visual"/>
+        <geom name="contact_bottom_neutral_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_bottom_neutral_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="contact_bottom_hot" pos="0.00656 0.0085 -0.01555">
+        <inertial pos="0.001107472 0.0003971913 -1.653288e-19" mass="0.002" fullinertia="4.396881e-08 6.336486e-09 3.909196e-08 4.1778e-10 4.365896e-26 3.399448e-26"/>
+        <joint name="contact_bottom_hot_spring" type="slide" axis="1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_bottom_hot__brass" material="brass" class="visual"/>
+        <geom name="contact_bottom_hot_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_bottom_hot_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="contact_bottom_ground" pos="0.00185 0.0085 -0.02745">
+        <inertial pos="0.001107472 0.0003971913 -3.891668e-20" mass="0.002" fullinertia="4.158881e-08 3.956486e-09 3.909196e-08 4.1778e-10 9.671012e-26 -3.811649e-25"/>
+        <joint name="contact_bottom_ground_spring" type="slide" axis="1 0 0" damping="18" frictionloss="0.05" armature="0.16" range="0 0.0014" stiffness="6000" springref="-0.002"/>
+        <geom mesh="contact_bottom_ground__brass" material="brass" class="visual"/>
+        <geom name="contact_bottom_ground_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="contact_bottom_ground_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      </body>
+      <body name="screw_1" pos="0.0202 0.015 0.0115">
+        <inertial pos="0.0011 0 0" mass="0.0016" fullinertia="1.28e-08 7.045333e-09 7.045333e-09 0 3.523717e-25 0"/>
+        <joint name="screw_1_turn" type="hinge" axis="1 0 0" damping="0.0004" frictionloss="0.06" armature="0.0004" range="0 18.84956"/>
+        <geom mesh="screw_1__brass" material="brass" class="visual"/>
+        <geom mesh="screw_1__ink_black" material="ink_black" class="visual"/>
+        <geom name="screw_1_col0" friction="0.35 0.005 0.0001" type="cylinder" size="0.004 0.0011" pos="0.0011 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+      <body name="screw_2" pos="0.0202 0.015 -0.0115">
+        <inertial pos="0.0011 0 0" mass="0.0016" fullinertia="1.28e-08 7.045333e-09 7.045333e-09 0 3.523717e-25 0"/>
+        <joint name="screw_2_turn" type="hinge" axis="1 0 0" damping="0.0004" frictionloss="0.06" armature="0.0004" range="0 18.84956"/>
+        <geom mesh="screw_2__brass" material="brass" class="visual"/>
+        <geom mesh="screw_2__ink_black" material="ink_black" class="visual"/>
+        <geom name="screw_2_col0" friction="0.35 0.005 0.0001" type="cylinder" size="0.004 0.0011" pos="0.0011 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+      <body name="screw_3" pos="-0.0202 0.015 0.0115">
+        <inertial pos="-0.0011 0 0" mass="0.0016" fullinertia="1.28e-08 7.045333e-09 7.045333e-09 0 3.523717e-25 0"/>
+        <joint name="screw_3_turn" type="hinge" axis="-1 0 0" damping="0.0004" frictionloss="0.06" armature="0.0004" range="0 18.84956"/>
+        <geom mesh="screw_3__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="screw_3__ink_black" material="ink_black" class="visual"/>
+        <geom name="screw_3_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.004 0.0011" pos="-0.0011 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+      <body name="screw_4" pos="-0.0202 0.015 -0.0115">
+        <inertial pos="-0.0011 0 0" mass="0.0016" fullinertia="1.28e-08 7.045333e-09 7.045333e-09 0 3.523717e-25 0"/>
+        <joint name="screw_4_turn" type="hinge" axis="-1 0 0" damping="0.0004" frictionloss="0.06" armature="0.0004" range="0 18.84956"/>
+        <geom mesh="screw_4__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="screw_4__ink_black" material="ink_black" class="visual"/>
+        <geom name="screw_4_col0" friction="0.42 0.005 0.0001" type="cylinder" size="0.004 0.0011" pos="-0.0011 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+      <body name="screw_5" pos="-0.0202 0.015 -0.0375">
+        <inertial pos="-0.0011 0 0" mass="0.0016" fullinertia="1.28e-08 7.045333e-09 7.045333e-09 0 3.523717e-25 0"/>
+        <joint name="screw_5_turn" type="hinge" axis="-1 0 0" damping="0.0004" frictionloss="0.06" armature="0.0004" range="0 18.84956"/>
+        <geom mesh="screw_5__screw_green" material="screw_green" class="visual"/>
+        <geom mesh="screw_5__ink_black" material="ink_black" class="visual"/>
+        <geom name="screw_5_col0" friction="0.4 0.005 0.0001" type="cylinder" size="0.004 0.0011" pos="-0.0011 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

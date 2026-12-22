@@ -1,0 +1,47 @@
+<mujoco model="cell_tray_20">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="abs_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.1254902 0.1294118 0.1411765 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <mesh name="tray__abs_black" file="tray__abs_black.obj" inertia="shell"/>
+    <mesh name="tray__rubber_black" file="tray__rubber_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="tray" pos="0 0 0">
+      <inertial pos="-1.616266e-18 0 0.02219989" mass="0.62" fullinertia="0.002765718 0.005030316 0.007521076 0 2.609596e-21 -5.219191e-21"/>
+      <freejoint name="cell_tray_20_free"/>
+      <geom mesh="tray__abs_black" material="abs_black" class="visual"/>
+      <geom mesh="tray__rubber_black" material="rubber_black" class="visual"/>
+      <geom name="tray_col0" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.10725 0.002" pos="0 0 0.006" class="collision"/>
+      <geom name="tray_col1" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="-0.13125 0 0.028" class="collision"/>
+      <geom name="tray_col2" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="-0.07875 0 0.028" class="collision"/>
+      <geom name="tray_col3" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="-0.02625 0 0.028" class="collision"/>
+      <geom name="tray_col4" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="0.02625 0 0.028" class="collision"/>
+      <geom name="tray_col5" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="0.07875 0 0.028" class="collision"/>
+      <geom name="tray_col6" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.10725 0.02" pos="0.13125 0 0.028" class="collision"/>
+      <geom name="tray_col7" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.00225 0.02" pos="0 -0.105 0.028" class="collision"/>
+      <geom name="tray_col8" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.00225 0.02" pos="0 -0.0525 0.028" class="collision"/>
+      <geom name="tray_col9" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.00225 0.02" pos="0 0 0.028" class="collision"/>
+      <geom name="tray_col10" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.00225 0.02" pos="0 0.0525 0.028" class="collision"/>
+      <geom name="tray_col11" friction="0.35 0.005 0.0001" type="box" size="0.1335 0.00225 0.02" pos="0 0.105 0.028" class="collision"/>
+      <geom name="tray_col12" friction="0.35 0.005 0.0001" type="box" size="0.015 0.066495 0.00225" pos="-0.147 0 0.04575" class="collision"/>
+      <geom name="tray_col13" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.066495 0.008" pos="-0.15975 0 0.04" class="collision"/>
+      <geom name="tray_col14" friction="0.95 0.005 0.0001" type="box" size="0.012 0.012 0.002" pos="-0.1115 -0.08525 0.002" class="collision"/>
+      <geom name="tray_col15" friction="0.95 0.005 0.0001" type="box" size="0.012 0.012 0.002" pos="-0.1115 0.08525 0.002" class="collision"/>
+      <geom name="tray_col16" friction="0.35 0.005 0.0001" type="box" size="0.015 0.066495 0.00225" pos="0.147 0 0.04575" class="collision"/>
+      <geom name="tray_col17" friction="0.35 0.005 0.0001" type="box" size="0.00225 0.066495 0.008" pos="0.15975 0 0.04" class="collision"/>
+      <geom name="tray_col18" friction="0.95 0.005 0.0001" type="box" size="0.012 0.012 0.002" pos="0.1115 -0.08525 0.002" class="collision"/>
+      <geom name="tray_col19" friction="0.95 0.005 0.0001" type="box" size="0.012 0.012 0.002" pos="0.1115 0.08525 0.002" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

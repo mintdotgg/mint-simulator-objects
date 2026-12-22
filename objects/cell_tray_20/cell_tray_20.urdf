@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="cell_tray_20">
+  <material name="abs_black">
+    <color rgba="0.1254902 0.1294118 0.1411765 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <link name="tray">
+    <inertial>
+      <origin xyz="-1.616266e-18 0 0.02219989" rpy="0 0 0"/>
+      <mass value="0.62"/>
+      <inertia ixx="0.002765718" ixy="0" ixz="2.609596e-21" iyy="0.005030316" iyz="-5.219191e-21" izz="0.007521076"/>
+    </inertial>
+    <visual name="tray__abs_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tray__abs_black.obj"/>
+      </geometry>
+      <material name="abs_black"/>
+    </visual>
+    <visual name="tray__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tray__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <collision name="tray_col0">
+      <origin xyz="0 0 0.006" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.2145 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col1">
+      <origin xyz="-0.13125 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col2">
+      <origin xyz="-0.07875 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col3">
+      <origin xyz="-0.02625 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col4">
+      <origin xyz="0.02625 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col5">
+      <origin xyz="0.07875 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col6">
+      <origin xyz="0.13125 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.2145 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col7">
+      <origin xyz="0 -0.105 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.0045 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col8">
+      <origin xyz="0 -0.0525 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.0045 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col9">
+      <origin xyz="0 0 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.0045 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col10">
+      <origin xyz="0 0.0525 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.0045 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col11">
+      <origin xyz="0 0.105 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.267 0.0045 0.04"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col12">
+      <origin xyz="-0.147 0 0.04575" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.13299 0.0045"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col13">
+      <origin xyz="-0.15975 0 0.04" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.13299 0.016"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col14">
+      <origin xyz="-0.1115 -0.08525 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.024 0.024 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col15">
+      <origin xyz="-0.1115 0.08525 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.024 0.024 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col16">
+      <origin xyz="0.147 0 0.04575" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.13299 0.0045"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col17">
+      <origin xyz="0.15975 0 0.04" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0045 0.13299 0.016"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col18">
+      <origin xyz="0.1115 -0.08525 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.024 0.024 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tray_col19">
+      <origin xyz="0.1115 0.08525 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.024 0.024 0.004"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

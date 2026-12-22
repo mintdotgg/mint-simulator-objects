@@ -1,0 +1,31 @@
+<mujoco model="battery_cell_4680">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="cell_steel" specular="0.5" shininess="0.76" metallic="1" roughness="0.24" rgba="0.7058824 0.7215686 0.7372549 1"/>
+    <material name="aluminium" specular="0.5" shininess="0.67" metallic="1" roughness="0.33" rgba="0.8352941 0.8470588 0.854902 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <mesh name="cell__cell_steel" file="cell__cell_steel.obj" inertia="shell"/>
+    <mesh name="cell__aluminium" file="cell__aluminium.obj" inertia="shell"/>
+    <mesh name="cell__plastic_black" file="cell__plastic_black.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="cell" pos="0 0 0">
+      <inertial pos="0 0 0.04024893" mass="0.355" fullinertia="0.0002385307 0.0002385307 9.311835e-05 0 0 0"/>
+      <freejoint name="battery_cell_4680_free"/>
+      <geom mesh="cell__cell_steel" material="cell_steel" class="visual"/>
+      <geom mesh="cell__aluminium" material="aluminium" class="visual"/>
+      <geom mesh="cell__plastic_black" material="plastic_black" class="visual"/>
+      <geom name="cell_col0" friction="0.3 0.005 0.0001" type="cylinder" size="0.023 0.04" pos="0 0 0.04" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,87 @@
+<mujoco model="dishwasher_24in">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="plastic_grey" specular="0.5" shininess="0.55" metallic="0" roughness="0.45" rgba="0.4352941 0.4588235 0.4823529 1"/>
+    <material name="glass_dark" specular="0.5" shininess="0.94" metallic="0" roughness="0.06" rgba="0.04705882 0.05490196 0.0627451 1"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <mesh name="tub__stainless" file="tub__stainless.obj" inertia="shell"/>
+    <mesh name="tub__plastic_black" file="tub__plastic_black.obj" inertia="shell"/>
+    <mesh name="tub__steel_zinc" file="tub__steel_zinc.obj" inertia="shell"/>
+    <mesh name="tub__plastic_grey" file="tub__plastic_grey.obj" inertia="shell"/>
+    <mesh name="door__stainless" file="door__stainless.obj" inertia="shell"/>
+    <mesh name="door__steel_zinc" file="door__steel_zinc.obj" inertia="shell"/>
+    <mesh name="door__plastic_grey" file="door__plastic_grey.obj" inertia="shell"/>
+    <mesh name="door__glass_dark" file="door__glass_dark.obj" inertia="shell"/>
+    <mesh name="door__ink_white" file="door__ink_white.obj" inertia="shell"/>
+    <mesh name="rack_lower__plastic_grey" file="rack_lower__plastic_grey.obj" inertia="shell"/>
+    <mesh name="rack_upper__plastic_grey" file="rack_upper__plastic_grey.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="tub" pos="0 0 0">
+      <inertial pos="0 0.04401869 0.3995654" mass="21.4" fullinertia="2.34707 2.645729 1.755663 0 0 -0.1166284"/>
+      <geom mesh="tub__stainless" material="stainless" class="visual"/>
+      <geom mesh="tub__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="tub__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom mesh="tub__plastic_grey" material="plastic_grey" class="visual"/>
+      <geom name="tub_col0" friction="0.42 0.005 0.0001" type="box" size="0.014 0.28 0.355" pos="-0.285 0 0.46" class="collision"/>
+      <geom name="tub_col1" friction="0.42 0.005 0.0001" type="box" size="0.014 0.28 0.355" pos="0.285 0 0.46" class="collision"/>
+      <geom name="tub_col2" friction="0.42 0.005 0.0001" type="box" size="0.271 0.28 0.013" pos="0 0 0.118" class="collision"/>
+      <geom name="tub_col3" friction="0.42 0.005 0.0001" type="box" size="0.271 0.28 0.011" pos="0 0 0.804" class="collision"/>
+      <geom name="tub_col4" friction="0.42 0.005 0.0001" type="box" size="0.271 0.01 0.331" pos="0 0.27 0.462" class="collision"/>
+      <geom name="tub_col5" friction="0.4 0.005 0.0001" type="box" size="0.297 0.006 0.0375" pos="0 -0.19 0.0475" class="collision"/>
+      <geom name="tub_col6" friction="0.42 0.005 0.0001" type="cylinder" size="0.016 0.0525" pos="-0.255 -0.16 0.0525" class="collision"/>
+      <geom name="tub_col7" friction="0.42 0.005 0.0001" type="cylinder" size="0.016 0.0525" pos="-0.255 0.24 0.0525" class="collision"/>
+      <geom name="tub_col8" friction="0.42 0.005 0.0001" type="cylinder" size="0.016 0.0525" pos="0.255 -0.16 0.0525" class="collision"/>
+      <geom name="tub_col9" friction="0.42 0.005 0.0001" type="cylinder" size="0.016 0.0525" pos="0.255 0.24 0.0525" class="collision"/>
+      <geom name="tub_col10" friction="0.4 0.005 0.0001" type="cylinder" size="0.03 0.01" pos="0 0.02 0.141" class="collision"/>
+      <body name="door" pos="0 -0.284 0.111">
+        <inertial pos="4.840263e-05 -0.02498394 0.3513006" mass="5.6" fullinertia="0.2311692 0.3945136 0.1657237 -8.533871e-06 -9.432548e-06 7.137915e-05"/>
+        <joint name="door_hinge" type="hinge" axis="1 0 0" damping="2" frictionloss="3.8" armature="0.01" range="0 1.53589" stiffness="14.5" springref="0.03"/>
+        <geom mesh="door__stainless" material="stainless" class="visual"/>
+        <geom mesh="door__steel_zinc" material="steel_zinc" class="visual"/>
+        <geom mesh="door__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom mesh="door__glass_dark" material="glass_dark" class="visual"/>
+        <geom mesh="door__ink_white" material="ink_white" class="visual"/>
+        <geom name="door_col0" friction="0.42 0.005 0.0001" type="box" size="0.297 0.025 0.351" pos="0 -0.025 0.351" class="collision"/>
+        <geom name="door_col5" friction="0.42 0.005 0.0001" type="capsule" size="0.0095 0.23" pos="0 -0.092 0.602" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        <geom name="door_col6" friction="0.42 0.005 0.0001" type="cylinder" size="0.00779 0.021" pos="-0.222 -0.071 0.602" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="door_col7" friction="0.42 0.005 0.0001" type="cylinder" size="0.00779 0.021" pos="0.222 -0.071 0.602" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="rack_lower" pos="0 -0.264 0.172">
+        <inertial pos="-0.004929518 0.2388082 0.05211639" mass="2.1" fullinertia="0.07865961 0.07547597 0.1475484 6.409752e-05 -0.0001254287 0.0009550587"/>
+        <joint name="rack_lower_slide" type="slide" axis="0 -1 0" damping="5" frictionloss="2.5" armature="0.03" range="0 0.46"/>
+        <geom mesh="rack_lower__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom name="rack_lower_col0" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.2475 0.003" pos="0 0.2475 0.003" class="collision"/>
+        <geom name="rack_lower_col1" friction="0.4 0.005 0.0001" type="box" size="0.003 0.2475 0.06" pos="-0.2495 0.2475 0.06" class="collision"/>
+        <geom name="rack_lower_col2" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.003 0.06" pos="0 0.003 0.06" class="collision"/>
+        <geom name="rack_lower_col3" friction="0.4 0.005 0.0001" type="box" size="0.003 0.2475 0.06" pos="0.2495 0.2475 0.06" class="collision"/>
+        <geom name="rack_lower_col4" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.003 0.06" pos="0 0.492 0.06" class="collision"/>
+        <geom name="rack_lower_col109" friction="0.4 0.005 0.0001" type="box" size="0.09 0.006 0.011" pos="0 -0.002 0.106" class="collision"/>
+      </body>
+      <body name="rack_upper" pos="0 -0.264 0.475">
+        <inertial pos="1.033797e-17 0.2386338 0.04617353" mass="1.7" fullinertia="0.06409073 0.06226266 0.1222427 -3.690515e-19 -1.963701e-19 0.000663439"/>
+        <joint name="rack_upper_slide" type="slide" axis="0 -1 0" damping="5" frictionloss="2.5" armature="0.03" range="0 0.42"/>
+        <geom mesh="rack_upper__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom name="rack_upper_col0" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.2475 0.003" pos="0 0.2475 0.003" class="collision"/>
+        <geom name="rack_upper_col1" friction="0.4 0.005 0.0001" type="box" size="0.003 0.2475 0.0525" pos="-0.2495 0.2475 0.0525" class="collision"/>
+        <geom name="rack_upper_col2" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.003 0.0525" pos="0 0.003 0.0525" class="collision"/>
+        <geom name="rack_upper_col3" friction="0.4 0.005 0.0001" type="box" size="0.003 0.2475 0.0525" pos="0.2495 0.2475 0.0525" class="collision"/>
+        <geom name="rack_upper_col4" friction="0.4 0.005 0.0001" type="box" size="0.2525 0.003 0.0525" pos="0 0.492 0.0525" class="collision"/>
+        <geom name="rack_upper_col98" friction="0.4 0.005 0.0001" type="box" size="0.09 0.006 0.011" pos="0 -0.002 0.091" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

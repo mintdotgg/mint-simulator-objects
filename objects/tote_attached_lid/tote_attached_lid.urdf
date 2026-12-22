@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="tote_attached_lid">
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_blue">
+    <color rgba="0.1215686 0.372549 0.6823529 1"/>
+  </material>
+  <material name="plastic_yellow">
+    <color rgba="0.9490196 0.7176471 0.01960784 1"/>
+  </material>
+  <link name="tote">
+    <inertial>
+      <origin xyz="-1.829551e-18 1.079435e-17 0.1264365" rpy="0 0 0"/>
+      <mass value="2.3"/>
+      <inertia ixx="0.07716267" ixy="0" ixz="-1.577987e-19" iyy="0.1293243" iyz="-2.281507e-18" izz="0.148339"/>
+    </inertial>
+    <visual name="tote__plastic_blue">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tote__plastic_blue.obj"/>
+      </geometry>
+      <material name="plastic_blue"/>
+    </visual>
+    <visual name="tote__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tote__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <visual name="tote__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tote__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="tote_col0">
+      <origin xyz="0 0 0.007" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.57 0.37 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col1">
+      <origin xyz="-0.19 -0.12 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.12 0.09 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col2">
+      <origin xyz="-0.19 0.12 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.12 0.09 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col3">
+      <origin xyz="0.19 -0.12 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.12 0.09 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col4">
+      <origin xyz="0.19 0.12 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.12 0.09 0.004"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col5">
+      <origin xyz="0 -0.186 0.158" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.576 0.004 0.3"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col6">
+      <origin xyz="-0.286 0 0.158" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.004 0.368 0.3"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col7">
+      <origin xyz="0 -0.194 0.294" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.012 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col8">
+      <origin xyz="-0.294 0 0.294" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.376 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col9">
+      <origin xyz="-0.306 0 0.282" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.17 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col10">
+      <origin xyz="-0.321 0 0.272" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.17 0.026"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col17">
+      <origin xyz="0 0.186 0.158" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.576 0.004 0.3"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col18">
+      <origin xyz="0.286 0 0.158" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.004 0.368 0.3"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col19">
+      <origin xyz="0 0.194 0.294" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.6 0.012 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col20">
+      <origin xyz="0.294 0 0.294" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.376 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col21">
+      <origin xyz="0.306 0 0.282" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.17 0.006"/>
+      </geometry>
+    </collision>
+    <collision name="tote_col22">
+      <origin xyz="0.321 0 0.272" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.006 0.17 0.026"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="lid_front">
+    <inertial>
+      <origin xyz="6.842516e-19 0.096172 0.002236667" rpy="0 0 0"/>
+      <mass value="0.52"/>
+      <inertia ixx="0.001891872" ixy="0" ixz="1.389886e-21" iyy="0.01539457" iyz="-5.615282e-06" izz="0.01728317"/>
+    </inertial>
+    <visual name="lid_front__plastic_yellow">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid_front__plastic_yellow.obj"/>
+      </geometry>
+      <material name="plastic_yellow"/>
+    </visual>
+    <collision name="lid_front_col0">
+      <origin xyz="0 0.101 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.596 0.202 0.004"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lid_front_hinge" type="revolute">
+    <parent link="tote"/>
+    <child link="lid_front"/>
+    <origin xyz="0 -0.203 0.31" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="10" velocity="12" lower="0" upper="4.572763"/>
+    <dynamics damping="0.02" friction="0.03"/>
+  </joint>
+  <link name="lid_back">
+    <inertial>
+      <origin xyz="6.842516e-19 -0.096172 0.002236667" rpy="0 0 0"/>
+      <mass value="0.52"/>
+      <inertia ixx="0.001891872" ixy="0" ixz="1.389886e-21" iyy="0.01539457" iyz="5.615282e-06" izz="0.01728317"/>
+    </inertial>
+    <visual name="lid_back__plastic_yellow">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/lid_back__plastic_yellow.obj"/>
+      </geometry>
+      <material name="plastic_yellow"/>
+    </visual>
+    <collision name="lid_back_col0">
+      <origin xyz="0 -0.101 0.002" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.596 0.202 0.004"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lid_back_hinge" type="revolute">
+    <parent link="tote"/>
+    <child link="lid_back"/>
+    <origin xyz="0 0.203 0.31" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="10" velocity="12" lower="0" upper="4.572763"/>
+    <dynamics damping="0.02" friction="0.03"/>
+  </joint>
+</robot>

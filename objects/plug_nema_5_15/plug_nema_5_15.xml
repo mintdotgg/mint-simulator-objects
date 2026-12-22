@@ -1,0 +1,37 @@
+<mujoco model="plug_nema_5_15">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="brass" specular="0.5" shininess="0.72" metallic="1" roughness="0.28" rgba="0.7843137 0.6352941 0.2901961 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <mesh name="plug__brass" file="plug__brass.obj" inertia="shell"/>
+    <mesh name="plug__plastic_black" file="plug__plastic_black.obj" inertia="shell"/>
+    <mesh name="plug_hull0" vertex="-0.00711 -0.002 -0.00315 -0.00711 0.0145 -0.00315 -0.00675 0.0165 -0.00225 -0.00711 -0.002 0.00315 -0.00711 0.0145 0.00315 -0.00675 0.0165 0.00225 -0.00559 -0.002 -0.00315 -0.00559 0.0145 -0.00315 -0.00595 0.0165 -0.00225 -0.00559 -0.002 0.00315 -0.00559 0.0145 0.00315 -0.00595 0.0165 0.00225"/>
+    <mesh name="plug_hull1" vertex="0.00559 -0.002 -0.00315 0.00559 0.0145 -0.00315 0.00595 0.0165 -0.00225 0.00559 -0.002 0.00315 0.00559 0.0145 0.00315 0.00595 0.0165 0.00225 0.00711 -0.002 -0.00315 0.00711 0.0145 -0.00315 0.00675 0.0165 -0.00225 0.00711 -0.002 0.00315 0.00711 0.0145 0.00315 0.00675 0.0165 0.00225"/>
+    <mesh name="plug_hull3" vertex="0.0024 0.0149 -0.0119 0.002078461 0.0149 -0.0107 0.0012 0.0149 -0.009821539 1.469576e-19 0.0149 -0.0095 -0.0012 0.0149 -0.009821539 -0.002078461 0.0149 -0.0107 -0.0024 0.0149 -0.0119 -0.002078461 0.0149 -0.0131 -0.0012 0.0149 -0.01397846 -4.408728e-19 0.0149 -0.0143 0.0012 0.0149 -0.01397846 0.002078461 0.0149 -0.0131 0.00108 0.019 -0.0119 0.0009353074 0.019 -0.01136 0.00054 0.019 -0.01096469 6.613093e-20 0.019 -0.01082 -0.00054 0.019 -0.01096469 -0.0009353074 0.019 -0.01136 -0.00108 0.019 -0.0119 -0.0009353074 0.019 -0.01244 -0.00054 0.019 -0.01283531 -1.983928e-19 0.019 -0.01298 0.00054 0.019 -0.01283531 0.0009353074 0.019 -0.01244"/>
+    <mesh name="plug_hull4" vertex="-0.0125 0 0.0085 -0.0125 0 -0.0185 -0.0125 -0.016 0.008 -0.0125 -0.016 -0.018 -0.008 -0.03 0.003 -0.008 -0.03 -0.013 0.0125 0 0.0085 0.0125 0 -0.0185 0.0125 -0.016 0.008 0.0125 -0.016 -0.018 0.008 -0.03 0.003 0.008 -0.03 -0.013"/>
+  </asset>
+  <worldbody>
+    <body name="plug" pos="0 0 0">
+      <inertial pos="3.058062e-19 -0.02412487 -0.005112199" mass="0.052" fullinertia="3.592396e-05 3.439048e-06 3.567245e-05 -2.234839e-22 -6.088122e-24 1.952888e-07"/>
+      <freejoint name="plug_nema_5_15_free"/>
+      <geom mesh="plug__brass" material="brass" class="visual"/>
+      <geom mesh="plug__plastic_black" material="plastic_black" class="visual"/>
+      <geom name="plug_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="plug_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="plug_col1" friction="0.4 0.005 0.0001" type="mesh" mesh="plug_hull1" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="plug_col2" friction="0.4 0.005 0.0001" type="cylinder" size="0.0024 0.0085" pos="0 0.0065 -0.0119" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      <geom name="plug_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="plug_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="plug_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="plug_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="plug_col9" friction="0.4 0.005 0.0001" type="capsule" size="0.0036 0.03" pos="0 -0.062 -0.005" quat="0.7071068 0.7071068 0 0" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

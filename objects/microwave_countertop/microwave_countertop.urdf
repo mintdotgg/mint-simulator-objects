@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="microwave_countertop">
+  <material name="enamel_white">
+    <color rgba="0.9137255 0.9215686 0.9254902 1"/>
+  </material>
+  <material name="glass_clear">
+    <color rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+  </material>
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_green">
+    <color rgba="0.1137255 0.5411765 0.2705882 1"/>
+  </material>
+  <material name="plastic_grey">
+    <color rgba="0.4352941 0.4588235 0.4823529 1"/>
+  </material>
+  <material name="rubber_black">
+    <color rgba="0.1098039 0.1098039 0.1137255 1"/>
+  </material>
+  <material name="stainless">
+    <color rgba="0.7647059 0.772549 0.7764706 1"/>
+  </material>
+  <material name="steel_dark">
+    <color rgba="0.1686275 0.1803922 0.2 1"/>
+  </material>
+  <link name="body">
+    <inertial>
+      <origin xyz="0.08509958 0.02552458 0.1426917" rpy="0 0 0"/>
+      <mass value="9.44"/>
+      <inertia ixx="0.1854162" ixy="0.0194771" ixz="-0.003133815" iyy="0.2812186" iyz="-1.845402e-05" izz="0.3198443"/>
+    </inertial>
+    <visual name="body__steel_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__steel_dark.obj"/>
+      </geometry>
+      <material name="steel_dark"/>
+    </visual>
+    <visual name="body__enamel_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__enamel_white.obj"/>
+      </geometry>
+      <material name="enamel_white"/>
+    </visual>
+    <visual name="body__rubber_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__rubber_black.obj"/>
+      </geometry>
+      <material name="rubber_black"/>
+    </visual>
+    <visual name="body__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="body__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="body__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="body__plastic_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__plastic_green.obj"/>
+      </geometry>
+      <material name="plastic_green"/>
+    </visual>
+    <visual name="body__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/body__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="body_col0">
+      <origin xyz="0 0.017 0.276" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.483 0.336 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col1">
+      <origin xyz="0 0.017 0.017" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.483 0.336 0.014"/>
+      </geometry>
+    </collision>
+    <collision name="body_col2">
+      <origin xyz="-0.2355 0.017 0.1405" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.336 0.261"/>
+      </geometry>
+    </collision>
+    <collision name="body_col3">
+      <origin xyz="0.173 0.0175 0.1445" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.137 0.335 0.259"/>
+      </geometry>
+    </collision>
+    <collision name="body_col4">
+      <origin xyz="0 0.179 0.1445" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.463 0.012 0.259"/>
+      </geometry>
+    </collision>
+    <collision name="body_col5">
+      <origin xyz="-0.0625 0.011 0.028" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.334 0.322 0.008"/>
+      </geometry>
+    </collision>
+    <collision name="body_col10">
+      <origin xyz="-0.2 -0.113 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.013" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col11">
+      <origin xyz="-0.2 0.147 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.013" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col12">
+      <origin xyz="0.2 -0.113 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.013" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col13">
+      <origin xyz="0.2 0.147 0.005" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.013" length="0.01"/>
+      </geometry>
+    </collision>
+    <collision name="body_col23">
+      <origin xyz="0.1815 -0.1685 0.1455" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.12 0.033 0.27"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="door">
+    <inertial>
+      <origin xyz="0.1812904 -0.00239961 0.1345" rpy="0 0 0"/>
+      <mass value="1.95"/>
+      <inertia ixx="0.01114695" ixy="0.0008375699" ixz="-2.377695e-20" iyy="0.03231313" iyz="2.972119e-21" izz="0.0220712"/>
+    </inertial>
+    <visual name="door__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="door__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="door__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <visual name="door__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0.17125 0 0.1345" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.3585 0.032 0.269"/>
+      </geometry>
+    </collision>
+    <collision name="door_col4">
+      <origin xyz="0.3285 -0.046 0.1345" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.0075" length="0.185"/>
+      </geometry>
+    </collision>
+    <collision name="door_col5">
+      <origin xyz="0.3285 -0.031 0.0585" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0058" length="0.03"/>
+      </geometry>
+    </collision>
+    <collision name="door_col6">
+      <origin xyz="0.3285 -0.031 0.2105" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0058" length="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="body"/>
+    <child link="door"/>
+    <origin xyz="-0.2335 -0.169 0.011" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="20" velocity="2" lower="0" upper="1.832596"/>
+    <dynamics damping="0.12" friction="0.3"/>
+  </joint>
+  <link name="turntable">
+    <inertial>
+      <origin xyz="0 0 0.01355401" rpy="0 0 0"/>
+      <mass value="1.05"/>
+      <inertia ixx="0.003998864" ixy="0" ixz="0" iyy="0.003998864" iyz="0" izz="0.007987718"/>
+    </inertial>
+    <visual name="turntable__glass_clear">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/turntable__glass_clear.obj"/>
+      </geometry>
+      <material name="glass_clear"/>
+    </visual>
+    <visual name="turntable__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/turntable__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <collision name="turntable_col0">
+      <origin xyz="0 0 0.013" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.128" length="0.006"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="turntable_spin" type="continuous">
+    <parent link="body"/>
+    <child link="turntable"/>
+    <origin xyz="-0.0625 0.013 0.032" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="10"/>
+    <dynamics damping="0.003" friction="0.006"/>
+  </joint>
+  <link name="knob_power">
+    <inertial>
+      <origin xyz="0 -0.008708006 -5.332116e-19" rpy="0 0 0"/>
+      <mass value="0.028"/>
+      <inertia ixx="3.603597e-06" ixy="0" ixz="0" iyy="5.710188e-06" iyz="1.289915e-22" izz="3.603597e-06"/>
+    </inertial>
+    <visual name="knob_power__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_power__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="knob_power__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_power__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="knob_power_col0">
+      <origin xyz="0 -0.009 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0205" length="0.018"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_power_turn" type="revolute">
+    <parent link="body"/>
+    <child link="knob_power"/>
+    <origin xyz="0.1815 -0.1852 0.18" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="2" velocity="8" lower="0" upper="5.235988"/>
+    <dynamics damping="0.002" friction="0.018"/>
+  </joint>
+  <link name="knob_timer">
+    <inertial>
+      <origin xyz="0 -0.008708006 -5.332116e-19" rpy="0 0 0"/>
+      <mass value="0.028"/>
+      <inertia ixx="3.603597e-06" ixy="0" ixz="0" iyy="5.710188e-06" iyz="1.289915e-22" izz="3.603597e-06"/>
+    </inertial>
+    <visual name="knob_timer__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_timer__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="knob_timer__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/knob_timer__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="knob_timer_col0">
+      <origin xyz="0 -0.009 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.0205" length="0.018"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knob_timer_turn" type="revolute">
+    <parent link="body"/>
+    <child link="knob_timer"/>
+    <origin xyz="0.1815 -0.1852 0.109" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="2" velocity="8" lower="0" upper="5.235988"/>
+    <dynamics damping="0.002" friction="0.018"/>
+  </joint>
+  <link name="button_start">
+    <inertial>
+      <origin xyz="0 -0.0005 0" rpy="0 0 0"/>
+      <mass value="0.012"/>
+      <inertia ixx="7.2e-07" ixy="0" ixz="0" iyy="6.052e-06" iyz="0" izz="5.62e-06"/>
+    </inertial>
+    <visual name="button_start__plastic_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/button_start__plastic_grey.obj"/>
+      </geometry>
+      <material name="plastic_grey"/>
+    </visual>
+    <visual name="button_start__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/button_start__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="button_start_col0">
+      <origin xyz="0 -0.0005 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.074 0.012 0.024"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="button_start_press" type="prismatic">
+    <parent link="body"/>
+    <child link="button_start"/>
+    <origin xyz="0.1815 -0.185 0.048" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0035"/>
+    <dynamics damping="3" friction="0.1"/>
+  </joint>
+</robot>

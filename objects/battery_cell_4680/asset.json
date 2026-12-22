@@ -1,0 +1,58 @@
+{
+ "name": "battery_cell_4680",
+ "title": "Cylindrical battery cell, 46 x 80 mm",
+ "size": [
+  0.046,
+  0.046,
+  0.08
+ ],
+ "fixed": false,
+ "notes": [
+  "46 mm across, 80 mm tall, 355 g."
+ ],
+ "couplings": [],
+ "mass": 0.355,
+ "links": [
+  {
+   "name": "cell",
+   "parent": null,
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mass": 0.355,
+   "com": [
+    0.0,
+    0.0,
+    0.04025
+   ],
+   "joint": null,
+   "colliders": [
+    {
+     "kind": "cyl",
+     "dims": [
+      0.023,
+      0.08
+     ],
+     "pos": [
+      0,
+      0,
+      0.04
+     ],
+     "quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "friction": [
+      0.3,
+      0.25
+     ]
+    }
+   ]
+  }
+ ],
+ "needs": {}
+}

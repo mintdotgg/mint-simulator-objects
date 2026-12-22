@@ -1,0 +1,80 @@
+<mujoco model="window_double_hung_36x60">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="vinyl_white" specular="0.5" shininess="0.66" metallic="0" roughness="0.34" rgba="0.9529412 0.9568627 0.9529412 1"/>
+    <material name="paint_white" specular="0.5" shininess="0.5" metallic="0" roughness="0.5" rgba="0.9254902 0.9176471 0.8941176 1"/>
+    <material name="glass_clear" specular="0.5" shininess="0.95" metallic="0" roughness="0.05" rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <mesh name="frame__vinyl_white" file="frame__vinyl_white.obj" inertia="shell"/>
+    <mesh name="frame__paint_white" file="frame__paint_white.obj" inertia="shell"/>
+    <mesh name="upper_sash__vinyl_white" file="upper_sash__vinyl_white.obj" inertia="shell"/>
+    <mesh name="upper_sash__glass_clear" file="upper_sash__glass_clear.obj" inertia="shell"/>
+    <mesh name="lower_sash__vinyl_white" file="lower_sash__vinyl_white.obj" inertia="shell"/>
+    <mesh name="lower_sash__glass_clear" file="lower_sash__glass_clear.obj" inertia="shell"/>
+    <mesh name="lock__vinyl_white" file="lock__vinyl_white.obj" inertia="shell"/>
+    <mesh name="lock__steel_zinc" file="lock__steel_zinc.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="frame" pos="0 0 0">
+      <inertial pos="1.550023e-17 0.03266404 0.7656481" mass="25.06918" fullinertia="8.780014 12.32494 3.591708 1.867838e-18 1.814115e-19 -0.01492334"/>
+      <geom mesh="frame__vinyl_white" material="vinyl_white" class="visual"/>
+      <geom mesh="frame__paint_white" material="paint_white" class="visual"/>
+      <geom name="frame_col0" friction="0.35 0.005 0.0001" type="box" size="0.016 0.0413 0.762" pos="0.441 0.0413 0.762" class="collision"/>
+      <geom name="frame_col1" friction="0.35 0.005 0.0001" type="box" size="0.007 0.0045 0.7205" pos="0.42 0.0781 0.76" class="collision"/>
+      <geom name="frame_col2" friction="0.35 0.005 0.0001" type="box" size="0.007 0.002 0.7205" pos="0.42 0.0413 0.76" class="collision"/>
+      <geom name="frame_col3" friction="0.35 0.005 0.0001" type="box" size="0.007 0.0045 0.7205" pos="0.42 0.0045 0.76" class="collision"/>
+      <geom name="frame_col4" friction="0.35 0.005 0.0001" type="box" size="0.016 0.0413 0.762" pos="-0.441 0.0413 0.762" class="collision"/>
+      <geom name="frame_col5" friction="0.35 0.005 0.0001" type="box" size="0.007 0.0045 0.7205" pos="-0.42 0.0781 0.76" class="collision"/>
+      <geom name="frame_col6" friction="0.35 0.005 0.0001" type="box" size="0.007 0.002 0.7205" pos="-0.42 0.0413 0.76" class="collision"/>
+      <geom name="frame_col7" friction="0.35 0.005 0.0001" type="box" size="0.007 0.0045 0.7205" pos="-0.42 0.0045 0.76" class="collision"/>
+      <geom name="frame_col8" friction="0.35 0.005 0.0001" type="box" size="0.425 0.0413 0.022" pos="0 0.0413 1.502" class="collision"/>
+      <geom name="frame_col9" friction="0.35 0.005 0.0001" type="box" size="0.425 0.0413 0.02" pos="0 0.0413 0.02" class="collision"/>
+      <geom name="frame_col10" friction="0.35 0.005 0.0001" type="box" size="0.412 0.009 0.007" pos="0 0.0506 0.046" class="collision"/>
+      <geom name="frame_col14" friction="0.5 0.005 0.0001" type="box" size="0.537 0.03 0.011" pos="0 -0.03 -0.011" class="collision"/>
+      <body name="upper_sash" pos="0 0.0583 0.741" gravcomp="1">
+        <inertial pos="0 -1.14802e-05 0.3687761" mass="8.2" fullinertia="0.3712962 0.8604327 0.4896923 0 0 -2.972641e-05"/>
+        <joint name="upper_sash_slide" type="slide" axis="0 0 -1" damping="45" frictionloss="16" armature="0.1" range="0 0.6"/>
+        <geom mesh="upper_sash__vinyl_white" material="vinyl_white" class="visual"/>
+        <geom mesh="upper_sash__glass_clear" material="glass_clear" class="visual"/>
+        <geom name="upper_sash_col0" friction="0.35 0.005 0.0001" type="box" size="0.021 0.014 0.369" pos="0.403 0 0.369" class="collision"/>
+        <geom name="upper_sash_col1" friction="0.35 0.005 0.0001" type="box" size="0.021 0.014 0.369" pos="-0.403 0 0.369" class="collision"/>
+        <geom name="upper_sash_col2" friction="0.35 0.005 0.0001" type="box" size="0.382 0.014 0.021" pos="0 0 0.021" class="collision"/>
+        <geom name="upper_sash_col3" friction="0.35 0.005 0.0001" type="box" size="0.382 0.014 0.021" pos="0 0 0.717" class="collision"/>
+        <geom name="upper_sash_col4" friction="0.4 0.005 0.0001" type="box" size="0.388 0.009 0.333" pos="0 0 0.369" class="collision"/>
+        <geom name="upper_sash_col5" friction="0.35 0.005 0.0001" type="box" size="0.03 0.0022 0.003" pos="0 -0.0162 0.053" class="collision"/>
+      </body>
+      <body name="lower_sash" pos="0 0.0243 0.0405" gravcomp="1">
+        <inertial pos="0 -2.140677e-05 0.3689001" mass="8.2" fullinertia="0.3721316 0.8610996 0.4895278 0 0 -5.948901e-05"/>
+        <joint name="lower_sash_slide" type="slide" axis="0 0 1" damping="45" frictionloss="16" armature="0.1" range="0 0.6"/>
+        <geom mesh="lower_sash__vinyl_white" material="vinyl_white" class="visual"/>
+        <geom mesh="lower_sash__glass_clear" material="glass_clear" class="visual"/>
+        <geom name="lower_sash_col0" friction="0.35 0.005 0.0001" type="box" size="0.021 0.014 0.369" pos="0.403 0 0.369" class="collision"/>
+        <geom name="lower_sash_col1" friction="0.35 0.005 0.0001" type="box" size="0.021 0.014 0.369" pos="-0.403 0 0.369" class="collision"/>
+        <geom name="lower_sash_col2" friction="0.35 0.005 0.0001" type="box" size="0.382 0.014 0.021" pos="0 0 0.021" class="collision"/>
+        <geom name="lower_sash_col3" friction="0.35 0.005 0.0001" type="box" size="0.382 0.014 0.021" pos="0 0 0.717" class="collision"/>
+        <geom name="lower_sash_col4" friction="0.4 0.005 0.0001" type="box" size="0.388 0.009 0.333" pos="0 0 0.369" class="collision"/>
+        <geom name="lower_sash_col5" friction="0.35 0.005 0.0001" type="box" size="0.045 0.006 0.005" pos="0.2 -0.02 0.03" class="collision"/>
+        <geom name="lower_sash_col6" friction="0.35 0.005 0.0001" type="box" size="0.045 0.006 0.005" pos="-0.2 -0.02 0.03" class="collision"/>
+        <body name="lock" pos="0 -0 0.743">
+          <inertial pos="-0.005858195 0.005987514 0.005342503" mass="0.09" fullinertia="7.1908e-06 1.611144e-05 2.1629e-05 -4.211317e-06 2.191989e-06 9.650936e-07"/>
+          <joint name="lock_turn" type="hinge" axis="0 0 1" damping="0.01" frictionloss="0.18" armature="0.0005" range="0 3.141593"/>
+          <geom mesh="lock__vinyl_white" material="vinyl_white" class="visual"/>
+          <geom mesh="lock__steel_zinc" material="steel_zinc" class="visual"/>
+          <geom name="lock_col0" friction="0.35 0.005 0.0001" type="cylinder" size="0.011 0.004" pos="0 0 0.004" class="collision"/>
+          <geom name="lock_col1" friction="0.42 0.005 0.0001" type="box" size="0.006 0.011 0.003" pos="0 0.0115 0.004" class="collision"/>
+          <geom name="lock_col2" friction="0.35 0.005 0.0001" type="box" size="0.025 0.0055 0.0035" pos="-0.024 -0.002 0.0095" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

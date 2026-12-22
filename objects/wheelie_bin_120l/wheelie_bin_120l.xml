@@ -1,0 +1,78 @@
+<mujoco model="wheelie_bin_120l">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="bin_green" specular="0.5" shininess="0.52" metallic="0" roughness="0.48" rgba="0.172549 0.3529412 0.2196078 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="rubber_black" specular="0.1" shininess="0.2" metallic="0" roughness="0.8" rgba="0.1098039 0.1098039 0.1137255 1"/>
+    <material name="plastic_grey" specular="0.5" shininess="0.55" metallic="0" roughness="0.45" rgba="0.4352941 0.4588235 0.4823529 1"/>
+    <mesh name="bin__bin_green" file="bin__bin_green.obj" inertia="shell"/>
+    <mesh name="bin__plastic_black" file="bin__plastic_black.obj" inertia="shell"/>
+    <mesh name="bin__steel_zinc" file="bin__steel_zinc.obj" inertia="shell"/>
+    <mesh name="bin_hull0" vertex="-0.19 -0.155 0.045 -0.24 -0.24 0.88 -0.19 0.195 0.045 -0.24 0.26 0.88 -0.185 -0.155 0.045 -0.235 -0.24 0.88 -0.185 0.195 0.045 -0.235 0.26 0.88"/>
+    <mesh name="bin_hull1" vertex="-0.19 -0.155 0.045 -0.24 -0.24 0.88 0.19 -0.155 0.045 0.24 -0.24 0.88 -0.19 -0.15 0.045 -0.24 -0.235 0.88 0.19 -0.15 0.045 0.24 -0.235 0.88"/>
+    <mesh name="bin_hull5" vertex="0.19 -0.155 0.045 0.24 -0.24 0.88 0.19 0.195 0.045 0.24 0.26 0.88 0.185 -0.155 0.045 0.235 -0.24 0.88 0.185 0.195 0.045 0.235 0.26 0.88"/>
+    <mesh name="bin_hull6" vertex="-0.19 0.195 0.045 -0.24 0.26 0.88 0.19 0.195 0.045 0.24 0.26 0.88 -0.19 0.19 0.045 -0.24 0.255 0.88 0.19 0.19 0.045 0.24 0.255 0.88"/>
+    <mesh name="lid__plastic_black" file="lid__plastic_black.obj" inertia="shell"/>
+    <mesh name="wheel_left__rubber_black" file="wheel_left__rubber_black.obj" inertia="shell"/>
+    <mesh name="wheel_left__plastic_grey" file="wheel_left__plastic_grey.obj" inertia="shell"/>
+    <mesh name="wheel_right__rubber_black" file="wheel_right__rubber_black.obj" inertia="shell"/>
+    <mesh name="wheel_right__plastic_grey" file="wheel_right__plastic_grey.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="bin" pos="0 0 0">
+      <inertial pos="-3.771138e-18 0.04561685 0.4413083" mass="8.2" fullinertia="1.024257 0.9882498 0.4783827 3.332259e-18 2.52344e-17 -0.006094368"/>
+      <freejoint name="wheelie_bin_120l_free"/>
+      <geom mesh="bin__bin_green" material="bin_green" class="visual"/>
+      <geom mesh="bin__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="bin__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom name="bin_col0" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_hull0" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="bin_col1" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_hull1" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="bin_col2" friction="0.4 0.005 0.0001" type="box" size="0.008 0.265 0.015" pos="-0.244 0.01 0.862" class="collision"/>
+      <geom name="bin_col3" friction="0.4 0.005 0.0001" type="box" size="0.25 0.008 0.015" pos="0 -0.246 0.862" class="collision"/>
+      <geom name="bin_col4" friction="0.4 0.005 0.0001" type="box" size="0.018 0.025 0.03" pos="-0.15 0.29 0.84" class="collision"/>
+      <geom name="bin_col5" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_hull5" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="bin_col6" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_hull6" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="bin_col7" friction="0.4 0.005 0.0001" type="box" size="0.008 0.265 0.015" pos="0.244 0.01 0.862" class="collision"/>
+      <geom name="bin_col8" friction="0.4 0.005 0.0001" type="box" size="0.25 0.008 0.015" pos="0 0.266 0.862" class="collision"/>
+      <geom name="bin_col9" friction="0.4 0.005 0.0001" type="box" size="0.018 0.025 0.03" pos="0.15 0.29 0.84" class="collision"/>
+      <geom name="bin_col10" friction="0.4 0.005 0.0001" type="box" size="0.189 0.174 0.004" pos="0 0.02 0.049" class="collision"/>
+      <geom name="bin_col11" friction="0.4 0.005 0.0001" type="box" size="0.12 0.02 0.0225" pos="0 -0.125 0.0225" class="collision"/>
+      <geom name="bin_col12" friction="0.4 0.005 0.0001" type="cylinder" size="0.013 0.21" pos="0 0.312 0.85" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <body name="lid" pos="0 0.312 0.874">
+        <inertial pos="0 -0.3116786 0.01650974" mass="1.25" fullinertia="0.04271313 0.03192139 0.07458072 0 0 -8.538434e-05"/>
+        <joint name="lid_hinge" type="hinge" axis="-1 0 0" damping="0.12" frictionloss="0.06" armature="0.002" range="0 4.572763"/>
+        <geom mesh="lid__plastic_black" material="plastic_black" class="visual"/>
+        <geom name="lid_col0" friction="0.4 0.005 0.0001" type="box" size="0.262 0.295 0.003" pos="0 -0.299 0.018" class="collision"/>
+        <geom name="lid_col1" friction="0.4 0.005 0.0001" type="box" size="0.003 0.295 0.013" pos="-0.259 -0.299 0.008" class="collision"/>
+        <geom name="lid_col2" friction="0.4 0.005 0.0001" type="box" size="0.003 0.295 0.013" pos="0.259 -0.299 0.008" class="collision"/>
+        <geom name="lid_col3" friction="0.4 0.005 0.0001" type="box" size="0.262 0.003 0.013" pos="0 -0.591 0.008" class="collision"/>
+        <geom name="lid_col4" friction="0.4 0.005 0.0001" type="box" size="0.09 0.015 0.006" pos="0 -0.606 0.014" class="collision"/>
+      </body>
+      <body name="wheel_left" pos="-0.226 0.196 0.1">
+        <inertial pos="0 0 0" mass="0.75" fullinertia="0.003501609 0.001874279 0.001874279 0 9.96452e-20 0"/>
+        <joint name="wheel_left_roll" type="hinge" axis="1 0 0" damping="0.004" frictionloss="0.012" armature="0" limited="false"/>
+        <geom mesh="wheel_left__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="wheel_left__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom name="wheel_left_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.1 0.022" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+      <body name="wheel_right" pos="0.226 0.196 0.1">
+        <inertial pos="0 0 0" mass="0.75" fullinertia="0.003501609 0.001874279 0.001874279 0 9.96452e-20 0"/>
+        <joint name="wheel_right_roll" type="hinge" axis="1 0 0" damping="0.004" frictionloss="0.012" armature="0" limited="false"/>
+        <geom mesh="wheel_right__rubber_black" material="rubber_black" class="visual"/>
+        <geom mesh="wheel_right__plastic_grey" material="plastic_grey" class="visual"/>
+        <geom name="wheel_right_col0" friction="0.95 0.005 0.0001" type="cylinder" size="0.1 0.022" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

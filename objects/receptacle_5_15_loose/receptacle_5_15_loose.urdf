@@ -1,0 +1,1008 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="receptacle_5_15_loose">
+  <material name="brass">
+    <color rgba="0.7843137 0.6352941 0.2901961 1"/>
+  </material>
+  <material name="nylon_white">
+    <color rgba="0.9254902 0.9176471 0.8901961 1"/>
+  </material>
+  <material name="screw_green">
+    <color rgba="0.1843137 0.5607843 0.3372549 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="receptacle">
+    <inertial>
+      <origin xyz="0.001087695 0.004500098 -0.0005566406" rpy="0 0 0"/>
+      <mass value="0.054"/>
+      <inertia ixx="3.303985e-05" ixy="7.499507e-08" ixz="-3.848442e-07" iyy="3.384457e-05" iyz="-5.413482e-09" izz="1.015785e-05"/>
+    </inertial>
+    <visual name="receptacle__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/receptacle__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="receptacle__nylon_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/receptacle__nylon_white.obj"/>
+      </geometry>
+      <material name="nylon_white"/>
+    </visual>
+    <visual name="receptacle__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/receptacle__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="receptacle_col1">
+      <origin xyz="0 0.0006 -0.047875" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0012 0.00825"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col2">
+      <origin xyz="0 0.0006 -0.036425" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0012 0.00625"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col3">
+      <origin xyz="-0.0083 0.0006 -0.04165" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0094 0.0012 0.0042"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col4">
+      <origin xyz="0.0083 0.0006 -0.04165" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0094 0.0012 0.0042"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col5">
+      <origin xyz="0 0.0006 0.047875" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0012 0.00825"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col6">
+      <origin xyz="0 0.0006 0.036425" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0012 0.00625"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col7">
+      <origin xyz="-0.0083 0.0006 0.04165" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0094 0.0012 0.0042"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col8">
+      <origin xyz="0.0083 0.0006 0.04165" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0094 0.0012 0.0042"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col9">
+      <origin xyz="0 0.0274 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0012 0.0666"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col10">
+      <origin xyz="0 0.014 -0.0339" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0268 0.0012"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col11">
+      <origin xyz="0 0.014 0.0339" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.026 0.0268 0.0012"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col12">
+      <origin xyz="0 0.014 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.024 0.0094"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col14">
+      <origin xyz="0 -0.004 0.03005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col15">
+      <origin xyz="-0.01235 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col16">
+      <origin xyz="0 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col17">
+      <origin xyz="0.01235 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col18">
+      <origin xyz="0.00635 -0.004 0.0264" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col19">
+      <origin xyz="0.00635 -0.004 0.0187" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col20">
+      <origin xyz="0 -0.004 0.01585" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col21">
+      <origin xyz="-0.00995 -0.004 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col22">
+      <origin xyz="0.00995 -0.004 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col23">
+      <origin xyz="0 -0.004 0.00635" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col24">
+      <origin xyz="0 0.009 0.03005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col25">
+      <origin xyz="-0.01385 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col26">
+      <origin xyz="0 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col27">
+      <origin xyz="0.01385 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col28">
+      <origin xyz="0.00785 0.009 0.0264" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col29">
+      <origin xyz="0.00785 0.009 0.0187" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col30">
+      <origin xyz="0 0.009 0.01585" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col31">
+      <origin xyz="-0.00995 0.009 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col32">
+      <origin xyz="0.01145 0.009 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0115 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col33">
+      <origin xyz="0 0.009 0.00635" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col34">
+      <origin xyz="0 0.023 0.01905" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.006 0.0286"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col35">
+      <origin xyz="0 -0.004 -0.00805" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col36">
+      <origin xyz="-0.01235 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col37">
+      <origin xyz="0 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col38">
+      <origin xyz="0.01235 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col39">
+      <origin xyz="0.00635 -0.004 -0.0117" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col40">
+      <origin xyz="0.00635 -0.004 -0.0194" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col41">
+      <origin xyz="0 -0.004 -0.02225" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col42">
+      <origin xyz="-0.00995 -0.004 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col43">
+      <origin xyz="0.00995 -0.004 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col44">
+      <origin xyz="0 -0.004 -0.03175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col45">
+      <origin xyz="0 0.009 -0.00805" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col46">
+      <origin xyz="-0.01385 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col47">
+      <origin xyz="0 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col48">
+      <origin xyz="0.01385 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col49">
+      <origin xyz="0.00785 0.009 -0.0117" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col50">
+      <origin xyz="0.00785 0.009 -0.0194" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col51">
+      <origin xyz="0 0.009 -0.02225" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col52">
+      <origin xyz="-0.00995 0.009 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col53">
+      <origin xyz="0.01145 0.009 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0115 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col54">
+      <origin xyz="0 0.009 -0.03175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col55">
+      <origin xyz="0 0.023 -0.01905" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.006 0.0286"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col56">
+      <origin xyz="0.0179 0.013 -0.0128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.011 0.017"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col57">
+      <origin xyz="0.0179 0.013 0.0128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.011 0.017"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col58">
+      <origin xyz="0.0179 0.013 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.006 0.0086"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col59">
+      <origin xyz="-0.0179 0.013 -0.0128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.011 0.017"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col60">
+      <origin xyz="-0.0179 0.013 0.0128" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.011 0.017"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col61">
+      <origin xyz="-0.0179 0.013 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.006 0.0086"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col62">
+      <origin xyz="-0.0137 0.008 -0.039" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.01 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="receptacle_col63">
+      <origin xyz="-0.0137 0.0016 -0.039" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0014 0.0014 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="contact_top_neutral">
+    <inertial>
+      <origin xyz="-0.001107472 0.0003971913 4.151113e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.562214e-08" ixy="-4.1778e-10" ixz="-4.926621e-26" iyy="7.989819e-09" iyz="5.103537e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_neutral__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_neutral__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_neutral_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_neutral_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_neutral_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_top_neutral"/>
+    <origin xyz="-0.00656 0.0085 0.02255" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_top_hot">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -1.653288e-19" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.396881e-08" ixy="4.1778e-10" ixz="4.365896e-26" iyy="6.336486e-09" iyz="3.399448e-26" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_hot__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_hot__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_hot_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_hot_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_hot_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_top_hot"/>
+    <origin xyz="0.00656 0.0085 0.02255" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_top_ground">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -3.891668e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.158881e-08" ixy="4.1778e-10" ixz="9.671012e-26" iyy="3.956486e-09" iyz="-3.811649e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_ground__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_ground__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_ground_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_ground_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_ground_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_top_ground"/>
+    <origin xyz="0.00185 0.0085 0.01065" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_neutral">
+    <inertial>
+      <origin xyz="-0.001107472 0.0003971913 4.151113e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.562214e-08" ixy="-4.1778e-10" ixz="-4.926621e-26" iyy="7.989819e-09" iyz="5.103537e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_neutral__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_neutral__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_neutral_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_neutral_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_neutral_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_bottom_neutral"/>
+    <origin xyz="-0.00656 0.0085 -0.01555" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_hot">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -1.653288e-19" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.396881e-08" ixy="4.1778e-10" ixz="4.365896e-26" iyy="6.336486e-09" iyz="3.399448e-26" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_hot__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_hot__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_hot_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_hot_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_hot_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_bottom_hot"/>
+    <origin xyz="0.00656 0.0085 -0.01555" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_ground">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -3.891668e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.158881e-08" ixy="4.1778e-10" ixz="9.671012e-26" iyy="3.956486e-09" iyz="-3.811649e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_ground__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_ground__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_ground_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_ground_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_ground_spring" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="contact_bottom_ground"/>
+    <origin xyz="0.00185 0.0085 -0.02745" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="tab_hot">
+    <inertial>
+      <origin xyz="0.0021 0 0" rpy="0 0 0"/>
+      <mass value="0.0004"/>
+      <inertia ixx="1.221333e-09" ixy="0" ixz="0" iyy="1.788e-09" iyz="0" izz="6.093333e-10"/>
+    </inertial>
+    <visual name="tab_hot__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tab_hot__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="tab_hot_col1">
+      <origin xyz="0.0021 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0042 0.0008 0.006"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="tab_hot_snap" type="fixed">
+    <parent link="receptacle"/>
+    <child link="tab_hot"/>
+    <origin xyz="0.0186 0.013 0" rpy="0 0 0"/>
+  </joint>
+  <link name="tab_neutral">
+    <inertial>
+      <origin xyz="-0.0021 0 0" rpy="0 0 0"/>
+      <mass value="0.0004"/>
+      <inertia ixx="1.221333e-09" ixy="0" ixz="0" iyy="1.788e-09" iyz="0" izz="6.093333e-10"/>
+    </inertial>
+    <visual name="tab_neutral__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tab_neutral__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="tab_neutral_col1">
+      <origin xyz="-0.0021 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0042 0.0008 0.006"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="tab_neutral_snap" type="fixed">
+    <parent link="receptacle"/>
+    <child link="tab_neutral"/>
+    <origin xyz="-0.0186 0.013 0" rpy="0 0 0"/>
+  </joint>
+  <link name="screw_1_shank">
+    <inertial>
+      <origin xyz="-0.0026 0 0" rpy="0 0 0"/>
+      <mass value="0.0007"/>
+      <inertia ixx="1.51424e-09" ixy="0" ixz="-4.293693e-26" iyy="2.215453e-09" iyz="0" izz="2.215453e-09"/>
+    </inertial>
+    <visual name="screw_1_shank__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_1_shank__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+  </link>
+  <joint name="screw_1_travel" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="screw_1_shank"/>
+    <origin xyz="0.0186 0.013 0.0132" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="400" velocity="0.2" lower="0" upper="0.00396875"/>
+    <dynamics damping="0.5" friction="0"/>
+    <mimic joint="screw_1_turn" multiplier="0.0001263292" offset="0"/>
+  </joint>
+  <link name="screw_1">
+    <inertial>
+      <origin xyz="0.001046478 0 0" rpy="0 0 0"/>
+      <mass value="0.0011"/>
+      <inertia ixx="8.598566e-09" ixy="0" ixz="1.236226e-25" iyy="4.835132e-09" iyz="0" izz="4.835132e-09"/>
+    </inertial>
+    <visual name="screw_1__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_1__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="screw_1_col0">
+      <origin xyz="0.00045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0038" length="0.0009"/>
+      </geometry>
+    </collision>
+    <collision name="screw_1_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_1_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_1_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_1_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_1_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_1_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_1_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_1_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_1_turn" type="revolute">
+    <parent link="screw_1_shank"/>
+    <child link="screw_1"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="4" velocity="40" lower="0" upper="31.41593"/>
+    <dynamics damping="0.0003" friction="0.045"/>
+  </joint>
+  <link name="screw_2_shank">
+    <inertial>
+      <origin xyz="-0.0026 0 0" rpy="0 0 0"/>
+      <mass value="0.0007"/>
+      <inertia ixx="1.51424e-09" ixy="0" ixz="-4.293693e-26" iyy="2.215453e-09" iyz="0" izz="2.215453e-09"/>
+    </inertial>
+    <visual name="screw_2_shank__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_2_shank__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+  </link>
+  <joint name="screw_2_travel" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="screw_2_shank"/>
+    <origin xyz="0.0186 0.013 -0.0132" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="400" velocity="0.2" lower="0" upper="0.00396875"/>
+    <dynamics damping="0.5" friction="0"/>
+    <mimic joint="screw_2_turn" multiplier="0.0001263292" offset="0"/>
+  </joint>
+  <link name="screw_2">
+    <inertial>
+      <origin xyz="0.001046478 0 0" rpy="0 0 0"/>
+      <mass value="0.0011"/>
+      <inertia ixx="8.598566e-09" ixy="0" ixz="1.236226e-25" iyy="4.835132e-09" iyz="0" izz="4.835132e-09"/>
+    </inertial>
+    <visual name="screw_2__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_2__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="screw_2_col0">
+      <origin xyz="0.00045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0038" length="0.0009"/>
+      </geometry>
+    </collision>
+    <collision name="screw_2_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_2_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_2_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_2_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_2_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_2_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_2_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_2_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_2_turn" type="revolute">
+    <parent link="screw_2_shank"/>
+    <child link="screw_2"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="4" velocity="40" lower="0" upper="31.41593"/>
+    <dynamics damping="0.0003" friction="0.045"/>
+  </joint>
+  <link name="screw_3_shank">
+    <inertial>
+      <origin xyz="0.0026 0 0" rpy="0 0 0"/>
+      <mass value="0.0007"/>
+      <inertia ixx="1.51424e-09" ixy="0" ixz="-4.293693e-26" iyy="2.215453e-09" iyz="0" izz="2.215453e-09"/>
+    </inertial>
+    <visual name="screw_3_shank__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_3_shank__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+  </link>
+  <joint name="screw_3_travel" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="screw_3_shank"/>
+    <origin xyz="-0.0186 0.013 0.0132" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="400" velocity="0.2" lower="0" upper="0.00396875"/>
+    <dynamics damping="0.5" friction="0"/>
+    <mimic joint="screw_3_turn" multiplier="0.0001263292" offset="0"/>
+  </joint>
+  <link name="screw_3">
+    <inertial>
+      <origin xyz="-0.001046478 0 0" rpy="0 0 0"/>
+      <mass value="0.0011"/>
+      <inertia ixx="8.598566e-09" ixy="0" ixz="1.11549e-25" iyy="4.835132e-09" iyz="0" izz="4.835132e-09"/>
+    </inertial>
+    <visual name="screw_3__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_3__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="screw_3_col0">
+      <origin xyz="-0.00045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0038" length="0.0009"/>
+      </geometry>
+    </collision>
+    <collision name="screw_3_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_3_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_3_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_3_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_3_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_3_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_3_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_3_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_3_turn" type="revolute">
+    <parent link="screw_3_shank"/>
+    <child link="screw_3"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="4" velocity="40" lower="0" upper="31.41593"/>
+    <dynamics damping="0.0003" friction="0.045"/>
+  </joint>
+  <link name="screw_4_shank">
+    <inertial>
+      <origin xyz="0.0026 0 0" rpy="0 0 0"/>
+      <mass value="0.0007"/>
+      <inertia ixx="1.51424e-09" ixy="0" ixz="-4.293693e-26" iyy="2.215453e-09" iyz="0" izz="2.215453e-09"/>
+    </inertial>
+    <visual name="screw_4_shank__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_4_shank__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+  </link>
+  <joint name="screw_4_travel" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="screw_4_shank"/>
+    <origin xyz="-0.0186 0.013 -0.0132" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="400" velocity="0.2" lower="0" upper="0.00396875"/>
+    <dynamics damping="0.5" friction="0"/>
+    <mimic joint="screw_4_turn" multiplier="0.0001263292" offset="0"/>
+  </joint>
+  <link name="screw_4">
+    <inertial>
+      <origin xyz="-0.001046478 0 0" rpy="0 0 0"/>
+      <mass value="0.0011"/>
+      <inertia ixx="8.598566e-09" ixy="0" ixz="1.11549e-25" iyy="4.835132e-09" iyz="0" izz="4.835132e-09"/>
+    </inertial>
+    <visual name="screw_4__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_4__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <collision name="screw_4_col0">
+      <origin xyz="-0.00045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0038" length="0.0009"/>
+      </geometry>
+    </collision>
+    <collision name="screw_4_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_4_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_4_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_4_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_4_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_4_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_4_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_4_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_4_turn" type="revolute">
+    <parent link="screw_4_shank"/>
+    <child link="screw_4"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="4" velocity="40" lower="0" upper="31.41593"/>
+    <dynamics damping="0.0003" friction="0.045"/>
+  </joint>
+  <link name="screw_5_shank">
+    <inertial>
+      <origin xyz="0.0026 0 0" rpy="0 0 0"/>
+      <mass value="0.0007"/>
+      <inertia ixx="1.51424e-09" ixy="0" ixz="-4.293693e-26" iyy="2.215453e-09" iyz="0" izz="2.215453e-09"/>
+    </inertial>
+    <visual name="screw_5_shank__screw_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_5_shank__screw_green.obj"/>
+      </geometry>
+      <material name="screw_green"/>
+    </visual>
+  </link>
+  <joint name="screw_5_travel" type="prismatic">
+    <parent link="receptacle"/>
+    <child link="screw_5_shank"/>
+    <origin xyz="-0.0144 0.0085 -0.039" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="400" velocity="0.2" lower="0" upper="0.00396875"/>
+    <dynamics damping="0.5" friction="0"/>
+    <mimic joint="screw_5_turn" multiplier="0.0001263292" offset="0"/>
+  </joint>
+  <link name="screw_5">
+    <inertial>
+      <origin xyz="-0.001046478 0 0" rpy="0 0 0"/>
+      <mass value="0.0011"/>
+      <inertia ixx="8.598566e-09" ixy="0" ixz="1.11549e-25" iyy="4.835132e-09" iyz="0" izz="4.835132e-09"/>
+    </inertial>
+    <visual name="screw_5__screw_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_5__screw_green.obj"/>
+      </geometry>
+      <material name="screw_green"/>
+    </visual>
+    <collision name="screw_5_col0">
+      <origin xyz="-0.00045 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.0038" length="0.0009"/>
+      </geometry>
+    </collision>
+    <collision name="screw_5_col1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_5_hull1.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_5_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_5_hull2.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_5_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_5_hull3.stl"/>
+      </geometry>
+    </collision>
+    <collision name="screw_5_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/screw_5_hull4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_5_turn" type="revolute">
+    <parent link="screw_5_shank"/>
+    <child link="screw_5"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="4" velocity="40" lower="0" upper="31.41593"/>
+    <dynamics damping="0.0003" friction="0.045"/>
+  </joint>
+</robot>

@@ -1,0 +1,62 @@
+<mujoco model="kitchen_tap">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="chrome" specular="0.5" shininess="0.9" metallic="1" roughness="0.1" rgba="0.8745098 0.8862745 0.8941176 1"/>
+    <mesh name="base__chrome" file="base__chrome.obj" inertia="shell"/>
+    <mesh name="spout__chrome" file="spout__chrome.obj" inertia="shell"/>
+    <mesh name="mixer__chrome" file="mixer__chrome.obj" inertia="shell"/>
+    <mesh name="lever__chrome" file="lever__chrome.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <inertial pos="0.006352941 0 0.05293232" mass="0.85" fullinertia="0.0008260539 0.0009865605 0.0003868836 0 -7.056549e-05 0"/>
+      <geom mesh="base__chrome" material="chrome" class="visual"/>
+      <geom name="base_col1" friction="0.36 0.005 0.0001" type="cylinder" size="0.024 0.052" pos="0 0 0.052" class="collision"/>
+      <geom name="base_col2" friction="0.36 0.005 0.0001" type="cylinder" size="0.017 0.015" pos="0.036 0 0.066" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <body name="spout" pos="0 0 0.1045">
+        <inertial pos="0 -0.07015365 0.2000334" mass="0.62" fullinertia="0.00824139 0.004820006 0.00346904 0 0 0.002105678"/>
+        <joint name="spout_swivel" type="hinge" axis="0 0 1" damping="0.08" frictionloss="0.3" armature="0.002" range="-1.22173 1.22173"/>
+        <geom mesh="spout__chrome" material="chrome" class="visual"/>
+        <geom name="spout_col0" friction="0.36 0.005 0.0001" type="cylinder" size="0.019 0.011" pos="0 0 0.011" class="collision"/>
+        <geom name="spout_col1" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.085" pos="0 0 0.105" class="collision"/>
+        <geom name="spout_col2" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.001086062 0.2002594" quat="0.9986099 0.05270944 0 0" class="collision"/>
+        <geom name="spout_col3" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.005382165 0.2203233" quat="0.9875122 0.1575426 0 0" class="collision"/>
+        <geom name="spout_col4" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.01378393 0.239043" quat="0.9654401 0.2606249 0 0" class="collision"/>
+        <geom name="spout_col5" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.02591891 0.2555887" quat="0.932639 0.3608108 0 0" class="collision"/>
+        <geom name="spout_col6" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.04124918 0.269227" quat="0.8894734 0.456987 0 0" class="collision"/>
+        <geom name="spout_col7" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.05909517 0.2793531" quat="0.8364228 0.5480847 0 0" class="collision"/>
+        <geom name="spout_col8" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.07866576 0.2855183" quat="0.774077 0.6330914 0 0" class="collision"/>
+        <geom name="spout_col9" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.09909342 0.2874493" quat="0.7031288 0.7110625 0 0" class="collision"/>
+        <geom name="spout_col10" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1194726 0.2850605" quat="0.6243666 0.7811314 0 0" class="collision"/>
+        <geom name="spout_col11" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1389 0.2784577" quat="0.5386658 0.8425196 0 0" class="collision"/>
+        <geom name="spout_col12" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1565142 0.2679336" quat="0.4469786 0.8945446 0 0" class="collision"/>
+        <geom name="spout_col13" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1715346 0.2539549" quat="0.3503242 0.9366285 0 0" class="collision"/>
+        <geom name="spout_col14" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1832953 0.237141" quat="0.2497765 0.9683035 0 0" class="collision"/>
+        <geom name="spout_col15" friction="0.36 0.005 0.0001" type="capsule" size="0.012 0.01031669" pos="0 -0.1912749 0.2182375" quat="0.146453 0.9892176 0 0" class="collision"/>
+        <geom name="spout_col16" friction="0.36 0.005 0.0001" type="cylinder" size="0.0142 0.017" pos="0 -0.1922642 0.1923634" class="collision"/>
+      </body>
+      <body name="mixer" pos="0.0515 0 0.066">
+        <inertial pos="0.0105 0 0" mass="0.09" fullinertia="1.42578e-05 1.01289e-05 1.01289e-05 0 2.528222e-22 0"/>
+        <joint name="mixer_turn" type="hinge" axis="1 0 0" damping="0.01" frictionloss="0.12" armature="0.0005" range="-0.6981317 0.6981317"/>
+        <geom mesh="mixer__chrome" material="chrome" class="visual"/>
+        <geom name="mixer_col0" friction="0.36 0.005 0.0001" type="cylinder" size="0.0178 0.01" pos="0.0105 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        <body name="lever" pos="0.0105 0 0.004">
+          <inertial pos="0 0 0.058" mass="0.055" fullinertia="3.351056e-05 3.351056e-05 7.314596e-07 0 0 0"/>
+          <joint name="lever_lift" type="hinge" axis="0 1 0" damping="0.01" frictionloss="0.12" armature="0.0005" range="0 0.418879"/>
+          <geom mesh="lever__chrome" material="chrome" class="visual"/>
+          <geom name="lever_col0" friction="0.36 0.005 0.0001" type="capsule" size="0.0052 0.039" pos="0 0 0.058" class="collision"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

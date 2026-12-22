@@ -1,0 +1,197 @@
+<mujoco model="parts_rack_9bin">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="steel_grey" specular="0.5" shininess="0.52" metallic="0.1" roughness="0.48" rgba="0.7882353 0.8 0.8078431 1"/>
+    <material name="plastic_blue" specular="0.5" shininess="0.64" metallic="0" roughness="0.36" rgba="0.1215686 0.372549 0.6823529 1"/>
+    <material name="ink_white" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.9568627 0.9568627 0.9490196 1"/>
+    <material name="ink_black" specular="0.5" shininess="0.45" metallic="0" roughness="0.55" rgba="0.0627451 0.0627451 0.06666667 1"/>
+    <material name="plastic_yellow" specular="0.5" shininess="0.65" metallic="0" roughness="0.35" rgba="0.9490196 0.7176471 0.01960784 1"/>
+    <mesh name="frame__steel_grey" file="frame__steel_grey.obj" inertia="shell"/>
+    <mesh name="bin_1__plastic_blue" file="bin_1__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_1__ink_white" file="bin_1__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_1__ink_black" file="bin_1__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_1_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_1_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_2__plastic_blue" file="bin_2__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_2__ink_white" file="bin_2__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_2__ink_black" file="bin_2__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_2_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_2_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_3__plastic_blue" file="bin_3__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_3__ink_white" file="bin_3__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_3__ink_black" file="bin_3__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_3_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_3_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_4__plastic_yellow" file="bin_4__plastic_yellow.obj" inertia="shell"/>
+    <mesh name="bin_4__ink_white" file="bin_4__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_4__ink_black" file="bin_4__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_4_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_4_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_5__plastic_yellow" file="bin_5__plastic_yellow.obj" inertia="shell"/>
+    <mesh name="bin_5__ink_white" file="bin_5__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_5__ink_black" file="bin_5__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_5_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_5_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_6__plastic_yellow" file="bin_6__plastic_yellow.obj" inertia="shell"/>
+    <mesh name="bin_6__ink_white" file="bin_6__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_6__ink_black" file="bin_6__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_6_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_6_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_7__plastic_blue" file="bin_7__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_7__ink_white" file="bin_7__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_7__ink_black" file="bin_7__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_7_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_7_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_8__plastic_blue" file="bin_8__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_8__ink_white" file="bin_8__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_8__ink_black" file="bin_8__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_8_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_8_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+    <mesh name="bin_9__plastic_blue" file="bin_9__plastic_blue.obj" inertia="shell"/>
+    <mesh name="bin_9__ink_white" file="bin_9__ink_white.obj" inertia="shell"/>
+    <mesh name="bin_9__ink_black" file="bin_9__ink_black.obj" inertia="shell"/>
+    <mesh name="bin_9_hull3" vertex="-0.098 0.004 0.004 -0.098 0.276 0.004 -0.098 0.276 0.15 -0.098 0.09 0.15 -0.098 0.004 0.093 -0.094 0.004 0.004 -0.094 0.276 0.004 -0.094 0.276 0.15 -0.094 0.09 0.15 -0.094 0.004 0.093"/>
+    <mesh name="bin_9_hull4" vertex="0.098 0.004 0.004 0.098 0.276 0.004 0.098 0.276 0.15 0.098 0.09 0.15 0.098 0.004 0.093 0.094 0.004 0.004 0.094 0.276 0.004 0.094 0.276 0.15 0.094 0.09 0.15 0.094 0.004 0.093"/>
+  </asset>
+  <worldbody>
+    <body name="frame" pos="0 0 0">
+      <inertial pos="0 0.02231806 0.3097715" mass="13.5" fullinertia="0.6619694 1.320748 0.9064818 0 0 -7.501929e-05"/>
+      <freejoint name="parts_rack_9bin_free"/>
+      <geom mesh="frame__steel_grey" material="steel_grey" class="visual"/>
+      <geom name="frame_col0" friction="0.45 0.005 0.0001" type="box" size="0.005 0.15 0.31" pos="-0.315 0 0.31" class="collision"/>
+      <geom name="frame_col1" friction="0.45 0.005 0.0001" type="box" size="0.005 0.15 0.31" pos="0.315 0 0.31" class="collision"/>
+      <geom name="frame_col2" friction="0.45 0.005 0.0001" type="box" size="0.31 0.002 0.305" pos="0 0.148 0.31" class="collision"/>
+      <geom name="frame_col3" friction="0.45 0.005 0.0001" type="box" size="0.31 0.148 0.003" pos="0 -0.002 0.013" class="collision"/>
+      <geom name="frame_col4" friction="0.45 0.005 0.0001" type="box" size="0.31 0.148 0.003" pos="0 -0.002 0.209" class="collision"/>
+      <geom name="frame_col5" friction="0.45 0.005 0.0001" type="box" size="0.31 0.148 0.003" pos="0 -0.002 0.405" class="collision"/>
+      <geom name="frame_col6" friction="0.45 0.005 0.0001" type="box" size="0.31 0.148 0.003" pos="0 -0.002 0.611" class="collision"/>
+      <body name="bin_1" pos="-0.2055 -0.154 0.018">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_1_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_1__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_1__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_1__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_1_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_1_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_1_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_1_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_1_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_1_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_1_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_1_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_2" pos="0 -0.154 0.018">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_2_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_2__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_2__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_2__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_2_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_2_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_2_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_2_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_2_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_2_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_2_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_2_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_3" pos="0.2055 -0.154 0.018">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_3_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_3__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_3__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_3__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_3_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_3_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_3_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_3_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_3_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_3_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_3_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_3_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_4" pos="-0.2055 -0.154 0.214">
+        <inertial pos="0 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 0 -4.069384e-20 -0.0004791046"/>
+        <joint name="bin_4_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_4__plastic_yellow" material="plastic_yellow" class="visual"/>
+        <geom mesh="bin_4__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_4__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_4_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_4_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_4_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_4_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_4_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_4_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_4_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_4_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_5" pos="0 -0.154 0.214">
+        <inertial pos="0 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 0 -4.069384e-20 -0.0004791046"/>
+        <joint name="bin_5_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_5__plastic_yellow" material="plastic_yellow" class="visual"/>
+        <geom mesh="bin_5__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_5__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_5_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_5_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_5_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_5_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_5_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_5_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_5_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_5_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_6" pos="0.2055 -0.154 0.214">
+        <inertial pos="0 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 0 -4.069384e-20 -0.0004791046"/>
+        <joint name="bin_6_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_6__plastic_yellow" material="plastic_yellow" class="visual"/>
+        <geom mesh="bin_6__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_6__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_6_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_6_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_6_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_6_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_6_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_6_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_6_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_6_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_7" pos="-0.2055 -0.154 0.41">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_7_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_7__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_7__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_7__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_7_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_7_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_7_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_7_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_7_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_7_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_7_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_7_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_8" pos="0 -0.154 0.41">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_8_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_8__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_8__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_8__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_8_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_8_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_8_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_8_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_8_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_8_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_8_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_8_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+      <body name="bin_9" pos="0.2055 -0.154 0.41">
+        <inertial pos="2.300359e-18 0.1494398 0.0493463" mass="0.62" fullinertia="0.007317628 0.00483375 0.009505762 7.990864e-21 -4.377569e-20 -0.0004791046"/>
+        <joint name="bin_9_slide" type="slide" axis="0 -1 0" damping="3" frictionloss="1.6" armature="0.02" range="0 0.2"/>
+        <geom mesh="bin_9__plastic_blue" material="plastic_blue" class="visual"/>
+        <geom mesh="bin_9__ink_white" material="ink_white" class="visual"/>
+        <geom mesh="bin_9__ink_black" material="ink_black" class="visual"/>
+        <geom name="bin_9_col0" friction="0.4 0.005 0.0001" type="box" size="0.098 0.14 0.002" pos="0 0.14 0.002" class="collision"/>
+        <geom name="bin_9_col1" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.075" pos="0 0.278 0.075" class="collision"/>
+        <geom name="bin_9_col2" friction="0.4 0.005 0.0001" type="box" size="0.098 0.002 0.0465" pos="0 0.002 0.0465" class="collision"/>
+        <geom name="bin_9_col3" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_9_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_9_col4" friction="0.4 0.005 0.0001" type="mesh" mesh="bin_9_hull4" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+        <geom name="bin_9_col5" friction="0.4 0.005 0.0001" type="box" size="0.045 0.008 0.0035" pos="0 -0.008 0.089" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

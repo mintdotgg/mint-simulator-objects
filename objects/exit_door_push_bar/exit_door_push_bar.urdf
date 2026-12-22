@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="exit_door_push_bar">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="glass_dark">
+    <color rgba="0.04705882 0.05490196 0.0627451 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="ink_white">
+    <color rgba="0.9568627 0.9568627 0.9490196 1"/>
+  </material>
+  <material name="plastic_black">
+    <color rgba="0.09019608 0.09411765 0.1019608 1"/>
+  </material>
+  <material name="plastic_green">
+    <color rgba="0.1137255 0.5411765 0.2705882 1"/>
+  </material>
+  <material name="stainless">
+    <color rgba="0.7647059 0.772549 0.7764706 1"/>
+  </material>
+  <material name="steel_dark">
+    <color rgba="0.1686275 0.1803922 0.2 1"/>
+  </material>
+  <material name="steel_grey">
+    <color rgba="0.7882353 0.8 0.8078431 1"/>
+  </material>
+  <link name="frame">
+    <inertial>
+      <origin xyz="-0.003765164 -0.01310963 1.204492" rpy="0 0 0"/>
+      <mass value="24.4"/>
+      <inertia ixx="13.06285" ixy="0.007203052" ixz="-0.01053026" iyy="17.8293" iyz="0.004008384" izz="4.822591"/>
+    </inertial>
+    <visual name="frame__steel_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__steel_dark.obj"/>
+      </geometry>
+      <material name="steel_dark"/>
+    </visual>
+    <visual name="frame__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="frame__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="frame__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <collision name="frame_col0">
+      <origin xyz="-0.482 -0.01425 1.085" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.1175 2.17"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col2">
+      <origin xyz="0 -0.01425 2.145" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.915 0.1169 0.05"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col3">
+      <origin xyz="0.482 -0.01425 0.5005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.1175 1.001"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col4">
+      <origin xyz="0.482 -0.01425 1.6045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.1175 1.131"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col5">
+      <origin xyz="0.482 -0.030125 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.08575 0.038"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col6">
+      <origin xyz="0.482 0.038125 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.01275 0.038"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col7">
+      <origin xyz="0.492 0.02225 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.03 0.019 0.038"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col10">
+      <origin xyz="-0.451 -0.0085 1.066" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.012 2.108"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col11">
+      <origin xyz="0.451 -0.0085 1.066" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.012 2.108"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col12">
+      <origin xyz="0 -0.01425 0.004" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.914 0.1175 0.008"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="door">
+    <inertial>
+      <origin xyz="0.458555 -0.02887041 1.064029" rpy="0 0 0"/>
+      <mass value="41"/>
+      <inertia ixx="15.09024" ixy="1.571664e-05" ixz="-0.001620718" iyy="17.90363" iyz="-6.025231e-05" izz="2.827365"/>
+    </inertial>
+    <visual name="door__steel_grey">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__steel_grey.obj"/>
+      </geometry>
+      <material name="steel_grey"/>
+    </visual>
+    <visual name="door__glass_dark">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__glass_dark.obj"/>
+      </geometry>
+      <material name="glass_dark"/>
+    </visual>
+    <visual name="door__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <visual name="door__plastic_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__plastic_green.obj"/>
+      </geometry>
+      <material name="plastic_green"/>
+    </visual>
+    <visual name="door__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/door__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="door_col0">
+      <origin xyz="0.4585 -0.02875 1.064" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.908 0.0445 2.104"/>
+      </geometry>
+    </collision>
+    <collision name="door_col9">
+      <origin xyz="0.0635 -0.082 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.08 0.062 0.066"/>
+      </geometry>
+    </collision>
+    <collision name="door_col10">
+      <origin xyz="0.8305 -0.082 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.1 0.062 0.066"/>
+      </geometry>
+    </collision>
+    <collision name="door_col11">
+      <origin xyz="0.4425 -0.057 1.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.66 0.012 0.056"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_hinge" type="revolute">
+    <parent link="frame"/>
+    <child link="door"/>
+    <origin xyz="-0.4585 0.051 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="90" velocity="2" lower="0" upper="1.745329"/>
+    <dynamics damping="1.2" friction="0.6"/>
+  </joint>
+  <link name="push_bar">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.1"/>
+      <inertia ixx="0.0002735333" ixy="0" ixz="0" iyy="0.04162437" iyz="0" izz="0.04143957"/>
+    </inertial>
+    <visual name="push_bar__plastic_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/push_bar__plastic_black.obj"/>
+      </geometry>
+      <material name="plastic_black"/>
+    </visual>
+    <visual name="push_bar__ink_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/push_bar__ink_white.obj"/>
+      </geometry>
+      <material name="ink_white"/>
+    </visual>
+    <collision name="push_bar_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.672 0.022 0.05"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="push_bar_press" type="prismatic">
+    <parent link="door"/>
+    <child link="push_bar"/>
+    <origin xyz="0.442 -0.095 1.02" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="200" velocity="1" lower="0" upper="0.02"/>
+    <dynamics damping="25" friction="1"/>
+  </joint>
+  <link name="latch">
+    <inertial>
+      <origin xyz="-0.006400438 0.0005170294 0" rpy="0 0 0"/>
+      <mass value="0.055"/>
+      <inertia ixx="3.97261e-06" ixy="-4.209492e-07" ixz="0" iyy="7.834667e-06" iyz="0" izz="5.61061e-06"/>
+    </inertial>
+    <visual name="latch__stainless">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/latch__stainless.obj"/>
+      </geometry>
+      <material name="stainless"/>
+    </visual>
+    <collision name="latch_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/latch_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="latch_slide" type="prismatic">
+    <parent link="door"/>
+    <child link="latch"/>
+    <origin xyz="0.9125 -0.02875 1.02" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="1" lower="0" upper="0.0135"/>
+    <dynamics damping="3" friction="0.15"/>
+    <mimic joint="push_bar_press" multiplier="0.675" offset="0"/>
+  </joint>
+</robot>

@@ -1,0 +1,84 @@
+<mujoco model="kitchen_base_cabinet">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="paint_white" specular="0.5" shininess="0.5" metallic="0" roughness="0.5" rgba="0.9254902 0.9176471 0.8941176 1"/>
+    <material name="plastic_black" specular="0.5" shininess="0.62" metallic="0" roughness="0.38" rgba="0.09019608 0.09411765 0.1019608 1"/>
+    <material name="worktop_stone" specular="0.5" shininess="0.65" metallic="0" roughness="0.35" rgba="0.2313725 0.2392157 0.2509804 1"/>
+    <material name="stainless" specular="0.5" shininess="0.73" metallic="1" roughness="0.27" rgba="0.7647059 0.772549 0.7764706 1"/>
+    <material name="oak" specular="0.5" shininess="0.48" metallic="0" roughness="0.52" rgba="0.7254902 0.545098 0.3568627 1"/>
+    <mesh name="carcass__paint_white" file="carcass__paint_white.obj" inertia="shell"/>
+    <mesh name="carcass__plastic_black" file="carcass__plastic_black.obj" inertia="shell"/>
+    <mesh name="carcass__worktop_stone" file="carcass__worktop_stone.obj" inertia="shell"/>
+    <mesh name="door_left__paint_white" file="door_left__paint_white.obj" inertia="shell"/>
+    <mesh name="door_left__stainless" file="door_left__stainless.obj" inertia="shell"/>
+    <mesh name="door_right__paint_white" file="door_right__paint_white.obj" inertia="shell"/>
+    <mesh name="door_right__stainless" file="door_right__stainless.obj" inertia="shell"/>
+    <mesh name="drawer__paint_white" file="drawer__paint_white.obj" inertia="shell"/>
+    <mesh name="drawer__oak" file="drawer__oak.obj" inertia="shell"/>
+    <mesh name="drawer__stainless" file="drawer__stainless.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="carcass" pos="0 0 0">
+      <inertial pos="-8.436345e-19 -0.001024316 0.6757964" mass="65.8" fullinertia="8.066194 10.40927 6.612413 6.306181e-20 -3.054317e-17 0.2376787"/>
+      <geom mesh="carcass__paint_white" material="paint_white" class="visual"/>
+      <geom mesh="carcass__plastic_black" material="plastic_black" class="visual"/>
+      <geom mesh="carcass__worktop_stone" material="worktop_stone" class="visual"/>
+      <geom name="carcass_col0" friction="0.5 0.005 0.0001" type="box" size="0.009 0.292 0.381" pos="-0.372 0 0.495" class="collision"/>
+      <geom name="carcass_col1" friction="0.5 0.005 0.0001" type="box" size="0.009 0.2545 0.057" pos="-0.372 0.0375 0.057" class="collision"/>
+      <geom name="carcass_col2" friction="0.5 0.005 0.0001" type="box" size="0.009 0.292 0.381" pos="0.372 0 0.495" class="collision"/>
+      <geom name="carcass_col3" friction="0.5 0.005 0.0001" type="box" size="0.009 0.2545 0.057" pos="0.372 0.0375 0.057" class="collision"/>
+      <geom name="carcass_col4" friction="0.5 0.005 0.0001" type="box" size="0.363 0.289 0.009" pos="0 -0.003 0.123" class="collision"/>
+      <geom name="carcass_col5" friction="0.5 0.005 0.0001" type="box" size="0.363 0.003 0.381" pos="0 0.289 0.495" class="collision"/>
+      <geom name="carcass_col6" friction="0.5 0.005 0.0001" type="box" size="0.362 0.237 0.008" pos="0 0.04 0.41" class="collision"/>
+      <geom name="carcass_col7" friction="0.4 0.005 0.0001" type="box" size="0.363 0.008 0.056" pos="0 -0.209 0.057" class="collision"/>
+      <geom name="carcass_col8" friction="0.5 0.005 0.0001" type="box" size="0.363 0.025 0.009" pos="0 -0.266 0.684" class="collision"/>
+      <geom name="carcass_col9" friction="0.45 0.005 0.0001" type="box" size="0.387 0.309 0.019" pos="0 -0.017 0.895" class="collision"/>
+      <body name="door_left" pos="-0.379 -0.2945 0.118">
+        <inertial pos="0.1927489 -0.01031222 0.2907489" mass="4.3" fullinertia="0.1397868 0.1967943 0.05754775 0.0006154804 -0.002781649 0.0006154804"/>
+        <joint name="door_left_hinge" type="hinge" axis="0 0 -1" damping="0.35" frictionloss="0.35" armature="0.002" range="0 1.919862"/>
+        <geom mesh="door_left__paint_white" material="paint_white" class="visual"/>
+        <geom mesh="door_left__stainless" material="stainless" class="visual"/>
+        <geom name="door_left_col0" friction="0.5 0.005 0.0001" type="box" size="0.1885 0.0095 0.2865" pos="0.1885 -0.0095 0.2865" class="collision"/>
+        <geom name="door_left_col6" friction="0.42 0.005 0.0001" type="capsule" size="0.006 0.064" pos="0.345 -0.049 0.443" class="collision"/>
+        <geom name="door_left_col7" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="0.345 -0.034 0.387" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="door_left_col8" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="0.345 -0.034 0.499" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="door_right" pos="0.379 -0.2945 0.118">
+        <inertial pos="-0.1927489 -0.01031222 0.2907489" mass="4.3" fullinertia="0.1397868 0.1967943 0.05754775 -0.0006154804 0.002781649 0.0006154804"/>
+        <joint name="door_right_hinge" type="hinge" axis="0 0 1" damping="0.35" frictionloss="0.35" armature="0.002" range="0 1.919862"/>
+        <geom mesh="door_right__paint_white" material="paint_white" class="visual"/>
+        <geom mesh="door_right__stainless" material="stainless" class="visual"/>
+        <geom name="door_right_col0" friction="0.5 0.005 0.0001" type="box" size="0.1885 0.0095 0.2865" pos="-0.1885 -0.0095 0.2865" class="collision"/>
+        <geom name="door_right_col6" friction="0.42 0.005 0.0001" type="capsule" size="0.006 0.064" pos="-0.345 -0.049 0.443" class="collision"/>
+        <geom name="door_right_col7" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="-0.345 -0.034 0.387" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="door_right_col8" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="-0.345 -0.034 0.499" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+      <body name="drawer" pos="0 -0.2945 0.697">
+        <inertial pos="0 0.1793266 0.06103346" mass="6.2" fullinertia="0.2402635 0.3339532 0.5494303 0 -1.32326e-20 0.01169988"/>
+        <joint name="drawer_slide" type="slide" axis="0 -1 0" damping="14" frictionloss="4.5" armature="0.05" range="0 0.42"/>
+        <geom mesh="drawer__paint_white" material="paint_white" class="visual"/>
+        <geom mesh="drawer__oak" material="oak" class="visual"/>
+        <geom mesh="drawer__stainless" material="stainless" class="visual"/>
+        <geom name="drawer_col0" friction="0.5 0.005 0.0001" type="box" size="0.379 0.0095 0.087" pos="0 -0.0095 0.087" class="collision"/>
+        <geom name="drawer_col1" friction="0.5 0.005 0.0001" type="box" size="0.345 0.25 0.005" pos="0 0.252 0.021" class="collision"/>
+        <geom name="drawer_col2" friction="0.5 0.005 0.0001" type="box" size="0.006 0.25 0.0575" pos="-0.339 0.252 0.0835" class="collision"/>
+        <geom name="drawer_col3" friction="0.5 0.005 0.0001" type="box" size="0.006 0.25 0.0575" pos="0.339 0.252 0.0835" class="collision"/>
+        <geom name="drawer_col4" friction="0.5 0.005 0.0001" type="box" size="0.333 0.006 0.0575" pos="0 0.496 0.0835" class="collision"/>
+        <geom name="drawer_col5" friction="0.5 0.005 0.0001" type="box" size="0.333 0.006 0.0575" pos="0 0.008 0.0835" class="collision"/>
+        <geom name="drawer_col6" friction="0.42 0.005 0.0001" type="capsule" size="0.006 0.096" pos="0 -0.049 0.087" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        <geom name="drawer_col7" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="-0.088 -0.034 0.087" quat="0.7071068 0.7071068 0 0" class="collision"/>
+        <geom name="drawer_col8" friction="0.42 0.005 0.0001" type="cylinder" size="0.00492 0.015" pos="0.088 -0.034 0.087" quat="0.7071068 0.7071068 0 0" class="collision"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

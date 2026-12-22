@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="sliding_window">
+  <material name="glass_clear">
+    <color rgba="0.8745098 0.9137255 0.9176471 0.35"/>
+  </material>
+  <material name="nickel_satin">
+    <color rgba="0.7254902 0.7058824 0.6666667 1"/>
+  </material>
+  <material name="plastic_white">
+    <color rgba="0.9333333 0.9411765 0.945098 1"/>
+  </material>
+  <link name="frame">
+    <inertial>
+      <origin xyz="0.09907035 -0.0387715 0.0002444378" rpy="0 0 0"/>
+      <mass value="16.63"/>
+      <inertia ixx="1.63012" ixy="-0.02039193" ixz="0.002280751" iyy="3.268254" iyz="0.0002448289" izz="1.654801"/>
+    </inertial>
+    <visual name="frame__plastic_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__plastic_white.obj"/>
+      </geometry>
+      <material name="plastic_white"/>
+    </visual>
+    <visual name="frame__glass_clear">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__glass_clear.obj"/>
+      </geometry>
+      <material name="glass_clear"/>
+    </visual>
+    <visual name="frame__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/frame__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <collision name="frame_col0">
+      <origin xyz="-0.475 -0.049 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.09 0.9"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col1">
+      <origin xyz="0 -0.049 -0.425" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.9 0.09 0.05"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col2">
+      <origin xyz="0.475 -0.049 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.05 0.09 0.9"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col3">
+      <origin xyz="0 -0.049 0.425" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.9 0.09 0.05"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col4">
+      <origin xyz="-0.002 -0.027 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.03 0.796"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col5">
+      <origin xyz="0.213 -0.027 -0.377" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.03 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col6">
+      <origin xyz="0.428 -0.027 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.03 0.796"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col7">
+      <origin xyz="0.213 -0.027 0.377" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.03 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col8">
+      <origin xyz="0.213 -0.027 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.006 0.712"/>
+      </geometry>
+    </collision>
+    <collision name="frame_col9">
+      <origin xyz="-0.462 -0.099 0.1355" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.01 0.01 0.015"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="sash">
+    <inertial>
+      <origin xyz="-0.001388535 -0.0001401274 -0.0001273885" rpy="0 0 0"/>
+      <mass value="8.8"/>
+      <inertia ixx="0.5930552" ixy="-0.0002671082" ixz="-0.0002428256" iyy="0.7733101" iyz="-2.450533e-05" izz="0.1809448"/>
+    </inertial>
+    <visual name="sash__plastic_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/sash__plastic_white.obj"/>
+      </geometry>
+      <material name="plastic_white"/>
+    </visual>
+    <visual name="sash__glass_clear">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/sash__glass_clear.obj"/>
+      </geometry>
+      <material name="glass_clear"/>
+    </visual>
+    <collision name="sash_col0">
+      <origin xyz="-0.215 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.03 0.796"/>
+      </geometry>
+    </collision>
+    <collision name="sash_col1">
+      <origin xyz="0 0 -0.377" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.03 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="sash_col2">
+      <origin xyz="0.215 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.042 0.03 0.796"/>
+      </geometry>
+    </collision>
+    <collision name="sash_col3">
+      <origin xyz="0 0 0.377" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.03 0.042"/>
+      </geometry>
+    </collision>
+    <collision name="sash_col4">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.388 0.006 0.712"/>
+      </geometry>
+    </collision>
+    <collision name="sash_col5">
+      <origin xyz="-0.218 -0.022 -0.02" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.012 0.016 0.18"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="sash_slide" type="prismatic">
+    <parent link="frame"/>
+    <child link="sash"/>
+    <origin xyz="-0.213 -0.069 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="120" velocity="1.5" lower="0" upper="0.4"/>
+    <dynamics damping="18" friction="6"/>
+  </joint>
+  <link name="latch">
+    <inertial>
+      <origin xyz="-0.0129983 -0.01051742 -0.00111183" rpy="0 0 0"/>
+      <mass value="0.06"/>
+      <inertia ixx="3.617507e-06" ixy="-3.495951e-06" ixz="-2.201536e-06" iyy="2.286827e-05" iyz="-2.990316e-07" izz="2.239934e-05"/>
+    </inertial>
+    <visual name="latch__nickel_satin">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/latch__nickel_satin.obj"/>
+      </geometry>
+      <material name="nickel_satin"/>
+    </visual>
+    <collision name="latch_col0">
+      <origin xyz="0 -0.007 0" rpy="1.570796 0 0"/>
+      <geometry>
+        <cylinder radius="0.011" length="0.014"/>
+      </geometry>
+    </collision>
+    <collision name="latch_col1">
+      <origin xyz="-0.024 -0.015 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.052 0.006 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="latch_col2">
+      <origin xyz="-0.046 -0.015 -0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.008 0.006 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="latch_turn" type="revolute">
+    <parent link="sash"/>
+    <child link="latch"/>
+    <origin xyz="-0.215 -0.0155 0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="6" velocity="8" lower="0" upper="1.570796"/>
+    <dynamics damping="0.003" friction="0.1"/>
+  </joint>
+</robot>

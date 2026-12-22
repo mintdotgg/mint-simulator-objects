@@ -1,0 +1,742 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="outlet_duplex_5_15">
+  <material name="brass">
+    <color rgba="0.7843137 0.6352941 0.2901961 1"/>
+  </material>
+  <material name="drywall">
+    <color rgba="0.7686275 0.7921569 0.7843137 1"/>
+  </material>
+  <material name="ink_black">
+    <color rgba="0.0627451 0.0627451 0.06666667 1"/>
+  </material>
+  <material name="nylon_white">
+    <color rgba="0.9254902 0.9176471 0.8901961 1"/>
+  </material>
+  <material name="screw_green">
+    <color rgba="0.1843137 0.5607843 0.3372549 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="wall_box">
+    <inertial>
+      <origin xyz="0.0002257271 0.01510397 -0.0001590604" rpy="0 0 0"/>
+      <mass value="0.894"/>
+      <inertia ixx="0.002466224" ixy="2.776981e-06" ixz="-2.128998e-06" iyy="0.004242531" iyz="-8.547847e-07" izz="0.002382899"/>
+    </inertial>
+    <visual name="wall_box__drywall">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wall_box__drywall.obj"/>
+      </geometry>
+      <material name="drywall"/>
+    </visual>
+    <visual name="wall_box__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wall_box__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="wall_box__nylon_white">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wall_box__nylon_white.obj"/>
+      </geometry>
+      <material name="nylon_white"/>
+    </visual>
+    <visual name="wall_box__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wall_box__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <visual name="wall_box__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/wall_box__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="wall_box_col0">
+      <origin xyz="0 0.0065 0.0815" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.22 0.013 0.057"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col1">
+      <origin xyz="0 0.0065 -0.0815" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.22 0.013 0.057"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col2">
+      <origin xyz="-0.0705 0.0065 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.079 0.013 0.106"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col3">
+      <origin xyz="0.0705 0.0065 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.079 0.013 0.106"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col4">
+      <origin xyz="0 0.0585 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.062 0.0016 0.106"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col5">
+      <origin xyz="-0.0302 0.036 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0016 0.046 0.106"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col6">
+      <origin xyz="0 0.036 -0.0522" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0588 0.046 0.0016"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col7">
+      <origin xyz="0.0302 0.036 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0016 0.046 0.106"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col8">
+      <origin xyz="0 0.036 0.0522" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0588 0.046 0.0016"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col10">
+      <origin xyz="-0.0265 -0.00225 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.017 0.0045 0.1143"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col11">
+      <origin xyz="0 -0.00225 -0.04605" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0362 0.0045 0.0222"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col12">
+      <origin xyz="0.0265 -0.00225 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.017 0.0045 0.1143"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col13">
+      <origin xyz="0 -0.00225 0.04605" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0362 0.0045 0.0222"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col14">
+      <origin xyz="0 -0.00225 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0362 0.0045 0.007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col19">
+      <origin xyz="0 -0.004 0.03005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col20">
+      <origin xyz="-0.01235 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col21">
+      <origin xyz="0 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col22">
+      <origin xyz="0.01235 -0.004 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col23">
+      <origin xyz="0.00635 -0.004 0.0264" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col24">
+      <origin xyz="0.00635 -0.004 0.0187" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col25">
+      <origin xyz="0 -0.004 0.01585" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col26">
+      <origin xyz="-0.00995 -0.004 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col27">
+      <origin xyz="0.00995 -0.004 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col28">
+      <origin xyz="0 -0.004 0.00635" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col29">
+      <origin xyz="0 0.009 0.03005" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col30">
+      <origin xyz="-0.01385 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col31">
+      <origin xyz="0 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col32">
+      <origin xyz="0.01385 0.009 0.02255" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col33">
+      <origin xyz="0.00785 0.009 0.0264" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col34">
+      <origin xyz="0.00785 0.009 0.0187" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col35">
+      <origin xyz="0 0.009 0.01585" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col36">
+      <origin xyz="-0.00995 0.009 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col37">
+      <origin xyz="0.01145 0.009 0.01065" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0115 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col38">
+      <origin xyz="0 0.009 0.00635" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col39">
+      <origin xyz="0 0.023 0.01905" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.006 0.0286"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col40">
+      <origin xyz="0 -0.004 -0.00805" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col41">
+      <origin xyz="-0.01235 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col42">
+      <origin xyz="0 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col43">
+      <origin xyz="0.01235 -0.004 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0097 0.004 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col44">
+      <origin xyz="0.00635 -0.004 -0.0117" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col45">
+      <origin xyz="0.00635 -0.004 -0.0194" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0023 0.004 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col46">
+      <origin xyz="0 -0.004 -0.02225" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col47">
+      <origin xyz="-0.00995 -0.004 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col48">
+      <origin xyz="0.00995 -0.004 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.004 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col49">
+      <origin xyz="0 -0.004 -0.03175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.004 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col50">
+      <origin xyz="0 0.009 -0.00805" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0066"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col51">
+      <origin xyz="-0.01385 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col52">
+      <origin xyz="0 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0104 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col53">
+      <origin xyz="0.01385 0.009 -0.01555" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0067 0.022 0.0084"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col54">
+      <origin xyz="0.00785 0.009 -0.0117" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col55">
+      <origin xyz="0.00785 0.009 -0.0194" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0053 0.022 0.0007"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col56">
+      <origin xyz="0 0.009 -0.02225" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.005"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col57">
+      <origin xyz="-0.00995 0.009 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0145 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col58">
+      <origin xyz="0.01145 0.009 -0.02745" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0115 0.022 0.0054"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col59">
+      <origin xyz="0 0.009 -0.03175" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.022 0.0032"/>
+      </geometry>
+    </collision>
+    <collision name="wall_box_col60">
+      <origin xyz="0 0.023 -0.01905" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.0344 0.006 0.0286"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="contact_top_neutral">
+    <inertial>
+      <origin xyz="-0.001107472 0.0003971913 4.151113e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.562214e-08" ixy="-4.1778e-10" ixz="-4.926621e-26" iyy="7.989819e-09" iyz="5.103537e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_neutral__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_neutral__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_neutral_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_neutral_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_neutral_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_top_neutral"/>
+    <origin xyz="-0.00656 0.0085 0.02255" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_top_hot">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -1.653288e-19" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.396881e-08" ixy="4.1778e-10" ixz="4.365896e-26" iyy="6.336486e-09" iyz="3.399448e-26" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_hot__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_hot__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_hot_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_hot_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_hot_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_top_hot"/>
+    <origin xyz="0.00656 0.0085 0.02255" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_top_ground">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -3.891668e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.158881e-08" ixy="4.1778e-10" ixz="9.671012e-26" iyy="3.956486e-09" iyz="-3.811649e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_top_ground__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_top_ground__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_top_ground_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_top_ground_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_top_ground_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_top_ground"/>
+    <origin xyz="0.00185 0.0085 0.01065" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_neutral">
+    <inertial>
+      <origin xyz="-0.001107472 0.0003971913 4.151113e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.562214e-08" ixy="-4.1778e-10" ixz="-4.926621e-26" iyy="7.989819e-09" iyz="5.103537e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_neutral__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_neutral__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_neutral_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_neutral_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_neutral_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_bottom_neutral"/>
+    <origin xyz="-0.00656 0.0085 -0.01555" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_hot">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -1.653288e-19" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.396881e-08" ixy="4.1778e-10" ixz="4.365896e-26" iyy="6.336486e-09" iyz="3.399448e-26" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_hot__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_hot__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_hot_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_hot_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_hot_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_bottom_hot"/>
+    <origin xyz="0.00656 0.0085 -0.01555" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="contact_bottom_ground">
+    <inertial>
+      <origin xyz="0.001107472 0.0003971913 -3.891668e-20" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="4.158881e-08" ixy="4.1778e-10" ixz="9.671012e-26" iyy="3.956486e-09" iyz="-3.811649e-25" izz="3.909196e-08"/>
+    </inertial>
+    <visual name="contact_bottom_ground__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/contact_bottom_ground__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="contact_bottom_ground_col0">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/contact_bottom_ground_hull0.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="contact_bottom_ground_spring" type="prismatic">
+    <parent link="wall_box"/>
+    <child link="contact_bottom_ground"/>
+    <origin xyz="0.00185 0.0085 -0.02745" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="60" velocity="0.5" lower="0" upper="0.0014"/>
+    <dynamics damping="18" friction="0.05"/>
+  </joint>
+  <link name="screw_1">
+    <inertial>
+      <origin xyz="0.0011 0 0" rpy="0 0 0"/>
+      <mass value="0.0016"/>
+      <inertia ixx="1.28e-08" ixy="0" ixz="3.523717e-25" iyy="7.045333e-09" iyz="0" izz="7.045333e-09"/>
+    </inertial>
+    <visual name="screw_1__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_1__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <visual name="screw_1__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_1__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="screw_1_col0">
+      <origin xyz="0.0011 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.004" length="0.0022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_1_turn" type="revolute">
+    <parent link="wall_box"/>
+    <child link="screw_1"/>
+    <origin xyz="0.0202 0.015 0.0115" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="3" velocity="20" lower="0" upper="18.84956"/>
+    <dynamics damping="0.0004" friction="0.06"/>
+  </joint>
+  <link name="screw_2">
+    <inertial>
+      <origin xyz="0.0011 0 0" rpy="0 0 0"/>
+      <mass value="0.0016"/>
+      <inertia ixx="1.28e-08" ixy="0" ixz="3.523717e-25" iyy="7.045333e-09" iyz="0" izz="7.045333e-09"/>
+    </inertial>
+    <visual name="screw_2__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_2__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <visual name="screw_2__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_2__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="screw_2_col0">
+      <origin xyz="0.0011 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.004" length="0.0022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_2_turn" type="revolute">
+    <parent link="wall_box"/>
+    <child link="screw_2"/>
+    <origin xyz="0.0202 0.015 -0.0115" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="3" velocity="20" lower="0" upper="18.84956"/>
+    <dynamics damping="0.0004" friction="0.06"/>
+  </joint>
+  <link name="screw_3">
+    <inertial>
+      <origin xyz="-0.0011 0 0" rpy="0 0 0"/>
+      <mass value="0.0016"/>
+      <inertia ixx="1.28e-08" ixy="0" ixz="3.523717e-25" iyy="7.045333e-09" iyz="0" izz="7.045333e-09"/>
+    </inertial>
+    <visual name="screw_3__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_3__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="screw_3__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_3__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="screw_3_col0">
+      <origin xyz="-0.0011 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.004" length="0.0022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_3_turn" type="revolute">
+    <parent link="wall_box"/>
+    <child link="screw_3"/>
+    <origin xyz="-0.0202 0.015 0.0115" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="3" velocity="20" lower="0" upper="18.84956"/>
+    <dynamics damping="0.0004" friction="0.06"/>
+  </joint>
+  <link name="screw_4">
+    <inertial>
+      <origin xyz="-0.0011 0 0" rpy="0 0 0"/>
+      <mass value="0.0016"/>
+      <inertia ixx="1.28e-08" ixy="0" ixz="3.523717e-25" iyy="7.045333e-09" iyz="0" izz="7.045333e-09"/>
+    </inertial>
+    <visual name="screw_4__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_4__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="screw_4__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_4__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="screw_4_col0">
+      <origin xyz="-0.0011 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.004" length="0.0022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_4_turn" type="revolute">
+    <parent link="wall_box"/>
+    <child link="screw_4"/>
+    <origin xyz="-0.0202 0.015 -0.0115" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="3" velocity="20" lower="0" upper="18.84956"/>
+    <dynamics damping="0.0004" friction="0.06"/>
+  </joint>
+  <link name="screw_5">
+    <inertial>
+      <origin xyz="-0.0011 0 0" rpy="0 0 0"/>
+      <mass value="0.0016"/>
+      <inertia ixx="1.28e-08" ixy="0" ixz="3.523717e-25" iyy="7.045333e-09" iyz="0" izz="7.045333e-09"/>
+    </inertial>
+    <visual name="screw_5__screw_green">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_5__screw_green.obj"/>
+      </geometry>
+      <material name="screw_green"/>
+    </visual>
+    <visual name="screw_5__ink_black">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/screw_5__ink_black.obj"/>
+      </geometry>
+      <material name="ink_black"/>
+    </visual>
+    <collision name="screw_5_col0">
+      <origin xyz="-0.0011 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.004" length="0.0022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="screw_5_turn" type="revolute">
+    <parent link="wall_box"/>
+    <child link="screw_5"/>
+    <origin xyz="-0.0202 0.015 -0.0375" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="3" velocity="20" lower="0" upper="18.84956"/>
+    <dynamics damping="0.0004" friction="0.06"/>
+  </joint>
+</robot>
