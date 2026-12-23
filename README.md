@@ -15,7 +15,7 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 [![A cursor pulls a closed door with 60 newtons and it stays shut. Then it presses the lever down and the door swings open. A drawer, a toaster and an emergency stop follow](examples/live.webp)](https://mintdotgg.github.io/mint-simulator-objects/)
 
 [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) · [Pictures and what each one does](https://mint.gg/made-to-order?ref=github-simulator-objects) ·
-[Acceptance checklist](ACCEPTANCE.md) · [Need another object?](#need-an-object-that-is-not-here)
+[Acceptance checklist](ACCEPTANCE.md) · [How to get your products into NVIDIA's SimReady Central](SIMREADY-CENTRAL.md) · [Need another object?](#need-an-object-that-is-not-here)
 
 <table>
 <tr>
