@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "The objects are CC0, so no credit is needed. If you want to cite them in a paper, use this."
 type: dataset
-title: "Mint Simulator Objects: 33 articulated SimReady objects for Isaac Sim, Isaac Lab and MuJoCo"
+title: "Mint Simulator Objects: 33 SimReady objects for Isaac Sim, Isaac Lab and MuJoCo"
 authors:
   - name: "Mint"
     website: "https://mint.gg"
