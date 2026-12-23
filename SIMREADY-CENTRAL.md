@@ -1,6 +1,6 @@
 # How to get your products into NVIDIA's SimReady Central
 
-SimReady Central is NVIDIA's catalog of 3D models for Isaac Sim and Omniverse. Equipment makers can list their own products there, free. This page says what it
+SimReady Central is NVIDIA's catalog of 3D models for Isaac Sim and Omniverse. Equipment makers can list their own products there. This page says what it
 takes, and where most attempts stop. It is written by [Mint](https://mint.gg/made-to-order?ref=github-simready-central), not by NVIDIA.
 
 **Where it comes from.** We read all 135 public [requests and submissions](https://huggingface.co/datasets/nvidia/simready-central-library/discussions) up to
@@ -8,20 +8,24 @@ December 23, 2026, and put objects of this repository through the same tools.
 
 | In those discussions | |
 |---|---|
-| Requests to take part | 63, of which 19 approved |
-| Closed by a robot because one line was missing | 19 |
+| Requests to take part | 62, of which 21 approved |
+| Closed by a robot because of one line | 19 |
 | Closed because the company was not verified, or the account belonged to no company | 12 |
 | Time to approval, since November 24 | median 16 hours, longest 11 days |
-| Packages sent in by companies | 50 pull requests, 20 accepted so far, 21 closed and mostly sent again |
-| Time to acceptance | median 25 hours, longest 9 days |
+| Submissions by companies | 49, of which 20 accepted, 21 closed, 8 still open |
+| From a company's first attempt to its first accepted model | median 2.6 days, longest 13 days |
+| Companies with nothing accepted yet | 6 of 18 |
+
+NVIDIA's own submissions and a university's are left out.
 
 ## 1. Get in
 
 1. **Create an organization for your company on Hugging Face**, and add the account you will use to it. A personal account alone is declined.
-2. **Get it verified.** In the organization's settings, under Account, set your e-mail domain. The page then shows a "Verified" badge. Most companies without it
-   have been turned down since the end of November.
-3. **Ask for access** on the page of [nvidia/simready-central-library](https://huggingface.co/datasets/nvidia/simready-central-library), then open a discussion there
-   with these lines. Keep `Namespace:` exactly like that, on its own line. A robot looks for it, and 19 requests ended there.
+2. **Get it verified.** In the organization's settings, under Account, set your e-mail domain. The page then shows a "Verified" badge. In December, companies
+   without it were told to get it first.
+3. **Ask for access** on the page of [nvidia/simready-central-library](https://huggingface.co/datasets/nvidia/simready-central-library), then open a discussion there.
+   Title it `Collaborator request:` and your company's name, and send these lines. After `Namespace:` write only the name of your organization, with nothing else on
+   that line: no brackets, no link, no bold type. A robot reads it, and 19 requests ended there.
 
    ```text
    Organization: Example Pumps Inc.
@@ -42,11 +46,10 @@ The tools check a lot, but people decide. This is what their reviewers sent back
 
 | What was wrong | What to do |
 |---|---|
-| The origin was not at the middle of the base (`VG.025`). The most frequent one | 0,0,0 belongs in the centre of the surface the product stands on, and the root prim should have no translation of its own |
-| It looked like CAD, not like the product | CAD exports give every part the same plastic look. Set metal and roughness per part, take colours from product photos, add labels and dials, use finer meshes on round parts |
-| Parts collided or fell apart when the simulation started | Give every joint its collision filter, leave gaps between moving parts, drop it once in Isaac Sim and watch |
+| Parts collided or fell apart when the simulation started, or the model failed the drop test. The most frequent reason | Give every joint its collision filter, leave gaps between moving parts, drop it once in Isaac Sim and watch |
+| The origin was not at the middle of the base (`VG.025`) | 0,0,0 belongs in the centre of the surface the product stands on, and the root prim should have no translation of its own |
+| It did not look like the real product | CAD exports often give every part the same plastic look. Set metal and roughness per part, take colours from product photos, add labels and dials, use finer meshes on round parts |
 | Several separate things were one solid body | A box with a lid, or a stack, needs one body for each part |
-| The benchmark results were missing | Do not skip that step, see below |
 | A path such as `C:\Users\...` was inside the USD file | Use relative paths, then search the files for your user name |
 | Folder names had dots, or were numbers nobody can read | `centrifugal_pump_dn50` is good |
 | The picture had a grey background | Black is wanted for the main thumbnail. This one is only a warning |
@@ -112,8 +115,10 @@ A submission is a pull request on NVIDIA's dataset that changes one file, `submi
 - files a package may not hold. The `.wrapp` file from the packing step is one: `simready-manage` leaves it out, a plain `hf upload` does not
 - a licence in the dataset's card that differs from the one in the packages
 - lines out of order: keep all lines of one commit together, sorted by folder name
-- a line that is not the pinned `.../resolve/<commit>/<model>/com.nvidia.simready.packaging.json` address
+- a link without `/resolve/` and the full 40-character commit: `.../resolve/<commit>/<model>/com.nvidia.simready.packaging.json`
 - anything changed outside `submissions/`
+
+The licence is your choice, but NVIDIA's reviewers note that distribution in China and in Isaac Sim's own browser needs a standard permissive one such as CC BY 4.0.
 
 Never remove an old line when you add a new version. People may be using it, and the catalog shows the newest one anyway.
 
@@ -121,7 +126,7 @@ Never remove an old line when you add a new version. People may be using it, and
 
 Mint makes these packages from CAD files, drawings or photos: a model that looks like the product, parts that move and stop as they should, masses from your data sheet, the thumbnails, NVIDIA's validation
 and benchmark results, and the text for the pull request. Our AI agents build them, and tests decide. You send it in from your own account, because NVIDIA accepts products only from the company itself. If a
-reviewer sends something back, we repair it.
+reviewer sends something back, we repair it. NVIDIA alone decides what it lists.
 
 $2,500 a month for up to 25 models. Cancel any time, and get a full refund if you reject the first delivery. [See the plan](https://mint.gg/made-to-order?ref=github-simready-central#plans) or write to hello@mint.gg.
 
