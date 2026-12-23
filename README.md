@@ -1,10 +1,11 @@
-# Simulator objects
+# Simulator objects for Isaac Sim, Isaac Lab and MuJoCo
 
-33 objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
+33 SimReady objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
 carry. Each one has the size of a real one, with masses, friction, collision shapes and, where the real one
 moves, working joints, and comes as **MJCF, URDF,
 OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), and the measured values are in this repository.
 All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0.
+In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors at once.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
