@@ -9,10 +9,16 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
 [See them move in the browser](https://mint.gg/made-to-order) · [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip)
 
-|  |  |
-|:-:|:-:|
-| <img src="examples/franka_plug.webp" width="420" alt="A robot arm pushes a grounded plug into a wall outlet and lets go"> | <img src="examples/franka_cells.webp" width="420" alt="A robot arm picks up two loose battery cells and puts them into the empty pockets of a tray"> |
-| <img src="examples/wiring_parts.webp" width="420" alt="A screwdriver backs a terminal screw out, pliers bend a brass tab, and a copper wire is bent round a post"> | A driver bit backs a terminal screw out by five turns, pliers bend the side tab, and the wire goes round a post and stays bent. The script is [`examples/wiring_demo.py`](examples/wiring_demo.py). |
+<table>
+<tr>
+<td width="50%"><img src="examples/franka_plug.webp" width="100%" alt="A robot arm pushes a grounded plug into a wall outlet and lets go"></td>
+<td width="50%"><img src="examples/franka_cells.webp" width="100%" alt="A robot arm picks up two loose battery cells and puts them into the empty pockets of a tray"></td>
+</tr>
+<tr>
+<td width="50%"><img src="examples/wiring_parts.webp" width="100%" alt="A screwdriver backs a terminal screw out, pliers bend a brass tab, and a copper wire is bent round a post"></td>
+<td width="50%">A driver bit backs a terminal screw out by five turns, pliers bend the side tab, and the wire goes round a post and stays bent. The script is <a href="examples/wiring_demo.py"><code>examples/wiring_demo.py</code></a>.</td>
+</tr>
+</table>
 
 A Franka Panda from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) plugs in the plug and loads two cells into
 the tray. The plug starts between its fingers. The poses are scripted; the contacts are ordinary MuJoCo contacts, and nothing is attached
