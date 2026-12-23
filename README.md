@@ -28,7 +28,7 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 </tr>
 <tr>
 <td width="50%"><img src="examples/isaac_doors.webp" width="100%" alt="256 navy doors in white frames: their levers turn one after another and the doors swing open in a wave"></td>
-<td width="50%">256 entry doors in Isaac Lab. Each one is pulled from the start and stays shut until its own lever turns. The positions come from the simulation, the picture was rendered afterwards. <a href="examples/isaac_lab_doors.py"><code>examples/isaac_lab_doors.py</code></a> runs 1,024 at once.</td>
+<td width="50%">256 entry doors in Isaac Lab. Each one is pulled from the start and stays shut until its own lever turns. Every door and lever moves as simulated. The picture was rendered afterwards, with the doors closer together. <a href="examples/isaac_lab_doors.py"><code>examples/isaac_lab_doors.py</code></a> runs 1,024 at once.</td>
 </tr>
 </table>
 
@@ -242,7 +242,7 @@ All values stayed finite, and after the same push each joint stands within 3.4% 
 are in `tests_isaac_gpu.json`. In Isaac Sim 6.3 we ran 16 copies of each, 528 in all, with the same pushes: each pushed joint stands within 0.1% of
 its range from the CPU (`tests_isaac_gpu_6_3.json`).
 
-**MuJoCo Warp:** all 33 objects, 1,024 copies of each at once on one NVIDIA A10G. At rest they agree with MuJoCo on the CPU to 0.0001 (metres or radians).
+**MuJoCo Warp:** each of the 33 objects on its own, 1,024 copies at once on one NVIDIA A10G. At rest they agree with MuJoCo on the CPU to 0.0001 (metres or radians).
 Under random pushes on every joint all values stay finite, and no joint goes further past a stop than 6.4% of its range. The middle speed is 2.2
 million steps a second (`tests_mujoco_warp.json`).
 
