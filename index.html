@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open doors and drawers with real MuJoCo physics, in your browser</title>
+<meta name="description" content="Pull a drawer, turn a lever, press a button. 26 CC0 simulator objects run in MuJoCo 4.2 in your browser, from the same MJCF files you can download for your robot.">
+<link rel="canonical" href="https://mintdotgg.github.io/mint-simulator-objects/">
+<meta property="og:title" content="Open doors and drawers with real MuJoCo physics, in your browser">
+<meta property="og:description" content="26 CC0 simulator objects with working joints. Pull, press and turn them, and see the force in newtons.">
+<meta property="og:image" content="https://mint.gg/made-to-order/made-to-order.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light; font: 15px/1.45 system-ui, sans-serif; color: #17181a; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; overflow: hidden; background: #d9dadb; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  .panel { position: fixed; background: #fffffff0; border-radius: 12px; padding: 12px 14px; }
+  header.panel { top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); width: min(350px, calc(100vw - 24px)); }
+  h1 { font-size: 17px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 10px 0 0; }
+  p { margin: 0; }
+  #facts { color: #55595e; font-size: 13px; }
+  #how { color: #55595e; font-size: 13px; margin-top: 8px; }
+  a { color: #0b57d0; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  button { font: inherit; color: inherit; background: #eceff2; border: 0; border-radius: 8px; padding: 8px 12px; min-height: 40px; cursor: pointer; }
+  button:hover { background: #dde2e7; }
+  button[aria-pressed="true"] { background: #17181a; color: #fff; }
+  :focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+  nav.panel { left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); padding: 8px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: thin; }
+  nav button { flex: 0 0 auto; width: 76px; height: 76px; padding: 4px; background: #f4f5f6; border: 2px solid transparent; }
+  nav button[aria-pressed="true"] { background: #fff; border-color: #17181a; }
+  nav img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  #force { position: fixed; left: 0; top: 0; pointer-events: none; background: #17181a; color: #fff; border-radius: 6px; padding: 3px 8px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #said { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #17181a; color: #fff; border-radius: 10px; padding: 10px 16px; max-width: calc(100vw - 32px); }
+  #rope { position: fixed; left: 0; top: 0; height: 3px; margin-top: -1.5px; border-radius: 2px; background: #0b57d0; transform-origin: 0 50%; pointer-events: none; }
+  #said:empty, #force:empty { display: none; }
+  @media (max-width: 640px) { #how, #facts { display: none; } nav button { width: 64px; height: 64px; } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/" } }</script>
+</head>
+<body>
+<canvas id="view" role="img" aria-label="The object you chose. Drag a part to pull it, or hold the pointer on it to push."></canvas>
+<header class="panel">
+  <h1>Real MuJoCo physics, in your browser</h1>
+  <p>The same CC0 files you can <a href="https://github.com/mintdotgg/mint-simulator-objects">download for your robot</a>.</p>
+  <h2 id="title"></h2>
+  <p id="hint"></p>
+  <p id="facts"></p>
+  <div class="row"><button id="again">Start again</button><button id="shapes" aria-pressed="false">Collision shapes</button></div>
+  <p id="how">Drag a part to pull it. Hold still on it to push. Drag beside it to look around. Need your own objects? <a href="https://mint.gg/made-to-order">Mint builds them to order</a>.</p>
+</header>
+<nav class="panel" id="list" aria-label="Objects"></nav>
+<div id="rope" hidden></div>
+<div id="force" aria-hidden="true"></div>
+<div id="said" role="status">Loading MuJoCo</div>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

@@ -428,7 +428,7 @@
     <collision name="contact_top_neutral_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_top_neutral_hull0.stl"/>
+        <mesh filename="collision/contact_top_neutral_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -456,7 +456,7 @@
     <collision name="contact_top_hot_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_top_hot_hull0.stl"/>
+        <mesh filename="collision/contact_top_hot_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -484,7 +484,7 @@
     <collision name="contact_top_ground_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_top_ground_hull0.stl"/>
+        <mesh filename="collision/contact_top_ground_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -512,7 +512,7 @@
     <collision name="contact_bottom_neutral_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_bottom_neutral_hull0.stl"/>
+        <mesh filename="collision/contact_bottom_neutral_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -540,7 +540,7 @@
     <collision name="contact_bottom_hot_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_bottom_hot_hull0.stl"/>
+        <mesh filename="collision/contact_bottom_hot_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -568,7 +568,7 @@
     <collision name="contact_bottom_ground_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/contact_bottom_ground_hull0.stl"/>
+        <mesh filename="collision/contact_bottom_ground_hull0.obj"/>
       </geometry>
     </collision>
   </link>
@@ -675,25 +675,25 @@
     <collision name="screw_1_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_1_hull1.stl"/>
+        <mesh filename="collision/screw_1_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="screw_1_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_1_hull2.stl"/>
+        <mesh filename="collision/screw_1_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="screw_1_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_1_hull3.stl"/>
+        <mesh filename="collision/screw_1_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="screw_1_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_1_hull4.stl"/>
+        <mesh filename="collision/screw_1_hull4.obj"/>
       </geometry>
     </collision>
   </link>
@@ -750,25 +750,25 @@
     <collision name="screw_2_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_2_hull1.stl"/>
+        <mesh filename="collision/screw_2_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="screw_2_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_2_hull2.stl"/>
+        <mesh filename="collision/screw_2_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="screw_2_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_2_hull3.stl"/>
+        <mesh filename="collision/screw_2_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="screw_2_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_2_hull4.stl"/>
+        <mesh filename="collision/screw_2_hull4.obj"/>
       </geometry>
     </collision>
   </link>
@@ -825,25 +825,25 @@
     <collision name="screw_3_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_3_hull1.stl"/>
+        <mesh filename="collision/screw_3_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="screw_3_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_3_hull2.stl"/>
+        <mesh filename="collision/screw_3_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="screw_3_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_3_hull3.stl"/>
+        <mesh filename="collision/screw_3_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="screw_3_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_3_hull4.stl"/>
+        <mesh filename="collision/screw_3_hull4.obj"/>
       </geometry>
     </collision>
   </link>
@@ -900,25 +900,25 @@
     <collision name="screw_4_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_4_hull1.stl"/>
+        <mesh filename="collision/screw_4_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="screw_4_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_4_hull2.stl"/>
+        <mesh filename="collision/screw_4_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="screw_4_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_4_hull3.stl"/>
+        <mesh filename="collision/screw_4_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="screw_4_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_4_hull4.stl"/>
+        <mesh filename="collision/screw_4_hull4.obj"/>
       </geometry>
     </collision>
   </link>
@@ -975,25 +975,25 @@
     <collision name="screw_5_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_5_hull1.stl"/>
+        <mesh filename="collision/screw_5_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="screw_5_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_5_hull2.stl"/>
+        <mesh filename="collision/screw_5_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="screw_5_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_5_hull3.stl"/>
+        <mesh filename="collision/screw_5_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="screw_5_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/screw_5_hull4.stl"/>
+        <mesh filename="collision/screw_5_hull4.obj"/>
       </geometry>
     </collision>
   </link>

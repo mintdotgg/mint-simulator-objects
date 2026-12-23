@@ -1,0 +1,272 @@
+{
+ "simulator": "MuJoCo Warp 4.2.0, NVIDIA A10G",
+ "worlds": 1024,
+ "passed": 33,
+ "total": 33,
+ "results": {
+  "battery_cell_4680": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 4011363
+  },
+  "bench_vise": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.07,
+   "steps_per_second": 3775579
+  },
+  "breaker_panel": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 3.09,
+   "steps_per_second": 2225236
+  },
+  "cell_tray_20": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 3215054
+  },
+  "control_panel_estop": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 4.26,
+   "steps_per_second": 1550236
+  },
+  "dishwasher_24in": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.38,
+   "steps_per_second": 2096047
+  },
+  "door_lever_36x80": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.55,
+   "steps_per_second": 2371602
+  },
+  "driver_bit_cross": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 6304964
+  },
+  "electric_kettle": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 2.82,
+   "steps_per_second": 2246531
+  },
+  "exit_door_push_bar": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.49,
+   "steps_per_second": 2370049
+  },
+  "kitchen_base_cabinet": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.01,
+   "steps_per_second": 3031213
+  },
+  "kitchen_tap": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 2.84,
+   "steps_per_second": 4588311
+  },
+  "laptop_14in": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.65,
+   "steps_per_second": 2200468
+  },
+  "microwave_countertop": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 3.26,
+   "steps_per_second": 1445677
+  },
+  "office_chair": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 2e-06,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.03,
+   "steps_per_second": 1174852
+  },
+  "outlet_duplex_5_15": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 6.35,
+   "steps_per_second": 2326242
+  },
+  "oven_range_30in": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 1.01,
+   "steps_per_second": 1187714
+  },
+  "parcel_box_12x9x6": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 4.5e-05,
+   "finite": true,
+   "worst_limit_overshoot_pct": 2.2,
+   "steps_per_second": 1458660
+  },
+  "parts_rack_9bin": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.52,
+   "steps_per_second": 1056493
+  },
+  "pedal_bin_30l": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.04,
+   "steps_per_second": 2860867
+  },
+  "plug_nema_5_15": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 6263437
+  },
+  "receptacle_5_15_loose": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 6.36,
+   "steps_per_second": 849484
+  },
+  "refrigerator_top_freezer": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.17,
+   "steps_per_second": 1068130
+  },
+  "sliding_window": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 3.17,
+   "steps_per_second": 2239850
+  },
+  "toaster_2slice": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 3.32,
+   "steps_per_second": 1449242
+  },
+  "tool_cabinet_5drawer": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.06,
+   "steps_per_second": 1028348
+  },
+  "toolbox_19in": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 6.7e-05,
+   "finite": true,
+   "worst_limit_overshoot_pct": 1.57,
+   "steps_per_second": 1342603
+  },
+  "tote_attached_lid": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 3006837
+  },
+  "valve_station": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 2.69,
+   "steps_per_second": 2531958
+  },
+  "washer_front_load": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 3.59,
+   "steps_per_second": 1434482
+  },
+  "wheelie_bin_120l": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 0.0,
+   "steps_per_second": 2522057
+  },
+  "window_double_hung_36x60": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 1.38,
+   "steps_per_second": 1794668
+  },
+  "wire_12awg_300mm": {
+   "ok": true,
+   "worlds": 1024,
+   "differs_from_cpu": 0.0,
+   "finite": true,
+   "worst_limit_overshoot_pct": 2.07,
+   "steps_per_second": 169366
+  }
+ }
+}

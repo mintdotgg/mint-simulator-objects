@@ -90,25 +90,25 @@
     <collision name="pipe_col7">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/pipe_hull7.stl"/>
+        <mesh filename="collision/pipe_hull7.obj"/>
       </geometry>
     </collision>
     <collision name="pipe_col8">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/pipe_hull8.stl"/>
+        <mesh filename="collision/pipe_hull8.obj"/>
       </geometry>
     </collision>
     <collision name="pipe_col9">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/pipe_hull9.stl"/>
+        <mesh filename="collision/pipe_hull9.obj"/>
       </geometry>
     </collision>
     <collision name="pipe_col10">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/pipe_hull10.stl"/>
+        <mesh filename="collision/pipe_hull10.obj"/>
       </geometry>
     </collision>
     <collision name="pipe_col11">

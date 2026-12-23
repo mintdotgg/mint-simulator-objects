@@ -37,7 +37,7 @@
     <collision name="bit_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bit_hull4.stl"/>
+        <mesh filename="collision/bit_hull4.obj"/>
       </geometry>
     </collision>
   </link>

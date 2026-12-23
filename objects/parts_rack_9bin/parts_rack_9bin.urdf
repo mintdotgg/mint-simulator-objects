@@ -119,13 +119,13 @@
     <collision name="bin_1_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_1_hull3.stl"/>
+        <mesh filename="collision/bin_1_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_1_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_1_hull4.stl"/>
+        <mesh filename="collision/bin_1_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_1_col5">
@@ -191,13 +191,13 @@
     <collision name="bin_2_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_2_hull3.stl"/>
+        <mesh filename="collision/bin_2_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_2_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_2_hull4.stl"/>
+        <mesh filename="collision/bin_2_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_2_col5">
@@ -263,13 +263,13 @@
     <collision name="bin_3_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_3_hull3.stl"/>
+        <mesh filename="collision/bin_3_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_3_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_3_hull4.stl"/>
+        <mesh filename="collision/bin_3_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_3_col5">
@@ -335,13 +335,13 @@
     <collision name="bin_4_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_4_hull3.stl"/>
+        <mesh filename="collision/bin_4_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_4_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_4_hull4.stl"/>
+        <mesh filename="collision/bin_4_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_4_col5">
@@ -407,13 +407,13 @@
     <collision name="bin_5_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_5_hull3.stl"/>
+        <mesh filename="collision/bin_5_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_5_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_5_hull4.stl"/>
+        <mesh filename="collision/bin_5_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_5_col5">
@@ -479,13 +479,13 @@
     <collision name="bin_6_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_6_hull3.stl"/>
+        <mesh filename="collision/bin_6_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_6_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_6_hull4.stl"/>
+        <mesh filename="collision/bin_6_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_6_col5">
@@ -551,13 +551,13 @@
     <collision name="bin_7_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_7_hull3.stl"/>
+        <mesh filename="collision/bin_7_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_7_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_7_hull4.stl"/>
+        <mesh filename="collision/bin_7_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_7_col5">
@@ -623,13 +623,13 @@
     <collision name="bin_8_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_8_hull3.stl"/>
+        <mesh filename="collision/bin_8_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_8_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_8_hull4.stl"/>
+        <mesh filename="collision/bin_8_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_8_col5">
@@ -695,13 +695,13 @@
     <collision name="bin_9_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_9_hull3.stl"/>
+        <mesh filename="collision/bin_9_hull3.obj"/>
       </geometry>
     </collision>
     <collision name="bin_9_col4">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_9_hull4.stl"/>
+        <mesh filename="collision/bin_9_hull4.obj"/>
       </geometry>
     </collision>
     <collision name="bin_9_col5">

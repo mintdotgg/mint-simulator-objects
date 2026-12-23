@@ -225,7 +225,7 @@
     <collision name="drawer_5_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/drawer_5_hull6.stl"/>
+        <mesh filename="collision/drawer_5_hull6.obj"/>
       </geometry>
     </collision>
   </link>
@@ -304,7 +304,7 @@
     <collision name="drawer_4_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/drawer_4_hull6.stl"/>
+        <mesh filename="collision/drawer_4_hull6.obj"/>
       </geometry>
     </collision>
   </link>
@@ -383,7 +383,7 @@
     <collision name="drawer_3_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/drawer_3_hull6.stl"/>
+        <mesh filename="collision/drawer_3_hull6.obj"/>
       </geometry>
     </collision>
   </link>
@@ -462,7 +462,7 @@
     <collision name="drawer_2_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/drawer_2_hull6.stl"/>
+        <mesh filename="collision/drawer_2_hull6.obj"/>
       </geometry>
     </collision>
   </link>
@@ -541,7 +541,7 @@
     <collision name="drawer_1_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/drawer_1_hull6.stl"/>
+        <mesh filename="collision/drawer_1_hull6.obj"/>
       </geometry>
     </collision>
   </link>
@@ -616,13 +616,13 @@
     <collision name="caster_front_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/caster_front_hull2.stl"/>
+        <mesh filename="collision/caster_front_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="caster_front_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/caster_front_hull3.stl"/>
+        <mesh filename="collision/caster_front_hull3.obj"/>
       </geometry>
     </collision>
   </link>
@@ -732,13 +732,13 @@
     <collision name="caster_rear_col2">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/caster_rear_hull2.stl"/>
+        <mesh filename="collision/caster_rear_hull2.obj"/>
       </geometry>
     </collision>
     <collision name="caster_rear_col3">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/caster_rear_hull3.stl"/>
+        <mesh filename="collision/caster_rear_hull3.obj"/>
       </geometry>
     </collision>
   </link>

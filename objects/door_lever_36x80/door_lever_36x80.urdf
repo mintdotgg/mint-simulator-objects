@@ -257,7 +257,7 @@
     <collision name="latch_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/latch_hull0.stl"/>
+        <mesh filename="collision/latch_hull0.obj"/>
       </geometry>
     </collision>
   </link>

@@ -3,13 +3,16 @@
 33 SimReady objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
 carry. Each one has the size of a real one, with masses, friction, collision shapes and, where the real one
 moves, working joints, and comes as **MJCF, URDF,
-OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), and the measured values are in this repository.
+OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), the URDF files theirs in PyBullet and Drake (all but the wire), and the
+measured values are in this repository.
 All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0.
 In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors at once.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
-[See them move in the browser](https://mint.gg/made-to-order) · [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) ·
+**[Pull the doors and drawers in your browser](https://mintdotgg.github.io/mint-simulator-objects/).** It is real MuJoCo physics on these very files, with nothing to install.
+
+[Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) · [Pictures and what each one does](https://mint.gg/made-to-order) ·
 [Need another object?](#need-an-object-that-is-not-here)
 
 <table>
@@ -102,8 +105,17 @@ door = ArticulationCfg(
   threw some copies of the microwave and the toolbox.
 - With the Newton backend the simulation fails when the lever turns, so we do not support it yet.
 
-**ROS, Drake, PyBullet**: load the `.urdf`. These files have not been run in a simulator yet, see [Good to know](#good-to-know) for the fixed
-base and the mesh paths.
+**PyBullet and Drake**: load the `.urdf`, and the 12 fixed objects with a fixed base.
+
+```python
+import pybullet as p
+
+p.connect(p.GUI)
+door = p.loadURDF("objects/door_lever_36x80/door_lever_36x80.urdf", useFixedBase=True, flags=p.URDF_USE_INERTIA_FROM_FILE)
+```
+
+In Drake, use a discrete `MultibodyPlant` with the SAP contact solver: parts that follow another part (`<mimic>`) need it. For **ROS**, see the mesh
+paths under [Good to know](#good-to-know).
 
 ## The objects
 
@@ -151,7 +163,7 @@ Copy an object's whole folder: the MJCF and URDF files read the `meshes`, `colli
 |---|---|
 | `<name>.usda` + `payload/` | Isaac Sim and other OpenUSD tools. Geometry and physics are separate layers |
 | `<name>.xml` | MuJoCo |
-| `<name>.urdf` | Drake, PyBullet, ROS and others. Not run in a simulator yet, see below |
+| `<name>.urdf` | PyBullet, Drake, ROS and others |
 | `<name>.glb` | Viewers and game engines, one node per moving part |
 | `asset.json` | Size, masses, joints, friction and collision shapes as plain data |
 
@@ -224,6 +236,14 @@ All values stayed finite, and after the same push each joint stands within 3.4% 
 are in `tests_isaac_gpu.json`. In Isaac Sim 6.3 we ran 16 copies of each, 528 in all, with the same pushes: each pushed joint stands within 0.1% of
 its range from the CPU (`tests_isaac_gpu_6_3.json`).
 
+**MuJoCo Warp:** all 33 objects, 1,024 copies of each at once on one NVIDIA A10G. At rest they agree with MuJoCo on the CPU to 0.0001 (metres or radians).
+Under random pushes on every joint all values stay finite, and no joint goes further past a stop than 6.4% of its range. The middle speed is 2.2
+million steps a second (`tests_mujoco_warp.json`).
+
+**URDF:** 32 of the 33 objects, on the CPU, in PyBullet (358 of 358 checks) and in Drake (368 of 368). Each file loads with the right mass, joints and
+limits and stays where it is, and every hinge and slide goes to both of its stops and no further. The values are in `tests_pybullet.json` and
+`tests_drake.json`. The wire is left out: joint friction alone holds its 60 light pieces, which Drake leaves out of URDF files and PyBullet cannot hold.
+
 **SimReady:** all 33 pass `simready-validate` 2026.10.0 against the profile `Robotics-Prop` 5.0.0 with no blocking failure. Each USD file
 carries a facing direction, a class label, a Wikidata code, material labels, a thumbnail and the provenance fields. Optional parts of the
 profile that they do not cover are grasp points, MDL and OpenPBR materials and a variant per physics engine. `tests_simready.json` has the
@@ -235,10 +255,10 @@ list for each object. We have not run NVIDIA's runtime benchmark, and the object
   pipe, the tap, the vise, the dishwasher and the kitchen cabinet. The other 21 are loose and fall unless your scene has a floor. In
   Isaac Sim, add a ground plane. Use a plane, not a box of tens of metres: PhysX rounds contacts on very large boxes, and small objects drift.
 - To bolt a loose object down in MuJoCo, delete its free joint. Its doors, drawers and buttons move as before: we tried every one.
-- The tests cover the MJCF and USD files. The URDF files have not been run in a simulator. Load the 12 fixed objects with a fixed base
-  (`useFixedBase=True` in PyBullet). Mesh paths are relative to the file, and RViz needs them as `package://` or `file://`. Parts that
-  follow another part use `<mimic>`, which PyBullet ignores.
-- Collision shapes are boxes, cylinders, capsules and a few convex hulls. Drawers, cabinets, the drum, bins and boxes are hollow,
+- In the URDF files, parts that follow another part use `<mimic>`. Drake follows it, PyBullet ignores it. Drake also leaves out joint friction, so
+  doors and casters can creep there: the office chair rolled 33 mm in two seconds. Mesh paths are relative to the file, and RViz needs them as
+  `package://` or `file://`. We have not tried Gazebo or RViz.
+- Collision shapes are boxes, cylinders, capsules and a few convex hulls (`.obj` files for URDF, because Drake reads no hulls from `.stl`). Drawers, cabinets, the drum, bins and boxes are hollow,
   so objects can go inside. Nothing uses a triangle mesh for collision.
 - Friction is set per surface: rubber wheels grip, greased bolts slide.
 - Masses come from material density or from typical weights for that kind of product. They were not measured on a real unit.

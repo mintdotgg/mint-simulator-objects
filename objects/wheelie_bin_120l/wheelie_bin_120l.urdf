@@ -45,13 +45,13 @@
     <collision name="bin_col0">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_hull0.stl"/>
+        <mesh filename="collision/bin_hull0.obj"/>
       </geometry>
     </collision>
     <collision name="bin_col1">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_hull1.stl"/>
+        <mesh filename="collision/bin_hull1.obj"/>
       </geometry>
     </collision>
     <collision name="bin_col2">
@@ -75,13 +75,13 @@
     <collision name="bin_col5">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_hull5.stl"/>
+        <mesh filename="collision/bin_hull5.obj"/>
       </geometry>
     </collision>
     <collision name="bin_col6">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="collision/bin_hull6.stl"/>
+        <mesh filename="collision/bin_hull6.obj"/>
       </geometry>
     </collision>
     <collision name="bin_col7">

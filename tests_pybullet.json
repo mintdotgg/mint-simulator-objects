@@ -1,0 +1,2580 @@
+{
+ "simulator": "PyBullet 3.2.7",
+ "results": {
+  "battery_cell_4680": [
+   {
+    "test": "mass",
+    "value": 0.355,
+    "unit": "kg",
+    "need": "0.355",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 0.0,
+    "unit": "joints",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "bench_vise": [
+   {
+    "test": "mass",
+    "value": 15.68,
+    "unit": "kg",
+    "need": "15.68",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "screw_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "breaker_panel": [
+   {
+    "test": "mass",
+    "value": 9.374,
+    "unit": "kg",
+    "need": "9.374",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 14.0,
+    "unit": "joints",
+    "need": "14",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "main_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "main_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_1_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_2_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_3_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_4_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_5_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_6_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_7_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_8_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_9_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_10_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_11_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "breaker_12_toggle reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "cell_tray_20": [
+   {
+    "test": "mass",
+    "value": 0.62,
+    "unit": "kg",
+    "need": "0.62",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 0.0,
+    "unit": "joints",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0174,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "control_panel_estop": [
+   {
+    "test": "mass",
+    "value": 9.664,
+    "unit": "kg",
+    "need": "9.664",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 6.0,
+    "unit": "joints",
+    "need": "6",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "estop_press reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "estop_press reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_stop_press reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "selector_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "selector_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "dishwasher_24in": [
+   {
+    "test": "mass",
+    "value": 30.8,
+    "unit": "kg",
+    "need": "30.8",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_lower_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_upper_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "door_lever_36x80": [
+   {
+    "test": "mass",
+    "value": 54.8632,
+    "unit": "kg",
+    "need": "54.863",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0001,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "driver_bit_cross": [
+   {
+    "test": "mass",
+    "value": 0.021,
+    "unit": "kg",
+    "need": "0.021",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 0.0,
+    "unit": "joints",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "electric_kettle": [
+   {
+    "test": "mass",
+    "value": 0.936,
+    "unit": "kg",
+    "need": "0.936",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0002,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its upper stop and stops there",
+    "value": 99.9998,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "switch_flip reaches its upper stop and stops there",
+    "value": 99.9986,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "switch_flip reaches its lower stop and stops there",
+    "value": -0.0015,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "exit_door_push_bar": [
+   {
+    "test": "mass",
+    "value": 66.555,
+    "unit": "kg",
+    "need": "66.555",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "push_bar_press reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "kitchen_base_cabinet": [
+   {
+    "test": "mass",
+    "value": 80.6,
+    "unit": "kg",
+    "need": "80.6",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_left_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_right_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "kitchen_tap": [
+   {
+    "test": "mass",
+    "value": 1.615,
+    "unit": "kg",
+    "need": "1.615",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "spout_swivel reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "mixer_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_lift reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_lift reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "laptop_14in": [
+   {
+    "test": "mass",
+    "value": 1.4,
+    "unit": "kg",
+    "need": "1.4",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 1.0,
+    "unit": "joints",
+    "need": "1",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "microwave_countertop": [
+   {
+    "test": "mass",
+    "value": 12.508,
+    "unit": "kg",
+    "need": "12.508",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 5.0,
+    "unit": "joints",
+    "need": "5",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.035,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": -0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_power_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_timer_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its upper stop and stops there",
+    "value": 100.0034,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its lower stop and stops there",
+    "value": 0.0042,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "office_chair": [
+   {
+    "test": "mass",
+    "value": 13.95,
+    "unit": "kg",
+    "need": "13.95",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 12.0,
+    "unit": "joints",
+    "need": "12",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0293,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "backrest_tilt reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "outlet_duplex_5_15": [
+   {
+    "test": "mass",
+    "value": 0.914,
+    "unit": "kg",
+    "need": "0.914",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 11.0,
+    "unit": "joints",
+    "need": "11",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "oven_range_30in": [
+   {
+    "test": "mass",
+    "value": 81.72,
+    "unit": "kg",
+    "need": "81.72",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 7.0,
+    "unit": "joints",
+    "need": "7",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.3285,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_1_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_2_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_3_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_4_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0002,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": 0.0003,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_slide reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "rack_slide reaches its lower stop and stops there",
+    "value": 0.0002,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_slide reaches its lower stop and stops there",
+    "value": 0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "parcel_box_12x9x6": [
+   {
+    "test": "mass",
+    "value": 0.2287,
+    "unit": "kg",
+    "need": "0.229",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0006,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "flap_front_fold reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_front_fold reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_back_fold reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_back_fold reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_left_fold reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_left_fold reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_right_fold reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "flap_right_fold reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "parts_rack_9bin": [
+   {
+    "test": "mass",
+    "value": 19.08,
+    "unit": "kg",
+    "need": "19.08",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 9.0,
+    "unit": "joints",
+    "need": "9",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.2392,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide reaches its upper stop and stops there",
+    "value": 100.0003,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_1_slide reaches its lower stop and stops there",
+    "value": 0.0003,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide reaches its upper stop and stops there",
+    "value": 100.0003,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_2_slide reaches its lower stop and stops there",
+    "value": 0.0003,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide reaches its upper stop and stops there",
+    "value": 100.0004,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_3_slide reaches its lower stop and stops there",
+    "value": 0.0003,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide reaches its upper stop and stops there",
+    "value": 100.0008,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_4_slide reaches its lower stop and stops there",
+    "value": 0.0008,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide reaches its upper stop and stops there",
+    "value": 100.0008,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_5_slide reaches its lower stop and stops there",
+    "value": 0.0008,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide reaches its upper stop and stops there",
+    "value": 100.0006,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_6_slide reaches its lower stop and stops there",
+    "value": 0.0006,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide reaches its upper stop and stops there",
+    "value": 100.0011,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_7_slide reaches its lower stop and stops there",
+    "value": 0.0011,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide reaches its upper stop and stops there",
+    "value": 100.0013,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_8_slide reaches its lower stop and stops there",
+    "value": 0.0012,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide reaches its upper stop and stops there",
+    "value": 100.0012,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "bin_9_slide reaches its lower stop and stops there",
+    "value": 0.0012,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "pedal_bin_30l": [
+   {
+    "test": "mass",
+    "value": 3.48,
+    "unit": "kg",
+    "need": "3.48",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0207,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "pedal_press reaches its upper stop and stops there",
+    "value": 99.9991,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "pedal_press reaches its lower stop and stops there",
+    "value": -0.0008,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "plug_nema_5_15": [
+   {
+    "test": "mass",
+    "value": 0.052,
+    "unit": "kg",
+    "need": "0.052",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 0.0,
+    "unit": "joints",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
+  "receptacle_5_15_loose": [
+   {
+    "test": "mass",
+    "value": 0.0758,
+    "unit": "kg",
+    "need": "0.076",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 16.0,
+    "unit": "joints",
+    "need": "16",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_neutral_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_hot_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_top_ground_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_neutral_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_hot_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "contact_bottom_ground_spring reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_1_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_2_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_3_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_4_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "screw_5_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "refrigerator_top_freezer": [
+   {
+    "test": "mass",
+    "value": 73.8,
+    "unit": "kg",
+    "need": "73.8",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.2722,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_fridge_hinge reaches its lower stop and stops there",
+    "value": 0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_freezer_hinge reaches its lower stop and stops there",
+    "value": 0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "crisper_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "sliding_window": [
+   {
+    "test": "mass",
+    "value": 25.49,
+    "unit": "kg",
+    "need": "25.49",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "sash_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "sash_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "toaster_2slice": [
+   {
+    "test": "mass",
+    "value": 1.533,
+    "unit": "kg",
+    "need": "1.533",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.3207,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_slide reaches its upper stop and stops there",
+    "value": 99.9998,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_slide reaches its lower stop and stops there",
+    "value": -0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_browning_turn reaches its lower stop and stops there",
+    "value": 0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press reaches its upper stop and stops there",
+    "value": 100.0017,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_cancel_press reaches its lower stop and stops there",
+    "value": 0.0017,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "crumb_tray_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "tool_cabinet_5drawer": [
+   {
+    "test": "mass",
+    "value": 46.96,
+    "unit": "kg",
+    "need": "46.96",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 11.0,
+    "unit": "joints",
+    "need": "11",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 2.4274,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_5_slide reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_4_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_3_slide reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_2_slide reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "drawer_1_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "toolbox_19in": [
+   {
+    "test": "mass",
+    "value": 3.13,
+    "unit": "kg",
+    "need": "3.13",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 4.0,
+    "unit": "joints",
+    "need": "4",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.2029,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its upper stop and stops there",
+    "value": 100.0001,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open reaches its upper stop and stops there",
+    "value": 99.9995,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_left_open reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open reaches its upper stop and stops there",
+    "value": 99.9997,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "latch_right_open reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "handle_fold reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "handle_fold reaches its lower stop and stops there",
+    "value": 0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "tote_attached_lid": [
+   {
+    "test": "mass",
+    "value": 3.34,
+    "unit": "kg",
+    "need": "3.34",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 2.0,
+    "unit": "joints",
+    "need": "2",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0143,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_front_hinge reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_back_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "valve_station": [
+   {
+    "test": "mass",
+    "value": 4.37,
+    "unit": "kg",
+    "need": "4.37",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lever_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "handwheel_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "washer_front_load": [
+   {
+    "test": "mass",
+    "value": 68.212,
+    "unit": "kg",
+    "need": "68.212",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 5.0,
+    "unit": "joints",
+    "need": "5",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.1124,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "door_hinge reaches its lower stop and stops there",
+    "value": -0.0001,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide reaches its upper stop and stops there",
+    "value": 99.9994,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "soap_drawer_slide reaches its lower stop and stops there",
+    "value": -0.0004,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "knob_program_turn reaches its lower stop and stops there",
+    "value": -0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its upper stop and stops there",
+    "value": 100.0268,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "button_start_press reaches its lower stop and stops there",
+    "value": 0.0397,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "wheelie_bin_120l": [
+   {
+    "test": "mass",
+    "value": 10.95,
+    "unit": "kg",
+    "need": "10.95",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0151,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lid_hinge reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ],
+  "window_double_hung_36x60": [
+   {
+    "test": "mass",
+    "value": 41.5592,
+    "unit": "kg",
+    "need": "41.559",
+    "ok": true
+   },
+   {
+    "test": "loads with every joint",
+    "value": 3.0,
+    "unit": "joints",
+    "need": "3",
+    "ok": true
+   },
+   {
+    "test": "limits as in asset.json",
+    "value": 0.0,
+    "unit": "joints differ",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "stays where it is for 2 s after settling",
+    "value": 0.0,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "upper_sash_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lower_sash_slide reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   },
+   {
+    "test": "lock_turn reaches its upper stop and stops there",
+    "value": 100.0,
+    "unit": "% of its range",
+    "need": "100, within 3",
+    "ok": true
+   },
+   {
+    "test": "lock_turn reaches its lower stop and stops there",
+    "value": 0.0,
+    "unit": "% of its range",
+    "need": "0, within 3",
+    "ok": true
+   }
+  ]
+ },
+ "passed": 358,
+ "total": 358,
+ "left_out": {
+  "wire_12awg_300mm": "60 light pieces held by joint friction alone: Drake leaves joint friction out of URDF files, PyBullet cannot hold them"
+ }
+}
