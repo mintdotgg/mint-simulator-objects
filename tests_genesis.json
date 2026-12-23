@@ -1,0 +1,1473 @@
+{
+ "simulator": "genesis-world 1.7.0",
+ "compared_with": "MuJoCo 4.2.0",
+ "how": "each MJCF file for 1.5 s at 2 ms, once left alone and once per joint with one steady force on that joint, in both simulators; the same means every joint ends within 1 % of its range. Springs get the steady force of examples/genesis_springs.py.",
+ "loads": 32,
+ "same_as_mujoco": 27,
+ "same_without_the_spring_step": 19,
+ "total": 33,
+ "results": {
+  "battery_cell_4680": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 0,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": []
+  },
+  "bench_vise": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 2,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "jaw_slide",
+     "mujoco": 0.0001,
+     "genesis": 0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_turn",
+     "mujoco": 0.7893,
+     "genesis": 0.7893,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "breaker_panel": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 14,
+   "rest_differs_pct": 0.02,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 1.721,
+     "genesis": 1.721,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "main_toggle",
+     "mujoco": 0.7681,
+     "genesis": 0.7681,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_1_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_2_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_3_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_4_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_5_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_6_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_7_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_8_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_9_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_10_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_11_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "breaker_12_toggle",
+     "mujoco": 0.7683,
+     "genesis": 0.7683,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "cell_tray_20": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 0,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": []
+  },
+  "control_panel_estop": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 6,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.76,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 0.0034,
+     "genesis": 0.0034,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "estop_press",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "button_start_press",
+     "mujoco": 0.0011,
+     "genesis": 0.0011,
+     "differs_pct": 0.76
+    },
+    {
+     "joint": "button_stop_press",
+     "mujoco": 0.0011,
+     "genesis": 0.0011,
+     "differs_pct": 0.75
+    },
+    {
+     "joint": "selector_turn",
+     "mujoco": 0.7857,
+     "genesis": 0.7857,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "latch_turn",
+     "mujoco": 1.5711,
+     "genesis": 1.5711,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "dishwasher_24in": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 3,
+   "rest_differs_pct": 0.02,
+   "worst_pushed_joint_differs_pct": 0.02,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 1.5359,
+     "genesis": 1.5359,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "rack_lower_slide",
+     "mujoco": 0.0125,
+     "genesis": 0.0125,
+     "differs_pct": 0.01
+    },
+    {
+     "joint": "rack_upper_slide",
+     "mujoco": 0.1199,
+     "genesis": 0.12,
+     "differs_pct": 0.02
+    }
+   ]
+  },
+  "door_lever_36x80": {
+   "loads": true,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "joints": 3,
+   "rest_differs_pct": 0.13,
+   "worst_pushed_joint_differs_pct": 8.31,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 0.0027,
+     "genesis": 0.0027,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "lever_turn",
+     "mujoco": 0.2182,
+     "genesis": 0.2835,
+     "differs_pct": 8.31
+    },
+    {
+     "joint": "latch_slide",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.01
+    }
+   ],
+   "note": "its lever does not draw the bolt: Genesis does not read tendons"
+  },
+  "driver_bit_cross": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 0,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": []
+  },
+  "electric_kettle": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 2,
+   "rest_differs_pct": 0.32,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "lid_hinge",
+     "mujoco": 1.3616,
+     "genesis": 1.3616,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "switch_flip",
+     "mujoco": 0.2795,
+     "genesis": 0.2795,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "exit_door_push_bar": {
+   "loads": true,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "joints": 3,
+   "rest_differs_pct": 0.09,
+   "worst_pushed_joint_differs_pct": 13.3,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 0.0027,
+     "genesis": 0.0027,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "push_bar_press",
+     "mujoco": 0.0021,
+     "genesis": 0.0047,
+     "differs_pct": 13.3
+    },
+    {
+     "joint": "latch_slide",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    }
+   ],
+   "note": "its bar does not draw the bolt: Genesis does not read tendons"
+  },
+  "kitchen_base_cabinet": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 3,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "door_left_hinge",
+     "mujoco": 1.9199,
+     "genesis": 1.9199,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "door_right_hinge",
+     "mujoco": 1.9199,
+     "genesis": 1.9199,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "drawer_slide",
+     "mujoco": 0.42,
+     "genesis": 0.42,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "kitchen_tap": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 3,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "spout_swivel",
+     "mujoco": 1.2218,
+     "genesis": 1.2218,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "mixer_turn",
+     "mujoco": 0.6984,
+     "genesis": 0.6984,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "lever_lift",
+     "mujoco": 0.4191,
+     "genesis": 0.4191,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "laptop_14in": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 1,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "lid_hinge",
+     "mujoco": 2.3564,
+     "genesis": 2.3564,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "microwave_countertop": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 5,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.41,
+   "pushed": [
+    {
+     "joint": "door_hinge",
+     "mujoco": 1.8326,
+     "genesis": 1.8326,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "turntable_spin",
+     "mujoco": 1.5988,
+     "genesis": 0.1396,
+     "differs_pct": 23.22
+    },
+    {
+     "joint": "knob_power_turn",
+     "mujoco": 5.2362,
+     "genesis": 5.2362,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "knob_timer_turn",
+     "mujoco": 5.2362,
+     "genesis": 5.2362,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "button_start_press",
+     "mujoco": 0.0003,
+     "genesis": 0.0003,
+     "differs_pct": 0.41
+    }
+   ]
+  },
+  "office_chair": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 12,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.06,
+   "pushed": [
+    {
+     "joint": "caster_1_swivel",
+     "mujoco": 0.0006,
+     "genesis": 0.0141,
+     "differs_pct": 0.21
+    },
+    {
+     "joint": "wheel_1_roll",
+     "mujoco": 0.001,
+     "genesis": 0.0033,
+     "differs_pct": 0.04
+    },
+    {
+     "joint": "caster_2_swivel",
+     "mujoco": 0.0014,
+     "genesis": 0.0421,
+     "differs_pct": 0.65
+    },
+    {
+     "joint": "wheel_2_roll",
+     "mujoco": 0.0009,
+     "genesis": 0.0021,
+     "differs_pct": 0.02
+    },
+    {
+     "joint": "caster_3_swivel",
+     "mujoco": 0.0008,
+     "genesis": 0.0165,
+     "differs_pct": 0.25
+    },
+    {
+     "joint": "wheel_3_roll",
+     "mujoco": 0.001,
+     "genesis": 0.0029,
+     "differs_pct": 0.03
+    },
+    {
+     "joint": "caster_4_swivel",
+     "mujoco": 0.0009,
+     "genesis": 0.0167,
+     "differs_pct": 0.25
+    },
+    {
+     "joint": "wheel_4_roll",
+     "mujoco": 0.001,
+     "genesis": 0.0029,
+     "differs_pct": 0.03
+    },
+    {
+     "joint": "caster_5_swivel",
+     "mujoco": 0.0017,
+     "genesis": 0.0448,
+     "differs_pct": 0.69
+    },
+    {
+     "joint": "wheel_5_roll",
+     "mujoco": 0.0009,
+     "genesis": 0.0022,
+     "differs_pct": 0.02
+    },
+    {
+     "joint": "seat_swivel",
+     "mujoco": 1.6708,
+     "genesis": 1.6391,
+     "differs_pct": 0.5
+    },
+    {
+     "joint": "backrest_tilt",
+     "mujoco": 0.0172,
+     "genesis": 0.0175,
+     "differs_pct": 0.06
+    }
+   ]
+  },
+  "outlet_duplex_5_15": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 11,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "contact_top_neutral_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "contact_top_hot_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "contact_top_ground_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "contact_bottom_neutral_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "contact_bottom_hot_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "contact_bottom_ground_spring",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_1_turn",
+     "mujoco": 18.8498,
+     "genesis": 18.8498,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_2_turn",
+     "mujoco": 18.8498,
+     "genesis": 18.8498,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_3_turn",
+     "mujoco": 18.8498,
+     "genesis": 18.8498,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_4_turn",
+     "mujoco": 18.8498,
+     "genesis": 18.8498,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "screw_5_turn",
+     "mujoco": 18.8498,
+     "genesis": 18.8498,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "oven_range_30in": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 7,
+   "rest_differs_pct": 0.03,
+   "worst_pushed_joint_differs_pct": 0.03,
+   "pushed": [
+    {
+     "joint": "knob_1_turn",
+     "mujoco": 4.7127,
+     "genesis": 4.7127,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "knob_2_turn",
+     "mujoco": 4.7127,
+     "genesis": 4.7127,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "knob_3_turn",
+     "mujoco": 4.7127,
+     "genesis": 4.7127,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "knob_4_turn",
+     "mujoco": 4.7127,
+     "genesis": 4.7127,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "door_hinge",
+     "mujoco": 1.5359,
+     "genesis": 1.5359,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "rack_slide",
+     "mujoco": 0.0361,
+     "genesis": 0.0362,
+     "differs_pct": 0.03
+    },
+    {
+     "joint": "drawer_slide",
+     "mujoco": 0.36,
+     "genesis": 0.36,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "parcel_box_12x9x6": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 4,
+   "rest_differs_pct": 0.49,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "flap_front_fold",
+     "mujoco": 4.1017,
+     "genesis": 4.1017,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "flap_back_fold",
+     "mujoco": 4.1017,
+     "genesis": 4.1017,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "flap_left_fold",
+     "mujoco": 4.1017,
+     "genesis": 4.1017,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "flap_right_fold",
+     "mujoco": 4.1017,
+     "genesis": 4.1017,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "parts_rack_9bin": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 9,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "bin_1_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_2_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_3_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_4_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_5_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_6_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_7_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_8_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bin_9_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "pedal_bin_30l": {
+   "loads": true,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "joints": 2,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 56.03,
+   "pushed": [
+    {
+     "joint": "lid_hinge",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "pedal_press",
+     "mujoco": 0.0001,
+     "genesis": 0.1859,
+     "differs_pct": 56.03
+    }
+   ],
+   "note": "its pedal does not lift the lid: Genesis does not read tendons"
+  },
+  "plug_nema_5_15": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 0,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": []
+  },
+  "receptacle_5_15_loose": {
+   "loads": false,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "error": "GenesisException: Unsupported MJCF equality object type: 0",
+   "note": "does not load: Genesis does not support one of its equality constraints"
+  },
+  "refrigerator_top_freezer": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 3,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "door_fridge_hinge",
+     "mujoco": 0.9109,
+     "genesis": 0.9109,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "door_freezer_hinge",
+     "mujoco": 1.1841,
+     "genesis": 1.1841,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "crisper_slide",
+     "mujoco": 0.02,
+     "genesis": 0.02,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "sliding_window": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 2,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "sash_slide",
+     "mujoco": 0.003,
+     "genesis": 0.003,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "latch_turn",
+     "mujoco": 1.5711,
+     "genesis": 1.5711,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "toaster_2slice": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 4,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.84,
+   "pushed": [
+    {
+     "joint": "lever_slide",
+     "mujoco": 0.0091,
+     "genesis": 0.0093,
+     "differs_pct": 0.37
+    },
+    {
+     "joint": "knob_browning_turn",
+     "mujoco": 4.189,
+     "genesis": 4.189,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "button_cancel_press",
+     "mujoco": 0.0002,
+     "genesis": 0.0002,
+     "differs_pct": 0.84
+    },
+    {
+     "joint": "crumb_tray_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "tool_cabinet_5drawer": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 11,
+   "rest_differs_pct": 0.01,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "drawer_5_slide",
+     "mujoco": 0.38,
+     "genesis": 0.38,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "drawer_4_slide",
+     "mujoco": 0.38,
+     "genesis": 0.38,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "drawer_3_slide",
+     "mujoco": 0.38,
+     "genesis": 0.38,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "drawer_2_slide",
+     "mujoco": 0.38,
+     "genesis": 0.38,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "drawer_1_slide",
+     "mujoco": 0.38,
+     "genesis": 0.38,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "wheel_left_front_roll",
+     "mujoco": 0.0002,
+     "genesis": 0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "caster_front_swivel",
+     "mujoco": 0.0007,
+     "genesis": 0.002,
+     "differs_pct": 0.02
+    },
+    {
+     "joint": "wheel_right_front_roll",
+     "mujoco": 0.0002,
+     "genesis": 0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "wheel_left_rear_roll",
+     "mujoco": 0.0002,
+     "genesis": 0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "caster_rear_swivel",
+     "mujoco": 0.0007,
+     "genesis": 0.002,
+     "differs_pct": 0.02
+    },
+    {
+     "joint": "wheel_right_rear_roll",
+     "mujoco": 0.0002,
+     "genesis": 0.0001,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "toolbox_19in": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 4,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "lid_hinge",
+     "mujoco": -0.0001,
+     "genesis": -0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "latch_left_open",
+     "mujoco": 1.7456,
+     "genesis": 1.7456,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "latch_right_open",
+     "mujoco": 1.7456,
+     "genesis": 1.7456,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "handle_fold",
+     "mujoco": 1.571,
+     "genesis": 1.571,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "tote_attached_lid": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 2,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "lid_front_hinge",
+     "mujoco": -0.0001,
+     "genesis": -0.0001,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "lid_back_hinge",
+     "mujoco": -0.0001,
+     "genesis": -0.0001,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "valve_station": {
+   "loads": true,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "joints": 3,
+   "rest_differs_pct": 0.02,
+   "worst_pushed_joint_differs_pct": 0.01,
+   "pushed": [
+    {
+     "joint": "lever_turn",
+     "mujoco": 1.5712,
+     "genesis": 1.5712,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "handwheel_turn",
+     "mujoco": 25.133,
+     "genesis": 25.133,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "stem_rise",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.01
+    }
+   ],
+   "note": "its wheel does not lift the stem: Genesis does not read tendons"
+  },
+  "washer_front_load": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": false,
+   "joints": 5,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "drum_spin",
+     "mujoco": 0.9705,
+     "genesis": 0.9705,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "door_hinge",
+     "mujoco": 2.5276,
+     "genesis": 2.5276,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "soap_drawer_slide",
+     "mujoco": 0.2,
+     "genesis": 0.2,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "knob_program_turn",
+     "mujoco": 5.2362,
+     "genesis": 5.2362,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "button_start_press",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "wheelie_bin_120l": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 3,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "lid_hinge",
+     "mujoco": -0.0,
+     "genesis": -0.0,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "wheel_left_roll",
+     "mujoco": 0.0,
+     "genesis": 0.0003,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "wheel_right_roll",
+     "mujoco": 0.0,
+     "genesis": 0.0003,
+     "differs_pct": 0.0
+    }
+   ]
+  },
+  "window_double_hung_36x60": {
+   "loads": true,
+   "same_as_mujoco": false,
+   "same_without_the_spring_step": false,
+   "joints": 3,
+   "rest_differs_pct": 0.09,
+   "worst_pushed_joint_differs_pct": 97.93,
+   "pushed": [
+    {
+     "joint": "upper_sash_slide",
+     "mujoco": 0.0005,
+     "genesis": 0.0005,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "lower_sash_slide",
+     "mujoco": 0.0005,
+     "genesis": -0.0,
+     "differs_pct": 0.09
+    },
+    {
+     "joint": "lock_turn",
+     "mujoco": 3.1419,
+     "genesis": 0.0654,
+     "differs_pct": 97.93
+    }
+   ],
+   "note": "its lock does not turn"
+  },
+  "wire_12awg_300mm": {
+   "loads": true,
+   "same_as_mujoco": true,
+   "same_without_the_spring_step": true,
+   "joints": 59,
+   "rest_differs_pct": 0.0,
+   "worst_pushed_joint_differs_pct": 0.0,
+   "pushed": [
+    {
+     "joint": "bend_01",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_02",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_03",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_04",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_05",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_06",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_07",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_08",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_09",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_10",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_11",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_12",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_13",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_14",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_15",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_16",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_17",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_18",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_19",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_20",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_21",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_22",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_23",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_24",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_25",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_26",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_27",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_28",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_29",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_30",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_31",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_32",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_33",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_34",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_35",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_36",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_37",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_38",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_39",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_40",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_41",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_42",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_43",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_44",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_45",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_46",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_47",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_48",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_49",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_50",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_51",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_52",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_53",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_54",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_55",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_56",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_57",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_58",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    },
+    {
+     "joint": "bend_59",
+     "mujoco": 0.8728,
+     "genesis": 0.8728,
+     "differs_pct": 0.0
+    }
+   ]
+  }
+ }
+}

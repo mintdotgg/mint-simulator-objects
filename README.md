@@ -15,7 +15,7 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 [![A cursor pulls a closed door with 60 newtons and it stays shut. Then it presses the lever down and the door swings open. A drawer, a toaster and an emergency stop follow](examples/live.webp)](https://mintdotgg.github.io/mint-simulator-objects/)
 
 [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) · [Pictures and what each one does](https://mint.gg/made-to-order?ref=github-simulator-objects) ·
-[Need another object?](#need-an-object-that-is-not-here)
+[Acceptance checklist](ACCEPTANCE.md) · [Need another object?](#need-an-object-that-is-not-here)
 
 <table>
 <tr>
@@ -119,6 +119,10 @@ import pybullet as p
 p.connect(p.GUI)
 door = p.loadURDF("objects/door_lever_36x80/door_lever_36x80.urdf", useFixedBase=True, flags=p.URDF_USE_INERTIA_FROM_FILE)
 ```
+
+**Genesis** (genesis-world 1.7.0): 32 of the 33 MJCF files load. Genesis reads how stiff a spring is but not where it rests, so sprung parts sag until you
+add one steady force; [`examples/genesis_springs.py`](examples/genesis_springs.py) shows how. Then 27 objects rest and move as they do in MuJoCo
+([`tests_genesis.json`](tests_genesis.json)). Levers and pedals that drive another part do not work there, because Genesis does not read tendons.
 
 In Drake, use a discrete `MultibodyPlant` with the SAP contact solver: parts that follow another part (`<mimic>`) need it. For **ROS**, see the mesh
 paths under [Good to know](#good-to-know).
@@ -293,4 +297,5 @@ should do with it and which simulator you use. We build some of the requests and
 
 **For your own parts, or a whole set, Mint builds to order:** $2,500 a month for 25 objects like these, from a list, photos, drawings or STEP
 files, with the same kinds of files and the same tests. Cancel any time, and get a full refund if you reject the first delivery. The rights to
-what we make for you go to you. [See the plan](https://mint.gg/made-to-order?ref=github-simulator-objects#plans) or write to hello@mint.gg.
+what we make for you go to you. Already have a supplier? [Our acceptance checklist](ACCEPTANCE.md) is free to use: what to write down before an order, and
+what to measure when it arrives. [See the plan](https://mint.gg/made-to-order?ref=github-simulator-objects#plans) or write to hello@mint.gg.
