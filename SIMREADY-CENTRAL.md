@@ -4,7 +4,8 @@ SimReady Central is NVIDIA's catalog of 3D models for Isaac Sim and Omniverse. E
 takes, and where most attempts stop. It is written by [Mint](https://mint.gg/made-to-order?ref=github-simready-central), not by NVIDIA.
 
 **Where it comes from.** We read all 135 public [requests and submissions](https://huggingface.co/datasets/nvidia/simready-central-library/discussions) up to
-December 23, 2026, and put objects of this repository through the same tools.
+December 23, 2026, and took 32 objects of this repository through the same tools. NVIDIA's own acceptance check, `simready-manage verify`, passes all 32 of them as they lie on
+[Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets) ([test by test](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md)).
 
 | In those discussions | |
 |---|---|
@@ -123,6 +124,15 @@ A submission is a pull request on NVIDIA's dataset that changes one file, `submi
 - anything changed outside `submissions/`
 
 The licence is your choice, but NVIDIA's reviewers note that distribution in China and in Isaac Sim's own browser needs a standard permissive one such as CC BY 4.0.
+
+**Before you send it,** do what the reviewers do. Put the lines of your submission into a file and let the tool fetch and check the public packages:
+
+```bash
+simready-manage --project-config project_config.toml pull --from-file lines.txt --workspace ./review
+simready-manage --project-config project_config.toml verify --workspace ./review --save-comment result.md
+```
+
+It says PASS or FAIL for every model. A failed benchmark test does not fail the model by itself, but explain it in your notes.
 
 Never remove an old line when you add a new version. People may be using it, and the catalog shows the newest one anyway.
 

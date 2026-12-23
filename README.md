@@ -5,7 +5,8 @@ carry. Each one has the size of a real one, with masses, friction, collision sha
 moves, working joints, and comes as **MJCF, URDF,
 OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), the URDF files theirs in PyBullet and Drake (all but the wire), and the
 measured values are in this repository.
-All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0.
+All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0. On [Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets), 32 of them also carry the results of NVIDIA's
+runtime benchmark in Isaac Sim 6.2 and pass its acceptance check for packages.
 In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors at once.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
