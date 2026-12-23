@@ -239,10 +239,10 @@ $("shapes").onclick = () => { $("shapes").setAttribute("aria-pressed", String($(
 
 try { mujoco = await (await import(MUJOCO)).default(); } catch (error) { console.error(error); said("MuJoCo could not be started in this browser. The files on GitHub are complete."); throw error; }
 await start(wanted());
+function frame(seconds) { aim(); advance(seconds); draw(); showHand(); controls.update(); renderer.render(scene, camera); }
 let before = performance.now();
 renderer.setAnimationLoop(now => {
-  const seconds = Math.max(0, now - before) / 1000; before = now; if (!world) return;
-  aim(); advance(seconds); draw(); showHand(); controls.update(); renderer.render(scene, camera);
+  const seconds = Math.max(0, now - before) / 1000; before = now; if (world && !window.demo.paused) frame(seconds);
 });
-// For the tests: the same calls the pointer makes.
-window.demo = { aim, camera, get world() { return world; }, get hand() { return hand; }, set hand(value) { hand = value; }, mujoco, advance, draw, open: start, objects: Object.keys(OBJECTS) };
+// For the tests and the film: the same calls the pointer makes. Paused, only `frame` moves the time on.
+window.demo = { paused: false, frame, aim, camera, get world() { return world; }, get hand() { return hand; }, set hand(value) { hand = value; }, mujoco, advance, draw, open: start, objects: Object.keys(OBJECTS) };

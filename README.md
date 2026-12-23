@@ -12,7 +12,9 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
 **[Pull the doors and drawers in your browser](https://mintdotgg.github.io/mint-simulator-objects/).** It is real MuJoCo physics on these very files, with nothing to install.
 
-[Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) · [Pictures and what each one does](https://mint.gg/made-to-order) ·
+[![A cursor pulls a closed door with 60 newtons and it stays shut. Then it presses the lever down and the door swings open. A drawer, a toaster and an emergency stop follow](examples/live.webp)](https://mintdotgg.github.io/mint-simulator-objects/)
+
+[Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) · [Pictures and what each one does](https://mint.gg/made-to-order?ref=github-simulator-objects) ·
 [Need another object?](#need-an-object-that-is-not-here)
 
 <table>
@@ -23,6 +25,10 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 <tr>
 <td width="50%"><img src="examples/wiring_parts.webp" width="100%" alt="A screwdriver backs a terminal screw out, pliers bend a brass tab, and a copper wire is bent round a post"></td>
 <td width="50%">A driver bit backs a terminal screw out by five turns, pliers bend the side tab, and the wire goes round a post and stays bent. The script is <a href="examples/wiring_demo.py"><code>examples/wiring_demo.py</code></a>.</td>
+</tr>
+<tr>
+<td width="50%"><img src="examples/isaac_doors.webp" width="100%" alt="256 navy doors in white frames: their levers turn one after another and the doors swing open in a wave"></td>
+<td width="50%">256 entry doors in Isaac Lab. Each one is pulled from the start and stays shut until its own lever turns. The positions come from the simulation, the picture was rendered afterwards. <a href="examples/isaac_lab_doors.py"><code>examples/isaac_lab_doors.py</code></a> runs 1,024 at once.</td>
 </tr>
 </table>
 
@@ -287,4 +293,4 @@ should do with it and which simulator you use. We build some of the requests and
 
 **For your own parts, or a whole set, Mint builds to order:** $2,500 a month for 25 objects like these, from a list, photos, drawings or STEP
 files, with the same kinds of files and the same tests. Cancel any time, and get a full refund if you reject the first delivery. The rights to
-what we make for you go to you. [See the plan](https://mint.gg/made-to-order#plans) or write to hello@mint.gg.
+what we make for you go to you. [See the plan](https://mint.gg/made-to-order?ref=github-simulator-objects#plans) or write to hello@mint.gg.
