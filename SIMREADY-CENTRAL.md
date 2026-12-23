@@ -12,11 +12,11 @@ December 23, 2026, and put objects of this repository through the same tools.
 | Closed by a robot because of one line | 19 |
 | Closed because the company was not verified, or the account belonged to no company | 12 |
 | Time to approval, since November 24 | median 16 hours, longest 11 days |
-| Submissions by companies | 49, of which 20 accepted, 21 closed, 8 still open |
-| From a company's first attempt to its first accepted model | median 2.6 days, longest 13 days |
-| Companies with nothing accepted yet | 6 of 18 |
+| Submissions by companies since November 24 | 49, of which 20 accepted, 21 closed, 8 still open |
+| From a company's first submission on Hugging Face to its first acceptance there | median 2.6 days, longest 13 days |
+| Companies with nothing accepted there yet | 6 of 18 |
 
-NVIDIA's own submissions and a university's are left out.
+Submissions have gone to Hugging Face since November 24. The ones companies sent in on GitHub before are not in these numbers, and NVIDIA's own and a university's are left out.
 
 ## 1. Get in
 
