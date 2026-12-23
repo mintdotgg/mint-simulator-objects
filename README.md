@@ -5,8 +5,8 @@ carry. Each one has the size of a real one, with masses, friction, collision sha
 moves, working joints, and comes as **MJCF, URDF,
 OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), the URDF files theirs in PyBullet and Drake (all but the wire), and the
 measured values are in this repository.
-All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0. On [Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets), 32 of them also carry the results of NVIDIA's
-runtime benchmark in Isaac Sim 6.2 and pass its acceptance check for packages.
+All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0. On [Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets), 32 of them also carry their results in NVIDIA's
+runtime benchmark in Isaac Sim 6.2: 753 of 768 tests pass, and [the other 15 are listed](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md).
 In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors at once.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
@@ -258,7 +258,8 @@ limits and stays where it is, and every hinge and slide goes to both of its stop
 **SimReady:** all 33 pass `simready-validate` 2026.10.0 against the profile `Robotics-Prop` 5.0.0 with no blocking failure. Each USD file
 carries a facing direction, a class label, a Wikidata code, material labels, a thumbnail and the provenance fields. Optional parts of the
 profile that they do not cover are grasp points, MDL and OpenPBR materials and a variant per physics engine. `tests_simready.json` has the
-list for each object. We have not run NVIDIA's runtime benchmark, and the objects are not in SimReady Central.
+list for each object. NVIDIA's runtime benchmark ran in Isaac Sim 6.2, with PhysX and with Newton, on all but the wire: 753 of 768 tests pass, and
+[the 15 failures are listed object by object](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md). The objects are not in SimReady Central.
 
 ## Good to know
 

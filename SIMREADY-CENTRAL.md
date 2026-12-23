@@ -4,8 +4,8 @@ SimReady Central is NVIDIA's catalog of 3D models for Isaac Sim and Omniverse. E
 takes, and where most attempts stop. It is written by [Mint](https://mint.gg/made-to-order?ref=github-simready-central), not by NVIDIA.
 
 **Where it comes from.** We read all 135 public [requests and submissions](https://huggingface.co/datasets/nvidia/simready-central-library/discussions) up to
-December 23, 2026, and took 32 objects of this repository through the same tools. NVIDIA's own acceptance check, `simready-manage verify`, passes all 32 of them as they lie on
-[Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets) ([test by test](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md)).
+December 23, 2026, and took 32 objects of this repository through the same tools. All 32 pass NVIDIA's validator and 753 of 768 tests of its
+benchmark ([object by object](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md)). They are on [Hugging Face](https://huggingface.co/datasets/mintgg/simready-assets), not in NVIDIA's catalog.
 
 | In those discussions | |
 |---|---|
@@ -125,14 +125,16 @@ A submission is a pull request on NVIDIA's dataset that changes one file, `submi
 
 The licence is your choice, but NVIDIA's reviewers note that distribution in China and in Isaac Sim's own browser needs a standard permissive one such as CC BY 4.0.
 
-**Before you send it,** do what the reviewers do. Put the lines of your submission into a file and let the tool fetch and check the public packages:
+**Before you send it,** run NVIDIA's automatic package check. Its reviewers post the result under most submissions they accept. Put the lines of your submission into `lines.txt`. The first command
+downloads your public packages, the second writes PASS or FAIL for each into `result.md`:
 
 ```bash
 simready-manage --project-config project_config.toml pull --from-file lines.txt --workspace ./review
 simready-manage --project-config project_config.toml verify --workspace ./review --save-comment result.md
 ```
 
-It says PASS or FAIL for every model. A failed benchmark test does not fail the model by itself, but explain it in your notes.
+It repeats no test. It checks that no file is missing or changed, that your validation report passes, and that a benchmark report is there. A failed benchmark test does not change the result, but
+reviewers see it, so explain it in your notes. PASS is not the decision: five submissions got it for every package and were still closed after a person had looked at the models.
 
 Never remove an old line when you add a new version. People may be using it, and the catalog shows the newest one anyway.
 
