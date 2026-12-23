@@ -59,4 +59,8 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="tote" body2="lid_front"/>
+    <exclude body1="tote" body2="lid_back"/>
+  </contact>
 </mujoco>

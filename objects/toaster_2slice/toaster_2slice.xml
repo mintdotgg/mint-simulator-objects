@@ -83,4 +83,10 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="lever"/>
+    <exclude body1="body" body2="knob_browning"/>
+    <exclude body1="body" body2="button_cancel"/>
+    <exclude body1="body" body2="crumb_tray"/>
+  </contact>
 </mujoco>

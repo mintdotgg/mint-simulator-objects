@@ -108,4 +108,11 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="door"/>
+    <exclude body1="body" body2="turntable"/>
+    <exclude body1="body" body2="knob_power"/>
+    <exclude body1="body" body2="knob_timer"/>
+    <exclude body1="body" body2="button_start"/>
+  </contact>
 </mujoco>

@@ -110,4 +110,9 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="door_fridge"/>
+    <exclude body1="body" body2="door_freezer"/>
+    <exclude body1="body" body2="crisper"/>
+  </contact>
 </mujoco>

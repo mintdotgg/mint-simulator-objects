@@ -128,4 +128,13 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="knob_1"/>
+    <exclude body1="body" body2="knob_2"/>
+    <exclude body1="body" body2="knob_3"/>
+    <exclude body1="body" body2="knob_4"/>
+    <exclude body1="body" body2="door"/>
+    <exclude body1="body" body2="rack"/>
+    <exclude body1="body" body2="drawer"/>
+  </contact>
 </mujoco>

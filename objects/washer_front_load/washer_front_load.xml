@@ -169,4 +169,11 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="drum"/>
+    <exclude body1="body" body2="door"/>
+    <exclude body1="body" body2="soap_drawer"/>
+    <exclude body1="body" body2="knob_program"/>
+    <exclude body1="body" body2="button_start"/>
+  </contact>
 </mujoco>

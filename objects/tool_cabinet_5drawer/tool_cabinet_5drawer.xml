@@ -205,4 +205,15 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="body" body2="drawer_5"/>
+    <exclude body1="body" body2="drawer_4"/>
+    <exclude body1="body" body2="drawer_3"/>
+    <exclude body1="body" body2="drawer_2"/>
+    <exclude body1="body" body2="drawer_1"/>
+    <exclude body1="body" body2="wheel_left_front"/>
+    <exclude body1="body" body2="caster_front"/>
+    <exclude body1="body" body2="wheel_left_rear"/>
+    <exclude body1="body" body2="caster_rear"/>
+  </contact>
 </mujoco>

@@ -64,4 +64,10 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="box" body2="flap_front"/>
+    <exclude body1="box" body2="flap_back"/>
+    <exclude body1="box" body2="flap_left"/>
+    <exclude body1="box" body2="flap_right"/>
+  </contact>
 </mujoco>

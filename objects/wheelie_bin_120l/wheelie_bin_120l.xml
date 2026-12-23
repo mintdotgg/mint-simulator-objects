@@ -75,4 +75,9 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="bin" body2="lid"/>
+    <exclude body1="bin" body2="wheel_left"/>
+    <exclude body1="bin" body2="wheel_right"/>
+  </contact>
 </mujoco>

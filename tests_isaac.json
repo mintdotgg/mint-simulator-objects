@@ -2257,6 +2257,50 @@
     "ok": true
    }
   ],
+  "wire_12awg_300mm": [
+   {
+    "test": "loads as one articulation with every joint",
+    "value": 59.0,
+    "unit": "joints",
+    "need": "59",
+    "ok": true
+   },
+   {
+    "test": "mass",
+    "value": 0.0108,
+    "unit": "kg",
+    "need": "0.0108",
+    "ok": true
+   },
+   {
+    "test": "held at one end, it stays straight under its own weight",
+    "value": 0.1065,
+    "unit": "mm of sag over 300 mm",
+    "need": "< 6",
+    "ok": true
+   },
+   {
+    "test": "a 0.3 N push at the tip does not bend it",
+    "value": 2.9509,
+    "unit": "mm at the tip",
+    "need": "< 12",
+    "ok": true
+   },
+   {
+    "test": "a stronger push bends it",
+    "value": 220.8121,
+    "unit": "mm sideways",
+    "need": "> 150",
+    "ok": true
+   },
+   {
+    "test": "it stays bent when let go",
+    "value": 0.0,
+    "unit": "mm of creep in 2 s",
+    "need": "< 4",
+    "ok": true
+   }
+  ],
   "battery_cell_4680": [
    {
     "test": "mass",
@@ -2355,6 +2399,6 @@
    }
   ]
  },
- "passed": 327,
- "total": 327
+ "passed": 333,
+ "total": 333
 }

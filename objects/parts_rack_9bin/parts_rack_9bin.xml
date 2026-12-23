@@ -194,4 +194,15 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="frame" body2="bin_1"/>
+    <exclude body1="frame" body2="bin_2"/>
+    <exclude body1="frame" body2="bin_3"/>
+    <exclude body1="frame" body2="bin_4"/>
+    <exclude body1="frame" body2="bin_5"/>
+    <exclude body1="frame" body2="bin_6"/>
+    <exclude body1="frame" body2="bin_7"/>
+    <exclude body1="frame" body2="bin_8"/>
+    <exclude body1="frame" body2="bin_9"/>
+  </contact>
 </mujoco>

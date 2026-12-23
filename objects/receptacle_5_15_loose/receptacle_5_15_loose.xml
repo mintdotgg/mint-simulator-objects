@@ -286,4 +286,14 @@
     <tendon tendon1="screw_4_turn_moves_screw_4_travel" solref="0.004 1" solimp="0.98 0.999 0.0001"/>
     <tendon tendon1="screw_5_turn_moves_screw_5_travel" solref="0.004 1" solimp="0.98 0.999 0.0001"/>
   </equality>
+  <contact>
+    <exclude body1="receptacle" body2="contact_top_neutral"/>
+    <exclude body1="receptacle" body2="contact_top_hot"/>
+    <exclude body1="receptacle" body2="contact_top_ground"/>
+    <exclude body1="receptacle" body2="contact_bottom_neutral"/>
+    <exclude body1="receptacle" body2="contact_bottom_hot"/>
+    <exclude body1="receptacle" body2="contact_bottom_ground"/>
+    <exclude body1="receptacle" body2="tab_hot"/>
+    <exclude body1="receptacle" body2="tab_neutral"/>
+  </contact>
 </mujoco>

@@ -1,6 +1,6 @@
 # Simulator objects
 
-32 objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
+33 objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
 carry. Each one has the size of a real one, with masses, friction, collision shapes and, where the real one
 moves, working joints, and comes as **MJCF, URDF,
 OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim, and the measured values are in this repository.
@@ -8,6 +8,15 @@ OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac S
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
 [See them move in the browser](https://mint.gg/made-to-order) · [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip)
+
+|  |  |
+|:-:|:-:|
+| <img src="examples/franka_plug.webp" width="420" alt="A robot arm pushes a grounded plug into a wall outlet and lets go"> | <img src="examples/franka_cells.webp" width="420" alt="A robot arm picks up two loose battery cells and puts them into the empty pockets of a tray"> |
+| <img src="examples/wiring_parts.webp" width="420" alt="A screwdriver backs a terminal screw out, pliers bend a brass tab, and a copper wire is bent round a post"> | A driver bit backs a terminal screw out by five turns, pliers bend the side tab, and the wire goes round a post and stays bent. The script is [`examples/wiring_demo.py`](examples/wiring_demo.py). |
+
+A Franka Panda from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) plugs in the plug and loads two cells into
+the tray. The plug starts between its fingers. The poses are scripted; the contacts are ordinary MuJoCo contacts, and nothing is attached
+or moved by hand. The script is [`examples/franka_demo.py`](examples/franka_demo.py).
 
 |  |  |  |  |
 |:-:|:-:|:-:|:-:|
@@ -18,7 +27,8 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 | <a href="objects/laptop_14in"><img src="images/laptop_14in.webp" width="200" alt="14-inch laptop"></a><br>[14-inch laptop](objects/laptop_14in) | <a href="objects/office_chair"><img src="images/office_chair.webp" width="200" alt="Office chair on five casters"></a><br>[Office chair on five casters](objects/office_chair) | <a href="objects/breaker_panel"><img src="images/breaker_panel.webp" width="200" alt="Electrical panel with 12 breakers"></a><br>[Electrical panel with 12 breakers](objects/breaker_panel) | <a href="objects/exit_door_push_bar"><img src="images/exit_door_push_bar.webp" width="200" alt="Steel exit door with a push bar"></a><br>[Steel exit door with a push bar](objects/exit_door_push_bar) |
 | <a href="objects/bench_vise"><img src="images/bench_vise.webp" width="200" alt="Bench vise, 4 in jaws"></a><br>[Bench vise](objects/bench_vise) | <a href="objects/wheelie_bin_120l"><img src="images/wheelie_bin_120l.webp" width="200" alt="Wheeled bin, 120 litres"></a><br>[Wheeled bin](objects/wheelie_bin_120l) | <a href="objects/electric_kettle"><img src="images/electric_kettle.webp" width="200" alt="Electric kettle, 1.7 litres"></a><br>[Electric kettle](objects/electric_kettle) | <a href="objects/parts_rack_9bin"><img src="images/parts_rack_9bin.webp" width="200" alt="Parts rack with nine pull-out bins"></a><br>[Parts rack with nine pull-out bins](objects/parts_rack_9bin) |
 | <a href="objects/sliding_window"><img src="images/sliding_window.webp" width="200" alt="Sliding window with a latch"></a><br>[Sliding window with a latch](objects/sliding_window) | <a href="objects/outlet_duplex_5_15"><img src="images/outlet_duplex_5_15.webp" width="200" alt="Duplex wall outlet with sprung contacts"></a><br>[Duplex wall outlet with sprung contacts](objects/outlet_duplex_5_15) | <a href="objects/plug_nema_5_15"><img src="images/plug_nema_5_15.webp" width="200" alt="Grounded plug for the wall outlet"></a><br>[Grounded plug for the wall outlet](objects/plug_nema_5_15) | <a href="objects/receptacle_5_15_loose"><img src="images/receptacle_5_15_loose.webp" width="200" alt="Loose duplex receptacle with driven screws and break-off tabs"></a><br>[Loose duplex receptacle with driven screws and break-off tabs](objects/receptacle_5_15_loose) |
-| <a href="objects/driver_bit_cross"><img src="images/driver_bit_cross.webp" width="200" alt="Quarter-inch driver bit that fits the terminal screws"></a><br>[Quarter-inch driver bit that fits the terminal screws](objects/driver_bit_cross) | <a href="objects/battery_cell_4680"><img src="images/battery_cell_4680.webp" width="200" alt="Cylindrical battery cell, 46 x 80 mm"></a><br>[Cylindrical battery cell](objects/battery_cell_4680) | <a href="objects/cell_tray_20"><img src="images/cell_tray_20.webp" width="200" alt="Tray for 20 cylindrical cells"></a><br>[Tray for 20 cylindrical cells](objects/cell_tray_20) | <a href="objects/window_double_hung_36x60"><img src="images/window_double_hung_36x60.webp" width="200" alt="Double-hung window, 36 x 60 in"></a><br>[Double-hung window](objects/window_double_hung_36x60) |
+| <a href="objects/driver_bit_cross"><img src="images/driver_bit_cross.webp" width="200" alt="Quarter-inch driver bit that fits the terminal screws"></a><br>[Quarter-inch driver bit that fits the terminal screws](objects/driver_bit_cross) | <a href="objects/wire_12awg_300mm"><img src="images/wire_12awg_300mm.webp" width="200" alt="Solid copper wire, 12 AWG, 300 mm, that bends and stays bent"></a><br>[Solid copper wire](objects/wire_12awg_300mm) | <a href="objects/battery_cell_4680"><img src="images/battery_cell_4680.webp" width="200" alt="Cylindrical battery cell, 46 x 80 mm"></a><br>[Cylindrical battery cell](objects/battery_cell_4680) | <a href="objects/cell_tray_20"><img src="images/cell_tray_20.webp" width="200" alt="Tray for 20 cylindrical cells"></a><br>[Tray for 20 cylindrical cells](objects/cell_tray_20) |
+| <a href="objects/window_double_hung_36x60"><img src="images/window_double_hung_36x60.webp" width="200" alt="Double-hung window, 36 x 60 in"></a><br>[Double-hung window](objects/window_double_hung_36x60) |  |  |  |
 
 ## Use them
 
@@ -89,6 +99,7 @@ base and the mesh paths.
 | [`plug_nema_5_15`](objects/plug_nema_5_15) | Grounded plug for the wall outlet | 25 × 115 × 27 | 0.05 | 0 | Blades 6.3 x 1.5 mm, 12.7 mm apart, round ground pin 11.9 mm below them. |
 | [`receptacle_5_15_loose`](objects/receptacle_5_15_loose) | Loose duplex receptacle with driven screws and break-off tabs | 46 × 34 × 104 | 0.08 | 16 | Each terminal screw turns five times and backs out 0.79 mm per turn, as an 8-32 screw does. Its cross recess is a real opening, so a driver bit can turn it. In Isaac Sim the two side tabs break off at 0.15 N m. In MuJoCo they bend at 0.15 N m and stay bent. The mounting strap has two open screw holes, 83.3 mm apart. |
 | [`driver_bit_cross`](objects/driver_bit_cross) | Quarter-inch driver bit that fits the terminal screws | 7 × 6 × 50 | 0.02 | 0 | The cross tip has 0.13 mm of play on each side in the screw's recess. The tip is at the origin and points down. |
+| [`wire_12awg_300mm`](objects/wire_12awg_300mm) | Solid copper wire, 12 AWG, 300 mm, that bends and stays bent | 302 × 3 × 3 | 0.01 | 59 | Sixty 5 mm pieces joined by hinges that give at 0.14 N m, an estimate for soft 12 AWG copper, and stay where they are. Change one number per joint for another gauge. Both ends are stripped for 15 mm. It does not spring back, and the insulation cannot be cut or stripped. |
 | [`battery_cell_4680`](objects/battery_cell_4680) | Cylindrical battery cell, 46 x 80 mm | 46 × 46 × 80 | 0.36 | 0 | 46 mm across, 80 mm tall, 355 g. |
 | [`cell_tray_20`](objects/cell_tray_20) | Tray for 20 cylindrical cells | 324 × 214 × 48 | 0.62 | 0 | 20 square pockets, 48 mm wide: a 46 mm cell drops in with 1 mm to spare on each side. Handles on both ends, wide enough for a gripper or a gloved hand. |
 | [`window_double_hung_36x60`](objects/window_double_hung_36x60) | Double-hung window, 36 x 60 in | 1,074 × 143 × 1,644 | 41.56 | 3 | Both sashes slide and stay where you leave them, as with a balance spring. The lower sash cannot lift until the lock is turned. |
@@ -116,6 +127,7 @@ the front faces +Z. Floor objects have their origin on the floor.
   the outlet's upper socket, put it at x = 0, z = 22.55 mm.
 - The loose receptacle's origin is at its centre and the plug's is on its face, so raise them 52 mm and 19 mm before you put them on
   a floor.
+- The wire starts at its origin and runs along +X. Raise it 2 mm before you put it on a floor.
 - To fill the cell tray, put cells at z = 8 mm in its frame, on a 52.5 mm grid.
 
 ## Tests
@@ -151,24 +163,28 @@ the front faces +Z. Floor objects have their origin on the floor.
 | Grounded plug for the wall outlet | 6 of 6 | 2 of 2 | 0 failures, 0 warnings |
 | Loose duplex receptacle with driven screws and break-off tabs | 46 of 46 | 28 of 28 | 0 failures, 1 warning |
 | Quarter-inch driver bit that fits the terminal screws | 6 of 6 | 2 of 2 | 0 failures, 0 warnings |
+| Solid copper wire, 12 AWG, 300 mm, that bends and stays bent | 11 of 11 | 6 of 6 | 0 failures, 0 warnings |
 | Cylindrical battery cell, 46 x 80 mm | 8 of 8 | 2 of 2 | 0 failures, 0 warnings |
 | Tray for 20 cylindrical cells | 10 of 10 | 2 of 2 | 0 failures, 1 warning |
 | Double-hung window, 36 x 60 in | 19 of 19 | 9 of 9 | 0 failures, 0 warnings |
 
-MuJoCo 4.2.0: 688 of 688. Isaac Sim 5.1.0.rc.19.5, PhysX: 327 of 327. The validator's warnings are about vertices that touch between separate solid parts and tiny triangles in the lettering.
+MuJoCo 4.2.0: 699 of 699. Isaac Sim 5.1.0.rc.19.5, PhysX: 333 of 333. The validator's warnings are about vertices that touch between separate solid parts and tiny triangles in the lettering.
 
 `tests_mujoco.json` and `tests_isaac.json` hold every measured value and its limit. The validator ran with all its default rules.
 
-Forces and loads are measured in MuJoCo, with set forces and plain blocks as loads, not with a robot arm, at a time step of 2 ms (1 ms
-for the driver bit). The Isaac Sim tests run PhysX on the CPU, at 240 steps a second with the TGS solver. They check that each object
+Forces and loads are measured in MuJoCo, with set forces and plain blocks as loads, at a time step of 2 ms (1 ms for the driver bit).
+The films above are examples, not part of the tests.
+
+The Isaac Sim tests run PhysX on the CPU, at 240 steps a second with the TGS solver. They check that each object
 loads and comes to rest, that its joints move through their range and back, and that the entry door stays latched. For the loose
 receptacle they also turn its screws out and snap one tab off.
 
 ## Good to know
 
 - The files hold no floor. Twelve objects are fixed in place: both doors, both windows, the wall outlet, both electrical panels, the
-  pipe, the tap, the vise, the dishwasher and the kitchen cabinet. The other 20 are loose and fall unless your scene has a floor. In
+  pipe, the tap, the vise, the dishwasher and the kitchen cabinet. The other 21 are loose and fall unless your scene has a floor. In
   Isaac Sim, add a ground plane.
+- To bolt a loose object down in MuJoCo, delete its free joint. Its doors, drawers and buttons move as before: we tried every one.
 - The tests cover the MJCF and USD files. The URDF files have not been run in a simulator. Load the 12 fixed objects with a fixed base
   (`useFixedBase=True` in PyBullet). Mesh paths are relative to the file, and RViz needs them as `package://` or `file://`. Parts that
   follow another part use `<mimic>`, which PyBullet ignores.
@@ -187,6 +203,8 @@ receptacle they also turn its screws out and snap one tab off.
 - The terminal screws of the loose receptacle back out 0.79 mm per turn, up to five turns, like a real 8-32 screw. The driver bit
   fits their cross recess: put its tip on the head and turn. The two side tabs snap off at 0.15 N m in USD (`physics:breakTorque`).
   In MuJoCo they bend at 0.15 N m and stay bent, and in URDF they are fixed. 0.15 N m is an estimate for scored brass, 0.8 mm thick.
+- The wire is a chain of 60 short pieces. Each hinge gives at 0.14 N m and stays where it is, an estimate for soft 12 AWG copper. It
+  does not spring back and cannot be cut or stripped. In URDF its hinges have friction, which some tools ignore.
 - The sashes of the double-hung window stay where you leave them, as with a balance spring. That is done by switching gravity off for
   the two sashes (`gravcomp` in MuJoCo, `disableGravity` in USD). URDF cannot say this, so there the upper sash slides down.
 - Not modelled: water and gas, electricity, the magnetic pull of a fridge door, door closers, and soft cushions. The E-stop springs

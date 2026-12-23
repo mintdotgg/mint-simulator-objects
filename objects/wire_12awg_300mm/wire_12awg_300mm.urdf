@@ -1,0 +1,1681 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="wire_12awg_300mm">
+  <material name="copper">
+    <color rgba="0.7803922 0.4823529 0.2901961 1"/>
+  </material>
+  <material name="wire_jacket">
+    <color rgba="0.1098039 0.1137255 0.1254902 1"/>
+  </material>
+  <link name="w00">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w00__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w00__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w00_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="w01">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w01__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w01__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w01_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_01" type="revolute">
+    <parent link="w00"/>
+    <child link="w01"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w02">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w02__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w02__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w02_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_02" type="revolute">
+    <parent link="w01"/>
+    <child link="w02"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w03">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w03__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w03__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w03_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_03" type="revolute">
+    <parent link="w02"/>
+    <child link="w03"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w04">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w04__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w04__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w04_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_04" type="revolute">
+    <parent link="w03"/>
+    <child link="w04"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w05">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w05__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w05__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w05_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_05" type="revolute">
+    <parent link="w04"/>
+    <child link="w05"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w06">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w06__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w06__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w06_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_06" type="revolute">
+    <parent link="w05"/>
+    <child link="w06"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w07">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w07__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w07__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w07_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_07" type="revolute">
+    <parent link="w06"/>
+    <child link="w07"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w08">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w08__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w08__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w08_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_08" type="revolute">
+    <parent link="w07"/>
+    <child link="w08"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w09">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w09__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w09__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w09_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_09" type="revolute">
+    <parent link="w08"/>
+    <child link="w09"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w10">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w10__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w10__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w10_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_10" type="revolute">
+    <parent link="w09"/>
+    <child link="w10"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w11">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w11__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w11__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w11_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_11" type="revolute">
+    <parent link="w10"/>
+    <child link="w11"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w12">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w12__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w12__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w12_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_12" type="revolute">
+    <parent link="w11"/>
+    <child link="w12"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w13">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w13__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w13__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w13_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_13" type="revolute">
+    <parent link="w12"/>
+    <child link="w13"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w14">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w14__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w14__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w14_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_14" type="revolute">
+    <parent link="w13"/>
+    <child link="w14"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w15">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w15__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w15__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w15_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_15" type="revolute">
+    <parent link="w14"/>
+    <child link="w15"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w16">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w16__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w16__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w16_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_16" type="revolute">
+    <parent link="w15"/>
+    <child link="w16"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w17">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w17__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w17__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w17_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_17" type="revolute">
+    <parent link="w16"/>
+    <child link="w17"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w18">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w18__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w18__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w18_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_18" type="revolute">
+    <parent link="w17"/>
+    <child link="w18"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w19">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w19__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w19__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w19_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_19" type="revolute">
+    <parent link="w18"/>
+    <child link="w19"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w20">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w20__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w20__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w20_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_20" type="revolute">
+    <parent link="w19"/>
+    <child link="w20"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w21">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w21__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w21__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w21_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_21" type="revolute">
+    <parent link="w20"/>
+    <child link="w21"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w22">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w22__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w22__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w22_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_22" type="revolute">
+    <parent link="w21"/>
+    <child link="w22"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w23">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w23__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w23__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w23_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_23" type="revolute">
+    <parent link="w22"/>
+    <child link="w23"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w24">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w24__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w24__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w24_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_24" type="revolute">
+    <parent link="w23"/>
+    <child link="w24"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w25">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w25__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w25__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w25_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_25" type="revolute">
+    <parent link="w24"/>
+    <child link="w25"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w26">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w26__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w26__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w26_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_26" type="revolute">
+    <parent link="w25"/>
+    <child link="w26"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w27">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w27__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w27__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w27_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_27" type="revolute">
+    <parent link="w26"/>
+    <child link="w27"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w28">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w28__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w28__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w28_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_28" type="revolute">
+    <parent link="w27"/>
+    <child link="w28"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w29">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w29__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w29__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w29_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_29" type="revolute">
+    <parent link="w28"/>
+    <child link="w29"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w30">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w30__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w30__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w30_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_30" type="revolute">
+    <parent link="w29"/>
+    <child link="w30"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w31">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w31__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w31__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w31_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_31" type="revolute">
+    <parent link="w30"/>
+    <child link="w31"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w32">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w32__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w32__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w32_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_32" type="revolute">
+    <parent link="w31"/>
+    <child link="w32"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w33">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w33__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w33__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w33_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_33" type="revolute">
+    <parent link="w32"/>
+    <child link="w33"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w34">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w34__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w34__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w34_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_34" type="revolute">
+    <parent link="w33"/>
+    <child link="w34"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w35">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w35__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w35__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w35_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_35" type="revolute">
+    <parent link="w34"/>
+    <child link="w35"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w36">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w36__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w36__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w36_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_36" type="revolute">
+    <parent link="w35"/>
+    <child link="w36"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w37">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w37__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w37__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w37_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_37" type="revolute">
+    <parent link="w36"/>
+    <child link="w37"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w38">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w38__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w38__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w38_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_38" type="revolute">
+    <parent link="w37"/>
+    <child link="w38"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w39">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w39__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w39__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w39_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_39" type="revolute">
+    <parent link="w38"/>
+    <child link="w39"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w40">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w40__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w40__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w40_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_40" type="revolute">
+    <parent link="w39"/>
+    <child link="w40"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w41">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w41__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w41__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w41_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_41" type="revolute">
+    <parent link="w40"/>
+    <child link="w41"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w42">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w42__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w42__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w42_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_42" type="revolute">
+    <parent link="w41"/>
+    <child link="w42"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w43">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w43__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w43__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w43_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_43" type="revolute">
+    <parent link="w42"/>
+    <child link="w43"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w44">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w44__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w44__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w44_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_44" type="revolute">
+    <parent link="w43"/>
+    <child link="w44"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w45">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w45__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w45__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w45_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_45" type="revolute">
+    <parent link="w44"/>
+    <child link="w45"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w46">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w46__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w46__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w46_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_46" type="revolute">
+    <parent link="w45"/>
+    <child link="w46"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w47">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w47__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w47__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w47_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_47" type="revolute">
+    <parent link="w46"/>
+    <child link="w47"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w48">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w48__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w48__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w48_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_48" type="revolute">
+    <parent link="w47"/>
+    <child link="w48"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w49">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w49__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w49__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w49_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_49" type="revolute">
+    <parent link="w48"/>
+    <child link="w49"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w50">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w50__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w50__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w50_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_50" type="revolute">
+    <parent link="w49"/>
+    <child link="w50"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w51">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w51__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w51__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w51_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_51" type="revolute">
+    <parent link="w50"/>
+    <child link="w51"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w52">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w52__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w52__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w52_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_52" type="revolute">
+    <parent link="w51"/>
+    <child link="w52"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w53">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w53__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w53__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w53_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_53" type="revolute">
+    <parent link="w52"/>
+    <child link="w53"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w54">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w54__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w54__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w54_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_54" type="revolute">
+    <parent link="w53"/>
+    <child link="w54"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w55">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w55__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w55__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w55_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_55" type="revolute">
+    <parent link="w54"/>
+    <child link="w55"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w56">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001833218"/>
+      <inertia ixx="2.342968e-10" ixy="0" ixz="-4.298294e-26" iyy="9.362614e-10" iyz="0" izz="9.362614e-10"/>
+    </inertial>
+    <visual name="w56__wire_jacket">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w56__wire_jacket.obj"/>
+      </geometry>
+      <material name="wire_jacket"/>
+    </visual>
+    <collision name="w56_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.00165" length="0.0083"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_56" type="revolute">
+    <parent link="w55"/>
+    <child link="w56"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w57">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w57__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w57__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w57_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_57" type="revolute">
+    <parent link="w56"/>
+    <child link="w57"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w58">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w58__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w58__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w58_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_58" type="revolute">
+    <parent link="w57"/>
+    <child link="w58"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+  <link name="w59">
+    <inertial>
+      <origin xyz="0.0025 0 0" rpy="0 0 0"/>
+      <mass value="0.0001478685"/>
+      <inertia ixx="7.434233e-11" ixy="0" ixz="-2.882921e-26" iyy="5.45159e-10" iyz="0" izz="5.45159e-10"/>
+    </inertial>
+    <visual name="w59__copper">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/w59__copper.obj"/>
+      </geometry>
+      <material name="copper"/>
+    </visual>
+    <collision name="w59_col0">
+      <origin xyz="0.0025 0 0" rpy="0 1.570796 0"/>
+      <geometry>
+        <cylinder radius="0.001025" length="0.00705"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="bend_59" type="revolute">
+    <parent link="w58"/>
+    <child link="w59"/>
+    <origin xyz="0.005 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="2" velocity="20" lower="-0.8726646" upper="0.8726646"/>
+    <dynamics damping="0.0002" friction="0.14"/>
+  </joint>
+</robot>

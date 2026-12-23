@@ -4616,6 +4616,85 @@
     "ok": true
    }
   ],
+  "wire_12awg_300mm": [
+   {
+    "test": "loads without warnings",
+    "value": 0.0,
+    "unit": "warnings",
+    "need": "0",
+    "ok": true
+   },
+   {
+    "test": "total mass",
+    "value": 0.0108,
+    "unit": "kg",
+    "need": "same as asset.json, 0.01079",
+    "ok": true
+   },
+   {
+    "test": "stays still for 3 s after settling",
+    "value": 0.0026,
+    "unit": "mm or mrad",
+    "need": "< 0.5",
+    "ok": true
+   },
+   {
+    "test": "closed parts stay closed at rest",
+    "value": 0.0033,
+    "unit": "mm or mrad",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "deepest overlap between its own parts",
+    "value": 0.0,
+    "unit": "mm",
+    "need": "< 0.8",
+    "ok": true
+   },
+   {
+    "test": "held at one end, it stays straight under its own weight",
+    "value": 0.5148,
+    "unit": "mm of sag over 300 mm",
+    "need": "< 6",
+    "ok": true
+   },
+   {
+    "test": "a 0.3 N push at the tip does not bend it",
+    "value": 1.9051,
+    "unit": "mm at the tip",
+    "need": "< 12",
+    "ok": true
+   },
+   {
+    "test": "a stronger push bends it",
+    "value": 215.3037,
+    "unit": "mm sideways",
+    "need": "> 150",
+    "ok": true
+   },
+   {
+    "test": "it stays bent when let go",
+    "value": 0.4588,
+    "unit": "mm of creep in 2 s",
+    "need": "< 4",
+    "ok": true
+   },
+   {
+    "test": "sharpest bend in one joint",
+    "value": 19.9855,
+    "unit": "deg",
+    "need": "< 51",
+    "ok": true
+   },
+   {
+    "test": "dropped on a table, it lies down (a round wire may still roll slowly)",
+    "value": 0.0022,
+    "unit": "mm/s",
+    "need": "< 5",
+    "ok": true
+   }
+  ],
   "battery_cell_4680": [
    {
     "test": "loads without warnings",
@@ -4882,6 +4961,6 @@
    }
   ]
  },
- "passed": 688,
- "total": 688
+ "passed": 699,
+ "total": 699
 }

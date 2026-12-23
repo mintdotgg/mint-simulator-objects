@@ -1,0 +1,442 @@
+<mujoco model="wire_12awg_300mm">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="copper" specular="0.5" shininess="0.72" metallic="1" roughness="0.28" rgba="0.7803922 0.4823529 0.2901961 1"/>
+    <material name="wire_jacket" specular="0.5" shininess="0.58" metallic="0" roughness="0.42" rgba="0.1098039 0.1137255 0.1254902 1"/>
+    <mesh name="w00__copper" file="w00__copper.obj" inertia="shell"/>
+    <mesh name="w01__copper" file="w01__copper.obj" inertia="shell"/>
+    <mesh name="w02__copper" file="w02__copper.obj" inertia="shell"/>
+    <mesh name="w03__wire_jacket" file="w03__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w04__wire_jacket" file="w04__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w05__wire_jacket" file="w05__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w06__wire_jacket" file="w06__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w07__wire_jacket" file="w07__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w08__wire_jacket" file="w08__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w09__wire_jacket" file="w09__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w10__wire_jacket" file="w10__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w11__wire_jacket" file="w11__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w12__wire_jacket" file="w12__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w13__wire_jacket" file="w13__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w14__wire_jacket" file="w14__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w15__wire_jacket" file="w15__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w16__wire_jacket" file="w16__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w17__wire_jacket" file="w17__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w18__wire_jacket" file="w18__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w19__wire_jacket" file="w19__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w20__wire_jacket" file="w20__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w21__wire_jacket" file="w21__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w22__wire_jacket" file="w22__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w23__wire_jacket" file="w23__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w24__wire_jacket" file="w24__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w25__wire_jacket" file="w25__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w26__wire_jacket" file="w26__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w27__wire_jacket" file="w27__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w28__wire_jacket" file="w28__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w29__wire_jacket" file="w29__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w30__wire_jacket" file="w30__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w31__wire_jacket" file="w31__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w32__wire_jacket" file="w32__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w33__wire_jacket" file="w33__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w34__wire_jacket" file="w34__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w35__wire_jacket" file="w35__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w36__wire_jacket" file="w36__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w37__wire_jacket" file="w37__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w38__wire_jacket" file="w38__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w39__wire_jacket" file="w39__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w40__wire_jacket" file="w40__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w41__wire_jacket" file="w41__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w42__wire_jacket" file="w42__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w43__wire_jacket" file="w43__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w44__wire_jacket" file="w44__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w45__wire_jacket" file="w45__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w46__wire_jacket" file="w46__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w47__wire_jacket" file="w47__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w48__wire_jacket" file="w48__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w49__wire_jacket" file="w49__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w50__wire_jacket" file="w50__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w51__wire_jacket" file="w51__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w52__wire_jacket" file="w52__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w53__wire_jacket" file="w53__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w54__wire_jacket" file="w54__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w55__wire_jacket" file="w55__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w56__wire_jacket" file="w56__wire_jacket.obj" inertia="shell"/>
+    <mesh name="w57__copper" file="w57__copper.obj" inertia="shell"/>
+    <mesh name="w58__copper" file="w58__copper.obj" inertia="shell"/>
+    <mesh name="w59__copper" file="w59__copper.obj" inertia="shell"/>
+  </asset>
+  <worldbody>
+    <body name="w00" pos="0 0 0">
+      <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+      <freejoint name="wire_12awg_300mm_free"/>
+      <geom mesh="w00__copper" material="copper" class="visual"/>
+      <geom name="w00_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+      <body name="w01" pos="0.005 0 0">
+        <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+        <joint name="bend_01" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+        <geom mesh="w01__copper" material="copper" class="visual"/>
+        <geom name="w01_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+        <body name="w02" pos="0.005 0 0">
+          <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+          <joint name="bend_02" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+          <geom mesh="w02__copper" material="copper" class="visual"/>
+          <geom name="w02_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+          <body name="w03" pos="0.005 0 0">
+            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+            <joint name="bend_03" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+            <geom mesh="w03__wire_jacket" material="wire_jacket" class="visual"/>
+            <geom name="w03_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+            <body name="w04" pos="0.005 0 0">
+              <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+              <joint name="bend_04" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+              <geom mesh="w04__wire_jacket" material="wire_jacket" class="visual"/>
+              <geom name="w04_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+              <body name="w05" pos="0.005 0 0">
+                <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                <joint name="bend_05" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                <geom mesh="w05__wire_jacket" material="wire_jacket" class="visual"/>
+                <geom name="w05_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                <body name="w06" pos="0.005 0 0">
+                  <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                  <joint name="bend_06" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                  <geom mesh="w06__wire_jacket" material="wire_jacket" class="visual"/>
+                  <geom name="w06_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                  <body name="w07" pos="0.005 0 0">
+                    <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                    <joint name="bend_07" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                    <geom mesh="w07__wire_jacket" material="wire_jacket" class="visual"/>
+                    <geom name="w07_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                    <body name="w08" pos="0.005 0 0">
+                      <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                      <joint name="bend_08" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                      <geom mesh="w08__wire_jacket" material="wire_jacket" class="visual"/>
+                      <geom name="w08_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                      <body name="w09" pos="0.005 0 0">
+                        <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                        <joint name="bend_09" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                        <geom mesh="w09__wire_jacket" material="wire_jacket" class="visual"/>
+                        <geom name="w09_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                        <body name="w10" pos="0.005 0 0">
+                          <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                          <joint name="bend_10" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                          <geom mesh="w10__wire_jacket" material="wire_jacket" class="visual"/>
+                          <geom name="w10_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                          <body name="w11" pos="0.005 0 0">
+                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                            <joint name="bend_11" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                            <geom mesh="w11__wire_jacket" material="wire_jacket" class="visual"/>
+                            <geom name="w11_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                            <body name="w12" pos="0.005 0 0">
+                              <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                              <joint name="bend_12" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                              <geom mesh="w12__wire_jacket" material="wire_jacket" class="visual"/>
+                              <geom name="w12_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                              <body name="w13" pos="0.005 0 0">
+                                <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                <joint name="bend_13" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                <geom mesh="w13__wire_jacket" material="wire_jacket" class="visual"/>
+                                <geom name="w13_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                <body name="w14" pos="0.005 0 0">
+                                  <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                  <joint name="bend_14" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                  <geom mesh="w14__wire_jacket" material="wire_jacket" class="visual"/>
+                                  <geom name="w14_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                  <body name="w15" pos="0.005 0 0">
+                                    <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                    <joint name="bend_15" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                    <geom mesh="w15__wire_jacket" material="wire_jacket" class="visual"/>
+                                    <geom name="w15_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                    <body name="w16" pos="0.005 0 0">
+                                      <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                      <joint name="bend_16" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                      <geom mesh="w16__wire_jacket" material="wire_jacket" class="visual"/>
+                                      <geom name="w16_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                      <body name="w17" pos="0.005 0 0">
+                                        <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                        <joint name="bend_17" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                        <geom mesh="w17__wire_jacket" material="wire_jacket" class="visual"/>
+                                        <geom name="w17_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                        <body name="w18" pos="0.005 0 0">
+                                          <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                          <joint name="bend_18" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                          <geom mesh="w18__wire_jacket" material="wire_jacket" class="visual"/>
+                                          <geom name="w18_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                          <body name="w19" pos="0.005 0 0">
+                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                            <joint name="bend_19" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                            <geom mesh="w19__wire_jacket" material="wire_jacket" class="visual"/>
+                                            <geom name="w19_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                            <body name="w20" pos="0.005 0 0">
+                                              <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                              <joint name="bend_20" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                              <geom mesh="w20__wire_jacket" material="wire_jacket" class="visual"/>
+                                              <geom name="w20_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                              <body name="w21" pos="0.005 0 0">
+                                                <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                <joint name="bend_21" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                <geom mesh="w21__wire_jacket" material="wire_jacket" class="visual"/>
+                                                <geom name="w21_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                <body name="w22" pos="0.005 0 0">
+                                                  <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                  <joint name="bend_22" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                  <geom mesh="w22__wire_jacket" material="wire_jacket" class="visual"/>
+                                                  <geom name="w22_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                  <body name="w23" pos="0.005 0 0">
+                                                    <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                    <joint name="bend_23" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                    <geom mesh="w23__wire_jacket" material="wire_jacket" class="visual"/>
+                                                    <geom name="w23_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                    <body name="w24" pos="0.005 0 0">
+                                                      <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                      <joint name="bend_24" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                      <geom mesh="w24__wire_jacket" material="wire_jacket" class="visual"/>
+                                                      <geom name="w24_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                      <body name="w25" pos="0.005 0 0">
+                                                        <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                        <joint name="bend_25" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                        <geom mesh="w25__wire_jacket" material="wire_jacket" class="visual"/>
+                                                        <geom name="w25_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                        <body name="w26" pos="0.005 0 0">
+                                                          <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                          <joint name="bend_26" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                          <geom mesh="w26__wire_jacket" material="wire_jacket" class="visual"/>
+                                                          <geom name="w26_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                          <body name="w27" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_27" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w27__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w27_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w28" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_28" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w28__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w28_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w29" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_29" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w29__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w29_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w30" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_30" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w30__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w30_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w31" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_31" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w31__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w31_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w32" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_32" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w32__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w32_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w33" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_33" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w33__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w33_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w34" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_34" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w34__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w34_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w35" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_35" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w35__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w35_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w36" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_36" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w36__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w36_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w37" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_37" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w37__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w37_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w38" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_38" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w38__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w38_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w39" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_39" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w39__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w39_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w40" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_40" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w40__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w40_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w41" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_41" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w41__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w41_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w42" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_42" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w42__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w42_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w43" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_43" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w43__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w43_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w44" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_44" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w44__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w44_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w45" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_45" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w45__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w45_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w46" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_46" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w46__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w46_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w47" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_47" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w47__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w47_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w48" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_48" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w48__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w48_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w49" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_49" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w49__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w49_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w50" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_50" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w50__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w50_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w51" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_51" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w51__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w51_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w52" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_52" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w52__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w52_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w53" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_53" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w53__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w53_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w54" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_54" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w54__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w54_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w55" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_55" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w55__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w55_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w56" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001833218" fullinertia="2.342968e-10 9.362614e-10 9.362614e-10 0 -4.298294e-26 0"/>
+                                                            <joint name="bend_56" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w56__wire_jacket" material="wire_jacket" class="visual"/>
+                                                            <geom name="w56_col0" friction="0.45 0.005 0.0001" type="capsule" size="0.00165 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w57" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+                                                            <joint name="bend_57" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w57__copper" material="copper" class="visual"/>
+                                                            <geom name="w57_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w58" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+                                                            <joint name="bend_58" type="hinge" axis="0 1 0" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w58__copper" material="copper" class="visual"/>
+                                                            <geom name="w58_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            <body name="w59" pos="0.005 0 0">
+                                                            <inertial pos="0.0025 0 0" mass="0.0001478685" fullinertia="7.434233e-11 5.45159e-10 5.45159e-10 0 -2.882921e-26 0"/>
+                                                            <joint name="bend_59" type="hinge" axis="0 0 1" damping="0.0002" frictionloss="0.14" armature="0.0025" range="-0.8726646 0.8726646"/>
+                                                            <geom mesh="w59__copper" material="copper" class="visual"/>
+                                                            <geom name="w59_col0" friction="0.4 0.005 0.0001" type="capsule" size="0.001025 0.0025" condim="6" pos="0.0025 0 0" quat="0.7071068 0 0.7071068 0" class="collision"/>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                            </body>
+                                                          </body>
+                                                        </body>
+                                                      </body>
+                                                    </body>
+                                                  </body>
+                                                </body>
+                                              </body>
+                                            </body>
+                                          </body>
+                                        </body>
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="w00" body2="w01"/>
+  </contact>
+</mujoco>

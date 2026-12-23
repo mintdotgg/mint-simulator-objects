@@ -71,4 +71,8 @@
       <joint joint="pedal_press" coef="-4.105263"/>
     </fixed>
   </tendon>
+  <contact>
+    <exclude body1="body" body2="lid"/>
+    <exclude body1="body" body2="pedal"/>
+  </contact>
 </mujoco>

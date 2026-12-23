@@ -1,0 +1,3313 @@
+#usda 1.0
+(
+    defaultPrim = "wire_12awg_300mm"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "wire_12awg_300mm" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "PhysicsMaterials"
+    {
+        def Material "copper" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.35
+            float physics:restitution = 0.1
+            float physics:staticFriction = 0.4
+        }
+
+        def Material "wire_jacket" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.38
+            float physics:restitution = 0.1
+            float physics:staticFriction = 0.45
+        }
+    }
+
+    over "w00" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w01" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w02" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w03" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w04" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w05" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w06" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w07" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w08" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w09" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w10" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w11" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w12" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w13" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w14" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w15" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w16" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w17" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w18" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w19" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w20" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w21" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w22" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w23" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w24" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w25" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w26" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w27" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w28" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w29" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w30" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w31" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w32" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w33" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w34" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w35" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w36" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w37" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w38" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w39" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w40" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w41" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w42" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w43" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w44" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w45" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w46" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w47" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w48" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w49" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w50" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w51" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w52" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w53" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w54" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w55" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w56" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (2.3429678e-10, 9.362614e-10, 9.362614e-10)
+        float physics:mass = 0.00018332184
+        quatf physics:principalAxes = (0.70710677, 0.70710677, 0, 0)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.00165, -0.00165, -0.00415), (0.00165, 0.00165, 0.00415)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/wire_jacket> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.00165
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w57" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w58" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    over "w59" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.0025, 0, 0)
+        float3 physics:diagonalInertia = (7.434233e-11, 5.4515903e-10, 5.4515903e-10)
+        float physics:mass = 0.00014786849
+        quatf physics:principalAxes = (6.123234e-17, -2.1648902e-17, 0.70710677, 0.70710677)
+
+        def Xform "collisions"
+        {
+            uniform token purpose = "guide"
+
+            def Capsule "capsule_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.001025, -0.001025, -0.003525), (0.001025, 0.001025, 0.003525)]
+                double height = 0.005
+                rel material:binding:physics = </wire_12awg_300mm/PhysicsMaterials/copper> (
+                    bindMaterialAs = "weakerThanDescendants"
+                )
+                double radius = 0.001025
+                quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                double3 xformOp:translate = (0.0025, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsRevoluteJoint "bend_01" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w00>
+            rel physics:body1 = </wire_12awg_300mm/w01>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_02" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w01>
+            rel physics:body1 = </wire_12awg_300mm/w02>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_03" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w02>
+            rel physics:body1 = </wire_12awg_300mm/w03>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_04" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w03>
+            rel physics:body1 = </wire_12awg_300mm/w04>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_05" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w04>
+            rel physics:body1 = </wire_12awg_300mm/w05>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_06" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w05>
+            rel physics:body1 = </wire_12awg_300mm/w06>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_07" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w06>
+            rel physics:body1 = </wire_12awg_300mm/w07>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_08" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w07>
+            rel physics:body1 = </wire_12awg_300mm/w08>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_09" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w08>
+            rel physics:body1 = </wire_12awg_300mm/w09>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_10" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w09>
+            rel physics:body1 = </wire_12awg_300mm/w10>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_11" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w10>
+            rel physics:body1 = </wire_12awg_300mm/w11>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_12" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w11>
+            rel physics:body1 = </wire_12awg_300mm/w12>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_13" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w12>
+            rel physics:body1 = </wire_12awg_300mm/w13>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_14" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w13>
+            rel physics:body1 = </wire_12awg_300mm/w14>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_15" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w14>
+            rel physics:body1 = </wire_12awg_300mm/w15>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_16" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w15>
+            rel physics:body1 = </wire_12awg_300mm/w16>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_17" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w16>
+            rel physics:body1 = </wire_12awg_300mm/w17>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_18" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w17>
+            rel physics:body1 = </wire_12awg_300mm/w18>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_19" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w18>
+            rel physics:body1 = </wire_12awg_300mm/w19>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_20" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w19>
+            rel physics:body1 = </wire_12awg_300mm/w20>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_21" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w20>
+            rel physics:body1 = </wire_12awg_300mm/w21>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_22" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w21>
+            rel physics:body1 = </wire_12awg_300mm/w22>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_23" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w22>
+            rel physics:body1 = </wire_12awg_300mm/w23>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_24" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w23>
+            rel physics:body1 = </wire_12awg_300mm/w24>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_25" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w24>
+            rel physics:body1 = </wire_12awg_300mm/w25>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_26" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w25>
+            rel physics:body1 = </wire_12awg_300mm/w26>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_27" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w26>
+            rel physics:body1 = </wire_12awg_300mm/w27>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_28" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w27>
+            rel physics:body1 = </wire_12awg_300mm/w28>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_29" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w28>
+            rel physics:body1 = </wire_12awg_300mm/w29>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_30" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w29>
+            rel physics:body1 = </wire_12awg_300mm/w30>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_31" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w30>
+            rel physics:body1 = </wire_12awg_300mm/w31>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_32" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w31>
+            rel physics:body1 = </wire_12awg_300mm/w32>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_33" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w32>
+            rel physics:body1 = </wire_12awg_300mm/w33>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_34" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w33>
+            rel physics:body1 = </wire_12awg_300mm/w34>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_35" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w34>
+            rel physics:body1 = </wire_12awg_300mm/w35>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_36" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w35>
+            rel physics:body1 = </wire_12awg_300mm/w36>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_37" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w36>
+            rel physics:body1 = </wire_12awg_300mm/w37>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_38" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w37>
+            rel physics:body1 = </wire_12awg_300mm/w38>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_39" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w38>
+            rel physics:body1 = </wire_12awg_300mm/w39>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_40" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w39>
+            rel physics:body1 = </wire_12awg_300mm/w40>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_41" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w40>
+            rel physics:body1 = </wire_12awg_300mm/w41>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_42" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w41>
+            rel physics:body1 = </wire_12awg_300mm/w42>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_43" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w42>
+            rel physics:body1 = </wire_12awg_300mm/w43>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_44" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w43>
+            rel physics:body1 = </wire_12awg_300mm/w44>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_45" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w44>
+            rel physics:body1 = </wire_12awg_300mm/w45>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_46" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w45>
+            rel physics:body1 = </wire_12awg_300mm/w46>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_47" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w46>
+            rel physics:body1 = </wire_12awg_300mm/w47>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_48" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w47>
+            rel physics:body1 = </wire_12awg_300mm/w48>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_49" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w48>
+            rel physics:body1 = </wire_12awg_300mm/w49>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_50" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w49>
+            rel physics:body1 = </wire_12awg_300mm/w50>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_51" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w50>
+            rel physics:body1 = </wire_12awg_300mm/w51>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_52" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w51>
+            rel physics:body1 = </wire_12awg_300mm/w52>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_53" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w52>
+            rel physics:body1 = </wire_12awg_300mm/w53>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_54" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w53>
+            rel physics:body1 = </wire_12awg_300mm/w54>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_55" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w54>
+            rel physics:body1 = </wire_12awg_300mm/w55>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_56" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w55>
+            rel physics:body1 = </wire_12awg_300mm/w56>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_57" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w56>
+            rel physics:body1 = </wire_12awg_300mm/w57>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_58" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w57>
+            rel physics:body1 = </wire_12awg_300mm/w58>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+            quatf physics:localRot1 = (0.70710677, 0, 0, 0.70710677)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+
+        def PhysicsRevoluteJoint "bend_59" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0000034906584
+            float drive:angular:physics:maxForce = 10000
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            rel physics:body0 = </wire_12awg_300mm/w58>
+            rel physics:body1 = </wire_12awg_300mm/w59>
+            point3f physics:localPos0 = (0.005, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 0, -0.70710677, 0)
+            quatf physics:localRot1 = (0.70710677, 0, -0.70710677, 0)
+            float physics:lowerLimit = -50
+            float physics:upperLimit = 50
+            custom float physxJointAxis:angular:armature = 0.0025
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.126
+            custom float physxJointAxis:angular:maxJointVelocity = 5729.578
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.14
+        }
+    }
+}
+

@@ -81,4 +81,7 @@
       </body>
     </body>
   </worldbody>
+  <contact>
+    <exclude body1="box" body2="lid"/>
+  </contact>
 </mujoco>
