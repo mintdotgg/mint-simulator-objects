@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.309, 0.233, 0.152)
+            string asset_license = "CC0-1.0"
+            string asset_name = "parcel_box_12x9x6"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "packaging"
+            double mass = 0.229
+            string qcode = "Q1395006"
+            int rigid_body_count = 5
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "parcel_box_12x9x6"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,44 @@
     ]
     upAxis = "Z"
 )
+
+over "parcel_box_12x9x6" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["cardboard box"]
+    token[] semantics:labels:wikidata_qcode = ["Q1395006"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "cardboard" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["cardboard"]
+        }
+
+        over "ink_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "ink_dark" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "ink_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+    }
+}
 

@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.598, 0.6655, 0.815)
+            string asset_license = "CC0-1.0"
+            string asset_name = "dishwasher_24in"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "appliance"
+            double mass = 30.8
+            string qcode = "Q186263"
+            int rigid_body_count = 4
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "dishwasher_24in"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,58 @@
     ]
     upAxis = "Z"
 )
+
+over "dishwasher_24in" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["dishwasher"]
+    token[] semantics:labels:wikidata_qcode = ["Q186263"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "glass_dark" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["glass"]
+        }
+
+        over "ink_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "plastic_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "stainless" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["stainless steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

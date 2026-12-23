@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (1.074, 0.1426, 1.644)
+            string asset_license = "CC0-1.0"
+            string asset_name = "window_double_hung_36x60"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "window"
+            double mass = 41.559
+            string qcode = "Q2724263"
+            int rigid_body_count = 4
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "window_double_hung_36x60"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,44 @@
     ]
     upAxis = "Z"
 )
+
+over "window_double_hung_36x60" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["sash window"]
+    token[] semantics:labels:wikidata_qcode = ["Q2724263"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "glass_clear" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["glass"]
+        }
+
+        over "paint_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["paint"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "vinyl_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+    }
+}
 

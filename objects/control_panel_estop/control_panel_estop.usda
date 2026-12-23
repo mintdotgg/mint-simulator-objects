@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.3075, 0.247, 0.429)
+            string asset_license = "CC0-1.0"
+            string asset_name = "control_panel_estop"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "industrial"
+            double mass = 9.664
+            string qcode = "Q239001"
+            int rigid_body_count = 7
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "control_panel_estop"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,86 @@
     ]
     upAxis = "Z"
 )
+
+over "control_panel_estop" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["control panel"]
+    token[] semantics:labels:wikidata_qcode = ["Q239001"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "ink_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "ink_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "plastic_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_green" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_red" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_yellow" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "rubber_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["rubber"]
+        }
+
+        over "steel_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

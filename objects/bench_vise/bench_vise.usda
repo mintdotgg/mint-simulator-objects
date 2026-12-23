@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.188, 0.2375, 0.165)
+            string asset_license = "CC0-1.0"
+            string asset_name = "bench_vise"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "tool"
+            double mass = 15.68
+            string qcode = "Q475638"
+            int rigid_body_count = 3
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "bench_vise"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,30 @@
     ]
     upAxis = "Z"
 )
+
+over "bench_vise" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["vise"]
+    token[] semantics:labels:wikidata_qcode = ["Q475638"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "steel_blue" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

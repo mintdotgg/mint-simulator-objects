@@ -103,7 +103,7 @@
     <origin xyz="0 -0.1145 0.15" rpy="0 0 0"/>
     <axis xyz="1 0 0"/>
     <limit effort="5" velocity="15" lower="0" upper="4.101524"/>
-    <dynamics damping="0.0009" friction="0.002"/>
+    <dynamics damping="0.0009" friction="0.0025"/>
   </joint>
   <link name="flap_back">
     <inertial>
@@ -131,7 +131,7 @@
     <origin xyz="0 0.1145 0.15" rpy="0 0 0"/>
     <axis xyz="-1 0 0"/>
     <limit effort="5" velocity="15" lower="0" upper="4.101524"/>
-    <dynamics damping="0.0009" friction="0.002"/>
+    <dynamics damping="0.0009" friction="0.0025"/>
   </joint>
   <link name="flap_left">
     <inertial>
@@ -159,7 +159,7 @@
     <origin xyz="-0.1525 0 0.146" rpy="0 0 0"/>
     <axis xyz="0 -1 0"/>
     <limit effort="5" velocity="15" lower="0" upper="4.101524"/>
-    <dynamics damping="0.0009" friction="0.002"/>
+    <dynamics damping="0.0009" friction="0.0025"/>
   </joint>
   <link name="flap_right">
     <inertial>
@@ -187,6 +187,6 @@
     <origin xyz="0.1525 0 0.146" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
     <limit effort="5" velocity="15" lower="0" upper="4.101524"/>
-    <dynamics damping="0.0009" friction="0.002"/>
+    <dynamics damping="0.0009" friction="0.0025"/>
   </joint>
 </robot>

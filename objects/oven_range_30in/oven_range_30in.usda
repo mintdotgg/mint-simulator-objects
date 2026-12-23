@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.76, 0.7245, 0.9144)
+            string asset_license = "CC0-1.0"
+            string asset_name = "oven_range_30in"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "appliance"
+            double mass = 81.72
+            string qcode = "Q1211746"
+            int rigid_body_count = 8
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "oven_range_30in"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,72 @@
     ]
     upAxis = "Z"
 )
+
+over "oven_range_30in" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["electric stove"]
+    token[] semantics:labels:wikidata_qcode = ["Q1211746"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "glass_dark" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["glass"]
+        }
+
+        over "ink_white" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["ink"]
+        }
+
+        over "plastic_green" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "stainless" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["stainless steel", "metal"]
+        }
+
+        over "steel_dark" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "steel_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

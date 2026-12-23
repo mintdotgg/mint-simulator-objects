@@ -4,6 +4,7 @@
 carry. Each one has the size of a real one, with masses, friction, collision shapes and, where the real one
 moves, working joints, and comes as **MJCF, URDF,
 OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim, and the measured values are in this repository.
+All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
@@ -185,11 +186,21 @@ The Isaac Sim tests run PhysX on the CPU, at 240 steps a second with the TGS sol
 loads and comes to rest, that its joints move through their range and back, and that the entry door stays latched. For the loose
 receptacle they also turn its screws out and snap one tab off.
 
+**On the GPU:** 64 copies of each object, 2,112 in all, ran together for 30 seconds in Isaac Sim 5.1 with GPU PhysX on one NVIDIA L4
+(TGS, 240 steps a second). We pushed 131 of the 205 joints, up to 12 per object, and left out wheels and other parts that spin freely.
+All values stayed finite, and after the same push each joint stands within 3.4% of its range from where it stands on the CPU. The values
+are in `tests_isaac_gpu.json`.
+
+**SimReady:** all 33 pass `simready-validate` 2026.10.0 against the profile `Robotics-Prop` 5.0.0 with no blocking failure. Each USD file
+carries a facing direction, a class label, a Wikidata code, material labels, a thumbnail and the provenance fields. Optional parts of the
+profile that they do not cover are grasp points, MDL and OpenPBR materials and a variant per physics engine. `tests_simready.json` has the
+list for each object. We have not run NVIDIA's runtime benchmark, and the objects are not in SimReady Central.
+
 ## Good to know
 
 - The files hold no floor. Twelve objects are fixed in place: both doors, both windows, the wall outlet, both electrical panels, the
   pipe, the tap, the vise, the dishwasher and the kitchen cabinet. The other 21 are loose and fall unless your scene has a floor. In
-  Isaac Sim, add a ground plane.
+  Isaac Sim, add a ground plane. Use a plane, not a box of tens of metres: PhysX rounds contacts on very large boxes, and small objects drift.
 - To bolt a loose object down in MuJoCo, delete its free joint. Its doors, drawers and buttons move as before: we tried every one.
 - The tests cover the MJCF and USD files. The URDF files have not been run in a simulator. Load the 12 fixed objects with a fixed base
   (`useFixedBase=True` in PyBullet). Mesh paths are relative to the file, and RViz needs them as `package://` or `file://`. Parts that

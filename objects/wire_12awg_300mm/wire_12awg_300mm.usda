@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.3021, 0.0033, 0.0033)
+            string asset_license = "CC0-1.0"
+            string asset_name = "wire_12awg_300mm"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "electrical"
+            double mass = 0.0108
+            string qcode = "Q2811078"
+            int rigid_body_count = 60
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "wire_12awg_300mm"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,30 @@
     ]
     upAxis = "Z"
 )
+
+over "wire_12awg_300mm" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["copper wire"]
+    token[] semantics:labels:wikidata_qcode = ["Q2811078"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "copper" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["copper", "metal"]
+        }
+
+        over "wire_jacket" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+    }
+}
 

@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.48, 0.2482, 0.2412)
+            string asset_license = "CC0-1.0"
+            string asset_name = "toolbox_19in"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "storage"
+            double mass = 3.13
+            string qcode = "Q1501161"
+            int rigid_body_count = 5
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "toolbox_19in"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,44 @@
     ]
     upAxis = "Z"
 )
+
+over "toolbox_19in" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["toolbox"]
+    token[] semantics:labels:wikidata_qcode = ["Q1501161"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "plastic_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "rubber_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["rubber"]
+        }
+
+        over "steel_blue" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

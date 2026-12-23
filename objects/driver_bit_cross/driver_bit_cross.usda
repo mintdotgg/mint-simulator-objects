@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.0073, 0.0064, 0.05)
+            string asset_license = "CC0-1.0"
+            string asset_name = "driver_bit_cross"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "tool"
+            double mass = 0.021
+            string qcode = "Q1519190"
+            int rigid_body_count = 1
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "driver_bit_cross"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,23 @@
     ]
     upAxis = "Z"
 )
+
+over "driver_bit_cross" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["screwdriver bit"]
+    token[] semantics:labels:wikidata_qcode = ["Q1519190"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "steel_dark" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 

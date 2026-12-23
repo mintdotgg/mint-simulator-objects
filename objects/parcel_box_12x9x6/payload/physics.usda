@@ -231,7 +231,7 @@ over "parcel_box_12x9x6" (
         {
             float drive:angular:physics:damping = 0.000015707963
             float drive:angular:physics:maxForce = 10000
-            float drive:angular:physics:stiffness = 0.00031415926
+            float drive:angular:physics:stiffness = 0.00052359878
             float drive:angular:physics:targetPosition = 95.11099
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "X"
@@ -244,9 +244,9 @@ over "parcel_box_12x9x6" (
             float physics:lowerLimit = 0
             float physics:upperLimit = 235
             custom float physxJointAxis:angular:armature = 0.00002
-            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0018
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.00225
             custom float physxJointAxis:angular:maxJointVelocity = 4297.1836
-            custom float physxJointAxis:angular:staticFrictionEffort = 0.002
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.0025
         }
 
         def PhysicsRevoluteJoint "flap_back_fold" (
@@ -255,7 +255,7 @@ over "parcel_box_12x9x6" (
         {
             float drive:angular:physics:damping = 0.000015707963
             float drive:angular:physics:maxForce = 10000
-            float drive:angular:physics:stiffness = 0.00031415926
+            float drive:angular:physics:stiffness = 0.00052359878
             float drive:angular:physics:targetPosition = 95.11099
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "X"
@@ -268,9 +268,9 @@ over "parcel_box_12x9x6" (
             float physics:lowerLimit = 0
             float physics:upperLimit = 235
             custom float physxJointAxis:angular:armature = 0.00002
-            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0018
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.00225
             custom float physxJointAxis:angular:maxJointVelocity = 4297.1836
-            custom float physxJointAxis:angular:staticFrictionEffort = 0.002
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.0025
         }
 
         def PhysicsRevoluteJoint "flap_left_fold" (
@@ -279,7 +279,7 @@ over "parcel_box_12x9x6" (
         {
             float drive:angular:physics:damping = 0.000015707963
             float drive:angular:physics:maxForce = 10000
-            float drive:angular:physics:stiffness = 0.00031415926
+            float drive:angular:physics:stiffness = 0.00052359878
             float drive:angular:physics:targetPosition = 95.11099
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "X"
@@ -292,9 +292,9 @@ over "parcel_box_12x9x6" (
             float physics:lowerLimit = 0
             float physics:upperLimit = 235
             custom float physxJointAxis:angular:armature = 0.00002
-            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0018
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.00225
             custom float physxJointAxis:angular:maxJointVelocity = 4297.1836
-            custom float physxJointAxis:angular:staticFrictionEffort = 0.002
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.0025
         }
 
         def PhysicsRevoluteJoint "flap_right_fold" (
@@ -303,7 +303,7 @@ over "parcel_box_12x9x6" (
         {
             float drive:angular:physics:damping = 0.000015707963
             float drive:angular:physics:maxForce = 10000
-            float drive:angular:physics:stiffness = 0.00031415926
+            float drive:angular:physics:stiffness = 0.00052359878
             float drive:angular:physics:targetPosition = 95.11099
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "X"
@@ -316,9 +316,9 @@ over "parcel_box_12x9x6" (
             float physics:lowerLimit = 0
             float physics:upperLimit = 235
             custom float physxJointAxis:angular:armature = 0.00002
-            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.0018
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.00225
             custom float physxJointAxis:angular:maxJointVelocity = 4297.1836
-            custom float physxJointAxis:angular:staticFrictionEffort = 0.002
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.0025
         }
     }
 }

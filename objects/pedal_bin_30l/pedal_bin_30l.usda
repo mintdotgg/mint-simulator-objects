@@ -1,5 +1,20 @@
 #usda 1.0
 (
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            float3 asset_extents = (0.302, 0.375, 0.647)
+            string asset_license = "CC0-1.0"
+            string asset_name = "pedal_bin_30l"
+            string asset_type = "prop"
+            string author = "Mint"
+            string category = "waste container"
+            double mass = 3.48
+            string qcode = "Q2368358"
+            int rigid_body_count = 3
+            string source_file = "built from code, no CAD file"
+            string usd_date_generated = "2026-12-23"
+        }
+    }
     defaultPrim = "pedal_bin_30l"
     kilogramsPerUnit = 1
     metersPerUnit = 1
@@ -9,4 +24,44 @@
     ]
     upAxis = "Z"
 )
+
+over "pedal_bin_30l" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+)
+{
+    token[] semantics:labels:class = ["pedal bin"]
+    token[] semantics:labels:wikidata_qcode = ["Q2368358"]
+    custom uniform vector3f simready:assetFrame:forwardDirection = (0, -1, 0)
+
+    over "Looks"
+    {
+        over "plastic_black" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "plastic_grey" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["plastic"]
+        }
+
+        over "stainless" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["stainless steel", "metal"]
+        }
+
+        over "steel_zinc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:material"]
+        )
+        {
+            token[] semantics:labels:material = ["steel", "metal"]
+        }
+    }
+}
 
