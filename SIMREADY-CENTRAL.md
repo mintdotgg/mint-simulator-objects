@@ -54,6 +54,10 @@ The tools check a lot, but people decide. This is what their reviewers sent back
 | Folder names had dots, or were numbers nobody can read | `centrifugal_pump_dn50` is good |
 | The picture had a grey background | Black is wanted for the main thumbnail. This one is only a warning |
 
+![The same fire extinguisher twice: on the left in flat colours with an empty label and an empty gauge, on the right with shiny red enamel, a printed label and a dial](examples/cad-or-product.webp)
+
+*The same model twice. Left: one plastic finish, empty label, empty gauge, as CAD exports often arrive. Right: each part has its own finish, and the label and the dial are there.*
+
 If your kind of equipment is missing from the list in NVIDIA's AIF-Entity profile, validation fails with `AM.007`. Say so in your notes: reviewers have treated it as a gap in the list, not as a fault of the model.
 
 ## 3. Run NVIDIA's own pipeline
