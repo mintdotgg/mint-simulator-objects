@@ -1,0 +1,2464 @@
+{
+ "simulator": "Isaac Sim 6.3.0.rc.22.6, GPU PhysX, TGS",
+ "gpu": "NVIDIA L4",
+ "device": "cuda:0",
+ "copies": 16,
+ "kinds": 33,
+ "objects": 528,
+ "steps": 7200,
+ "dt": 0.004166666666666667,
+ "wall_s": 456.2,
+ "sim_seconds_per_second": 0.066,
+ "results": {
+  "battery_cell_4680": {
+   "moved_on_start_mm": 0.001453918288461864,
+   "base_drift_mm": 0.0004785947094205767,
+   "finite": true
+  },
+  "bench_vise": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "jaw_slide",
+    "screw_turn"
+   ],
+   "rest_drift": 5.900935295954923e-11,
+   "rest": [
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "jaw_slide": {
+     "mean": 2.573837809549673e-10,
+     "lo": 2.573837809549673e-10,
+     "hi": 2.573837809549673e-10,
+     "pushed": true,
+     "range": [
+      0,
+      0.06
+     ],
+     "kind": "slide"
+    },
+    "screw_turn": {
+     "mean": 62.831851959228516,
+     "lo": 62.831851959228516,
+     "hi": 62.831851959228516,
+     "pushed": true,
+     "range": [
+      0,
+      62.83185307179586
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "breaker_panel": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "main_toggle",
+    "breaker_1_toggle",
+    "breaker_2_toggle",
+    "breaker_3_toggle",
+    "breaker_4_toggle",
+    "breaker_5_toggle",
+    "breaker_6_toggle",
+    "breaker_7_toggle",
+    "breaker_8_toggle",
+    "breaker_9_toggle",
+    "breaker_10_toggle",
+    "breaker_11_toggle",
+    "breaker_12_toggle"
+   ],
+   "rest_drift": 8.767387953412253e-07,
+   "rest": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 2.18166184425354,
+     "lo": 2.18166184425354,
+     "hi": 2.18166184425354,
+     "pushed": true,
+     "range": [
+      0,
+      2.181661564992912
+     ],
+     "kind": "hinge"
+    },
+    "main_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_1_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_2_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_3_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_4_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_5_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_6_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_7_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_8_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_9_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    },
+    "breaker_10_toggle": {
+     "mean": 0.767944872379303,
+     "lo": 0.767944872379303,
+     "hi": 0.767944872379303,
+     "pushed": true,
+     "range": [
+      0,
+      0.767944870877505
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "cell_tray_20": {
+   "moved_on_start_mm": 0.008219746872782707,
+   "base_drift_mm": 0.006776786409318447,
+   "finite": true
+  },
+  "control_panel_estop": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "estop_press",
+    "button_start_press",
+    "button_stop_press",
+    "selector_turn",
+    "latch_turn"
+   ],
+   "rest_drift": 3.8643975130980834e-08,
+   "rest": [
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 0.003406879957765341,
+     "lo": 0.003405071096494794,
+     "hi": 0.0034085148945450783,
+     "pushed": true,
+     "range": [
+      0,
+      2.181661564992912
+     ],
+     "kind": "hinge"
+    },
+    "estop_press": {
+     "mean": 0.004995523486286402,
+     "lo": 0.004995523486286402,
+     "hi": 0.004995523486286402,
+     "pushed": true,
+     "range": [
+      0,
+      0.005
+     ],
+     "kind": "slide"
+    },
+    "button_start_press": {
+     "mean": 0.003998550120741129,
+     "lo": 0.003998550120741129,
+     "hi": 0.003998550120741129,
+     "pushed": true,
+     "range": [
+      0,
+      0.004
+     ],
+     "kind": "slide"
+    },
+    "button_stop_press": {
+     "mean": 0.003998538013547659,
+     "lo": 0.003998538013547659,
+     "hi": 0.003998538013547659,
+     "pushed": true,
+     "range": [
+      0,
+      0.004
+     ],
+     "kind": "slide"
+    },
+    "selector_turn": {
+     "mean": 0.7853981852531433,
+     "lo": 0.7853981852531433,
+     "hi": 0.7853981852531433,
+     "pushed": true,
+     "range": [
+      -0.7853981633974483,
+      0.7853981633974483
+     ],
+     "kind": "hinge"
+    },
+    "latch_turn": {
+     "mean": 1.5707963705062866,
+     "lo": 1.5707963705062866,
+     "hi": 1.5707963705062866,
+     "pushed": true,
+     "range": [
+      0,
+      1.5707963267948966
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "dishwasher_24in": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "rack_lower_slide",
+    "rack_upper_slide"
+   ],
+   "rest_drift": 0.0015516018029302359,
+   "rest": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 1.5358898639678955,
+     "lo": 1.5358898639678955,
+     "hi": 1.5358898639678955,
+     "pushed": true,
+     "range": [
+      0,
+      1.53588974175501
+     ],
+     "kind": "hinge"
+    },
+    "rack_lower_slide": {
+     "mean": 0.020671486854553223,
+     "lo": 0.020669762045145035,
+     "hi": 0.020674411207437515,
+     "pushed": true,
+     "range": [
+      0,
+      0.46
+     ],
+     "kind": "slide"
+    },
+    "rack_upper_slide": {
+     "mean": 0.42000001668930054,
+     "lo": 0.41999998688697815,
+     "hi": 0.42000001668930054,
+     "pushed": true,
+     "range": [
+      0,
+      0.42
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "door_lever_36x80": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "lever_turn",
+    "latch_slide"
+   ],
+   "rest_drift": 0.0,
+   "rest": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 0.0027029654011130333,
+     "lo": 0.00270255864597857,
+     "hi": 0.0027033574879169464,
+     "pushed": true,
+     "range": [
+      0,
+      1.7453292519943295
+     ],
+     "kind": "hinge"
+    },
+    "lever_turn": {
+     "mean": 0.7853981852531433,
+     "lo": 0.7853981852531433,
+     "hi": 0.7853981852531433,
+     "pushed": true,
+     "range": [
+      0,
+      0.7853981633974483
+     ],
+     "kind": "hinge"
+    },
+    "latch_slide": {
+     "mean": -7.223048470450522e-08,
+     "lo": -7.223048470450522e-08,
+     "hi": -7.223048470450522e-08,
+     "pushed": true,
+     "range": [
+      0,
+      0.0125
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "driver_bit_cross": {
+   "moved_on_start_mm": 0.008291036821901798,
+   "base_drift_mm": 0.0045233373530209064,
+   "finite": true
+  },
+  "electric_kettle": {
+   "moved_on_start_mm": 0.0001043081283569336,
+   "base_drift_mm": 7.450580596923828e-06,
+   "finite": true,
+   "dofs": [
+    "lid_hinge",
+    "switch_flip"
+   ],
+   "rest_drift": 4.684834777890501e-07,
+   "rest": [
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "lid_hinge": {
+     "mean": 1.3613569736480713,
+     "lo": 1.3613568544387817,
+     "hi": 1.3613569736480713,
+     "pushed": true,
+     "range": [
+      0,
+      1.361356816555577
+     ],
+     "kind": "hinge"
+    },
+    "switch_flip": {
+     "mean": 0.27925264835357666,
+     "lo": 0.27925264835357666,
+     "hi": 0.27925267815589905,
+     "pushed": true,
+     "range": [
+      0,
+      0.2792526803190927
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "exit_door_push_bar": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "push_bar_press",
+    "latch_slide"
+   ],
+   "rest_drift": 1.5276668818842154e-09,
+   "rest": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 0.002699951408430934,
+     "lo": 0.002699951408430934,
+     "hi": 0.002699951408430934,
+     "pushed": true,
+     "range": [
+      0,
+      1.7453292519943295
+     ],
+     "kind": "hinge"
+    },
+    "push_bar_press": {
+     "mean": 0.01999955251812935,
+     "lo": 0.01999955251812935,
+     "hi": 0.01999955251812935,
+     "pushed": true,
+     "range": [
+      0,
+      0.02
+     ],
+     "kind": "slide"
+    },
+    "latch_slide": {
+     "mean": -7.330778828418261e-08,
+     "lo": -7.330778828418261e-08,
+     "hi": -7.330778828418261e-08,
+     "pushed": true,
+     "range": [
+      0,
+      0.0135
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "kitchen_base_cabinet": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "door_left_hinge",
+    "door_right_hinge",
+    "drawer_slide"
+   ],
+   "rest_drift": 7.654878397822529e-10,
+   "rest": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "door_left_hinge": {
+     "mean": 1.919862151145935,
+     "lo": 1.919862151145935,
+     "hi": 1.919862151145935,
+     "pushed": true,
+     "range": [
+      0,
+      1.9198621771937625
+     ],
+     "kind": "hinge"
+    },
+    "door_right_hinge": {
+     "mean": 1.919862151145935,
+     "lo": 1.919862151145935,
+     "hi": 1.919862151145935,
+     "pushed": true,
+     "range": [
+      0,
+      1.9198621771937625
+     ],
+     "kind": "hinge"
+    },
+    "drawer_slide": {
+     "mean": 0.42000001668930054,
+     "lo": 0.42000001668930054,
+     "hi": 0.42000001668930054,
+     "pushed": true,
+     "range": [
+      0,
+      0.42
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "kitchen_tap": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "spout_swivel",
+    "mixer_turn",
+    "lever_lift"
+   ],
+   "rest_drift": 3.6275673437335954e-11,
+   "rest": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "spout_swivel": {
+     "mean": 1.2217304706573486,
+     "lo": 1.2217304706573486,
+     "hi": 1.2217304706573486,
+     "pushed": true,
+     "range": [
+      -1.2217304763960306,
+      1.2217304763960306
+     ],
+     "kind": "hinge"
+    },
+    "mixer_turn": {
+     "mean": 0.6981316804885864,
+     "lo": 0.6981316804885864,
+     "hi": 0.6981316804885864,
+     "pushed": true,
+     "range": [
+      -0.6981317007977318,
+      0.6981317007977318
+     ],
+     "kind": "hinge"
+    },
+    "lever_lift": {
+     "mean": 0.41887906193733215,
+     "lo": 0.41887906193733215,
+     "hi": 0.41887906193733215,
+     "pushed": true,
+     "range": [
+      0,
+      0.4188790204786391
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "laptop_14in": {
+   "moved_on_start_mm": 0.00021420419216156006,
+   "base_drift_mm": 0.0002477318048477173,
+   "finite": true,
+   "dofs": [
+    "lid_hinge"
+   ],
+   "rest_drift": 4.085218208160768e-08,
+   "rest": [
+    0.0
+   ],
+   "joints": {
+    "lid_hinge": {
+     "mean": 2.356194496154785,
+     "lo": 2.356194496154785,
+     "hi": 2.3561947345733643,
+     "pushed": true,
+     "range": [
+      0,
+      2.356194490192345
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "microwave_countertop": {
+   "moved_on_start_mm": 0.007865103892982006,
+   "base_drift_mm": 0.005723617505282164,
+   "finite": true,
+   "dofs": [
+    "door_hinge",
+    "turntable_spin",
+    "knob_power_turn",
+    "knob_timer_turn",
+    "button_start_press"
+   ],
+   "rest_drift": 0.01703490875661373,
+   "rest": [
+    0.0,
+    0.0002300000051036477,
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "door_hinge": {
+     "mean": 1.8325958251953125,
+     "lo": 1.832595705986023,
+     "hi": 1.8325958251953125,
+     "pushed": true,
+     "range": [
+      0,
+      1.8325957145940461
+     ],
+     "kind": "hinge"
+    },
+    "turntable_spin": {
+     "mean": 0.00035354041028767824,
+     "lo": 0.00027501778095029294,
+     "hi": 0.0004301599692553282,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "knob_power_turn": {
+     "mean": 5.235988140106201,
+     "lo": 5.235988140106201,
+     "hi": 5.235988140106201,
+     "pushed": true,
+     "range": [
+      0,
+      5.235987755982989
+     ],
+     "kind": "hinge"
+    },
+    "knob_timer_turn": {
+     "mean": 5.235988140106201,
+     "lo": 5.235988140106201,
+     "hi": 5.235988140106201,
+     "pushed": true,
+     "range": [
+      0,
+      5.235987755982989
+     ],
+     "kind": "hinge"
+    },
+    "button_start_press": {
+     "mean": 0.0034982822835445404,
+     "lo": 0.00349827972240746,
+     "hi": 0.0034982883371412754,
+     "pushed": true,
+     "range": [
+      0,
+      0.0035
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "office_chair": {
+   "moved_on_start_mm": 0.012073766440153122,
+   "base_drift_mm": 0.007860599085688591,
+   "finite": true,
+   "dofs": [
+    "caster_1_swivel",
+    "caster_2_swivel",
+    "caster_3_swivel",
+    "caster_4_swivel",
+    "caster_5_swivel",
+    "seat_swivel",
+    "wheel_1_roll",
+    "wheel_2_roll",
+    "wheel_3_roll",
+    "wheel_4_roll",
+    "wheel_5_roll",
+    "backrest_tilt"
+   ],
+   "rest_drift": 5.60317057534121e-05,
+   "rest": [
+    3.9999998989515007e-05,
+    3.9999998989515007e-05,
+    4.999999873689376e-05,
+    3.9999998989515007e-05,
+    1.9999999494757503e-05,
+    -1.9999999494757503e-05,
+    -0.00019999999494757503,
+    -0.00013000000035390258,
+    -0.0001500000071246177,
+    -0.00013000000035390258,
+    -0.00014000000373926014,
+    0.0
+   ],
+   "joints": {
+    "caster_1_swivel": {
+     "mean": 4.225556767778471e-05,
+     "lo": -0.0001930355210788548,
+     "hi": 0.0003997125895693898,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_2_swivel": {
+     "mean": 6.1627863033209e-05,
+     "lo": -0.00018569348321761936,
+     "hi": 0.0005432917387224734,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_3_swivel": {
+     "mean": 2.183590186177753e-05,
+     "lo": -0.0005102831637486815,
+     "hi": 0.0005288351094350219,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_4_swivel": {
+     "mean": 5.786447218270041e-05,
+     "lo": -0.0002189376828027889,
+     "hi": 0.00045734940795227885,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_5_swivel": {
+     "mean": 6.889086216688156e-05,
+     "lo": -0.00044293541577644646,
+     "hi": 0.0006535163265652955,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "seat_swivel": {
+     "mean": -2.9936771170469e-05,
+     "lo": -0.00016373867401853204,
+     "hi": 5.8996130974264815e-05,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_1_roll": {
+     "mean": -0.00030298606725409627,
+     "lo": -0.0014738829340785742,
+     "hi": 0.0007437526946887374,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_2_roll": {
+     "mean": -0.00028081273194402456,
+     "lo": -0.0015789569588378072,
+     "hi": 0.0007496140315197408,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_3_roll": {
+     "mean": -0.0002620021696202457,
+     "lo": -0.0015106915961951017,
+     "hi": 0.0007685238961130381,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_4_roll": {
+     "mean": -0.0002470489125698805,
+     "lo": -0.0015083149774000049,
+     "hi": 0.0006979791796766222,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_5_roll": {
+     "mean": -0.00025569048011675477,
+     "lo": -0.0013848192756995559,
+     "hi": 0.0008120179991237819,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "backrest_tilt": {
+     "mean": 0.3490603566169739,
+     "lo": 0.34905341267585754,
+     "hi": 0.3490646779537201,
+     "pushed": true,
+     "range": [
+      0,
+      0.3490658503988659
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "outlet_duplex_5_15": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "contact_top_neutral_spring",
+    "contact_top_hot_spring",
+    "contact_top_ground_spring",
+    "contact_bottom_neutral_spring",
+    "contact_bottom_hot_spring",
+    "contact_bottom_ground_spring",
+    "screw_1_turn",
+    "screw_2_turn",
+    "screw_3_turn",
+    "screw_4_turn",
+    "screw_5_turn"
+   ],
+   "rest_drift": 2.0534685063466895e-09,
+   "rest": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": {
+    "contact_top_neutral_spring": {
+     "mean": 0.0013987133279442787,
+     "lo": 0.0013987133279442787,
+     "hi": 0.0013987133279442787,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_top_hot_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_top_ground_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_neutral_spring": {
+     "mean": 0.0013987133279442787,
+     "lo": 0.0013987133279442787,
+     "hi": 0.0013987133279442787,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_hot_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_ground_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "screw_1_turn": {
+     "mean": 18.84955596923828,
+     "lo": 18.84955596923828,
+     "hi": 18.84955596923828,
+     "pushed": true,
+     "range": [
+      0,
+      18.84955592153876
+     ],
+     "kind": "hinge"
+    },
+    "screw_2_turn": {
+     "mean": 18.84955596923828,
+     "lo": 18.84955596923828,
+     "hi": 18.84955596923828,
+     "pushed": true,
+     "range": [
+      0,
+      18.84955592153876
+     ],
+     "kind": "hinge"
+    },
+    "screw_3_turn": {
+     "mean": 18.84955596923828,
+     "lo": 18.84955596923828,
+     "hi": 18.84955596923828,
+     "pushed": true,
+     "range": [
+      0,
+      18.84955592153876
+     ],
+     "kind": "hinge"
+    },
+    "screw_4_turn": {
+     "mean": 18.84955596923828,
+     "lo": 18.84955596923828,
+     "hi": 18.84955596923828,
+     "pushed": true,
+     "range": [
+      0,
+      18.84955592153876
+     ],
+     "kind": "hinge"
+    },
+    "screw_5_turn": {
+     "mean": 18.84955596923828,
+     "lo": 18.84955596923828,
+     "hi": 18.84955596923828,
+     "pushed": true,
+     "range": [
+      0,
+      18.84955592153876
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "oven_range_30in": {
+   "moved_on_start_mm": 0.0038151629269123077,
+   "base_drift_mm": 0.003814697265625,
+   "finite": true,
+   "dofs": [
+    "knob_1_turn",
+    "knob_2_turn",
+    "knob_3_turn",
+    "knob_4_turn",
+    "door_hinge",
+    "rack_slide",
+    "drawer_slide"
+   ],
+   "rest_drift": 0.3744165897369385,
+   "rest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0002300000051036477,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "knob_1_turn": {
+     "mean": 4.71238899230957,
+     "lo": 4.71238899230957,
+     "hi": 4.71238899230957,
+     "pushed": true,
+     "range": [
+      0,
+      4.71238898038469
+     ],
+     "kind": "hinge"
+    },
+    "knob_2_turn": {
+     "mean": 4.71238899230957,
+     "lo": 4.71238899230957,
+     "hi": 4.71238899230957,
+     "pushed": true,
+     "range": [
+      0,
+      4.71238898038469
+     ],
+     "kind": "hinge"
+    },
+    "knob_3_turn": {
+     "mean": 4.71238899230957,
+     "lo": 4.71238899230957,
+     "hi": 4.71238899230957,
+     "pushed": true,
+     "range": [
+      0,
+      4.71238898038469
+     ],
+     "kind": "hinge"
+    },
+    "knob_4_turn": {
+     "mean": 4.71238899230957,
+     "lo": 4.71238899230957,
+     "hi": 4.71238899230957,
+     "pushed": true,
+     "range": [
+      0,
+      4.71238898038469
+     ],
+     "kind": "hinge"
+    },
+    "door_hinge": {
+     "mean": 1.5358898639678955,
+     "lo": 1.5358898639678955,
+     "hi": 1.5358898639678955,
+     "pushed": true,
+     "range": [
+      0,
+      1.53588974175501
+     ],
+     "kind": "hinge"
+    },
+    "rack_slide": {
+     "mean": 0.30000001192092896,
+     "lo": 0.30000001192092896,
+     "hi": 0.30000004172325134,
+     "pushed": true,
+     "range": [
+      0,
+      0.3
+     ],
+     "kind": "slide"
+    },
+    "drawer_slide": {
+     "mean": 0.36000001430511475,
+     "lo": 0.3599999248981476,
+     "hi": 0.36000004410743713,
+     "pushed": true,
+     "range": [
+      0,
+      0.36
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "parcel_box_12x9x6": {
+   "moved_on_start_mm": 0.004404447972774506,
+   "base_drift_mm": 0.004272907972335815,
+   "finite": true,
+   "dofs": [
+    "flap_front_fold",
+    "flap_back_fold",
+    "flap_left_fold",
+    "flap_right_fold"
+   ],
+   "rest_drift": 1.7386674880981445,
+   "rest": [
+    1.6989799737930298,
+    1.7001399993896484,
+    1.700760006904602,
+    1.702370047569275
+   ],
+   "joints": {
+    "flap_front_fold": {
+     "mean": 4.101524353027344,
+     "lo": 4.1015238761901855,
+     "hi": 4.101524353027344,
+     "pushed": true,
+     "range": [
+      0,
+      4.101523742186674
+     ],
+     "kind": "hinge"
+    },
+    "flap_back_fold": {
+     "mean": 4.101524353027344,
+     "lo": 4.1015238761901855,
+     "hi": 4.101524353027344,
+     "pushed": true,
+     "range": [
+      0,
+      4.101523742186674
+     ],
+     "kind": "hinge"
+    },
+    "flap_left_fold": {
+     "mean": 4.101524353027344,
+     "lo": 4.1015238761901855,
+     "hi": 4.101524353027344,
+     "pushed": true,
+     "range": [
+      0,
+      4.101523742186674
+     ],
+     "kind": "hinge"
+    },
+    "flap_right_fold": {
+     "mean": 4.101524353027344,
+     "lo": 4.1015238761901855,
+     "hi": 4.101524353027344,
+     "pushed": true,
+     "range": [
+      0,
+      4.101523742186674
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "parts_rack_9bin": {
+   "moved_on_start_mm": 0.003948329947888851,
+   "base_drift_mm": 0.004273386672139168,
+   "finite": true,
+   "dofs": [
+    "bin_1_slide",
+    "bin_2_slide",
+    "bin_3_slide",
+    "bin_4_slide",
+    "bin_5_slide",
+    "bin_6_slide",
+    "bin_7_slide",
+    "bin_8_slide",
+    "bin_9_slide"
+   ],
+   "rest_drift": 7.67707679187879e-05,
+   "rest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "bin_1_slide": {
+     "mean": 0.20000001788139343,
+     "lo": 0.20000000298023224,
+     "hi": 0.20000003278255463,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_2_slide": {
+     "mean": 0.20000001788139343,
+     "lo": 0.19999997317790985,
+     "hi": 0.20000001788139343,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_3_slide": {
+     "mean": 0.19999995827674866,
+     "lo": 0.19999992847442627,
+     "hi": 0.20000001788139343,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_4_slide": {
+     "mean": 0.19999998807907104,
+     "lo": 0.19999994337558746,
+     "hi": 0.20000004768371582,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_5_slide": {
+     "mean": 0.19999998807907104,
+     "lo": 0.19999995827674866,
+     "hi": 0.20000003278255463,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_6_slide": {
+     "mean": 0.19999998807907104,
+     "lo": 0.19999994337558746,
+     "hi": 0.20000006258487701,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_7_slide": {
+     "mean": 0.20000000298023224,
+     "lo": 0.19999997317790985,
+     "hi": 0.20000006258487701,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_8_slide": {
+     "mean": 0.19999998807907104,
+     "lo": 0.19999995827674866,
+     "hi": 0.20000003278255463,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "bin_9_slide": {
+     "mean": 0.19999995827674866,
+     "lo": 0.19999992847442627,
+     "hi": 0.20000003278255463,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "pedal_bin_30l": {
+   "moved_on_start_mm": 5.9604644775390625e-05,
+   "base_drift_mm": 0.0001043081283569336,
+   "finite": true,
+   "dofs": [
+    "lid_hinge",
+    "pedal_press"
+   ],
+   "rest_drift": 5.309470907377545e-06,
+   "rest": [
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "lid_hinge": {
+     "mean": -8.159986575329015e-12,
+     "lo": -4.313978341219382e-11,
+     "hi": 1.104788222711095e-11,
+     "pushed": true,
+     "range": [
+      0,
+      1.361356816555577
+     ],
+     "kind": "hinge"
+    },
+    "pedal_press": {
+     "mean": -1.0975262920709383e-09,
+     "lo": -5.844134065569051e-09,
+     "hi": 8.01329946842344e-10,
+     "pushed": true,
+     "range": [
+      0,
+      0.33161255787892263
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "plug_nema_5_15": {
+   "moved_on_start_mm": 10.637577056884766,
+   "base_drift_mm": 0.0025313347578048706,
+   "finite": true
+  },
+  "receptacle_5_15_loose": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "contact_top_neutral_spring",
+    "contact_top_hot_spring",
+    "contact_top_ground_spring",
+    "contact_bottom_neutral_spring",
+    "contact_bottom_hot_spring",
+    "contact_bottom_ground_spring",
+    "screw_1_travel",
+    "screw_2_travel",
+    "screw_3_travel",
+    "screw_4_travel",
+    "screw_5_travel",
+    "screw_1_turn",
+    "screw_2_turn",
+    "screw_3_turn",
+    "screw_4_turn",
+    "screw_5_turn"
+   ],
+   "rest_drift": 6.277833745116368e-05,
+   "rest": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "contact_top_neutral_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_top_hot_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_top_ground_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_neutral_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_hot_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "contact_bottom_ground_spring": {
+     "mean": 0.0013987143756821752,
+     "lo": 0.0013987143756821752,
+     "hi": 0.0013987143756821752,
+     "pushed": true,
+     "range": [
+      0,
+      0.0014
+     ],
+     "kind": "slide"
+    },
+    "screw_1_travel": {
+     "mean": 1.9496618132875537e-13,
+     "lo": 1.9496618132875537e-13,
+     "hi": 1.9496618132875537e-13,
+     "pushed": true,
+     "range": [
+      0,
+      0.00396875
+     ],
+     "kind": "slide"
+    },
+    "screw_2_travel": {
+     "mean": 1.9496618132875537e-13,
+     "lo": 1.9496618132875537e-13,
+     "hi": 1.9496618132875537e-13,
+     "pushed": true,
+     "range": [
+      0,
+      0.00396875
+     ],
+     "kind": "slide"
+    },
+    "screw_3_travel": {
+     "mean": 1.2667220050666117e-10,
+     "lo": 1.2666721838083816e-10,
+     "hi": 1.2667718263248418e-10,
+     "pushed": true,
+     "range": [
+      0,
+      0.00396875
+     ],
+     "kind": "slide"
+    },
+    "screw_4_travel": {
+     "mean": 3.260190450937728e-10,
+     "lo": 3.259906788954936e-10,
+     "hi": 3.2604738353647633e-10,
+     "pushed": true,
+     "range": [
+      0,
+      0.00396875
+     ],
+     "kind": "slide"
+    },
+    "screw_5_travel": {
+     "mean": 3.47279927037647e-10,
+     "lo": 3.47279927037647e-10,
+     "hi": 3.47279927037647e-10,
+     "pushed": true,
+     "range": [
+      0,
+      0.00396875
+     ],
+     "kind": "slide"
+    },
+    "screw_1_turn": {
+     "mean": 31.415925979614258,
+     "lo": 31.415925979614258,
+     "hi": 31.415925979614258,
+     "pushed": true,
+     "range": [
+      0,
+      31.41592653589793
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "refrigerator_top_freezer": {
+   "moved_on_start_mm": 0.008535126224160194,
+   "base_drift_mm": 0.00762939453125,
+   "finite": true,
+   "dofs": [
+    "door_fridge_hinge",
+    "door_freezer_hinge",
+    "crisper_slide"
+   ],
+   "rest_drift": 0.03520882874727249,
+   "rest": [
+    9.999999747378752e-06,
+    9.999999747378752e-06,
+    0.0
+   ],
+   "joints": {
+    "door_fridge_hinge": {
+     "mean": 2.181661605834961,
+     "lo": 2.181661605834961,
+     "hi": 2.18166184425354,
+     "pushed": true,
+     "range": [
+      0,
+      2.181661564992912
+     ],
+     "kind": "hinge"
+    },
+    "door_freezer_hinge": {
+     "mean": 2.181661605834961,
+     "lo": 2.181661605834961,
+     "hi": 2.18166184425354,
+     "pushed": true,
+     "range": [
+      0,
+      2.181661564992912
+     ],
+     "kind": "hinge"
+    },
+    "crisper_slide": {
+     "mean": 0.020128324627876282,
+     "lo": 0.020100563764572144,
+     "hi": 0.020166583359241486,
+     "pushed": true,
+     "range": [
+      0,
+      0.33
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "sliding_window": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "sash_slide",
+    "latch_turn"
+   ],
+   "rest_drift": 6.400710844900459e-05,
+   "rest": [
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "sash_slide": {
+     "mean": 0.0029984996654093266,
+     "lo": 0.0029984996654093266,
+     "hi": 0.0029984996654093266,
+     "pushed": true,
+     "range": [
+      0,
+      0.4
+     ],
+     "kind": "slide"
+    },
+    "latch_turn": {
+     "mean": 1.5707963705062866,
+     "lo": 1.5707963705062866,
+     "hi": 1.5707963705062866,
+     "pushed": true,
+     "range": [
+      0,
+      1.5707963267948966
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "toaster_2slice": {
+   "moved_on_start_mm": 0.0019073631847277284,
+   "base_drift_mm": 0.00048152889939956367,
+   "finite": true,
+   "dofs": [
+    "lever_slide",
+    "knob_browning_turn",
+    "button_cancel_press",
+    "crumb_tray_slide"
+   ],
+   "rest_drift": 4.332990647526458e-05,
+   "rest": [
+    -0.0,
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "joints": {
+    "lever_slide": {
+     "mean": 0.0719994604587555,
+     "lo": 0.07199940830469131,
+     "hi": 0.07199947535991669,
+     "pushed": true,
+     "range": [
+      0,
+      0.072
+     ],
+     "kind": "slide"
+    },
+    "knob_browning_turn": {
+     "mean": 4.188790321350098,
+     "lo": 4.188790321350098,
+     "hi": 4.188790798187256,
+     "pushed": true,
+     "range": [
+      0,
+      4.1887902047863905
+     ],
+     "kind": "hinge"
+    },
+    "button_cancel_press": {
+     "mean": 0.0029985595028847456,
+     "lo": 0.0029985588043928146,
+     "hi": 0.0029985602013766766,
+     "pushed": true,
+     "range": [
+      0,
+      0.003
+     ],
+     "kind": "slide"
+    },
+    "crumb_tray_slide": {
+     "mean": 0.20000001788139343,
+     "lo": 0.20000000298023224,
+     "hi": 0.20000001788139343,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "tool_cabinet_5drawer": {
+   "moved_on_start_mm": 0.03075559251010418,
+   "base_drift_mm": 0.017060261219739914,
+   "finite": true,
+   "dofs": [
+    "drawer_5_slide",
+    "drawer_4_slide",
+    "drawer_3_slide",
+    "drawer_2_slide",
+    "drawer_1_slide",
+    "wheel_left_front_roll",
+    "caster_front_swivel",
+    "wheel_left_rear_roll",
+    "caster_rear_swivel",
+    "wheel_right_front_roll",
+    "wheel_right_rear_roll"
+   ],
+   "rest_drift": 0.03623199835419655,
+   "rest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.9999999494757503e-05,
+    1.9999999494757503e-05,
+    -9.000000136438757e-05,
+    3.9999998989515007e-05,
+    3.9999998989515007e-05,
+    -5.999999848427251e-05
+   ],
+   "joints": {
+    "drawer_5_slide": {
+     "mean": 0.3800000548362732,
+     "lo": 0.3799999952316284,
+     "hi": 0.3800000548362732,
+     "pushed": true,
+     "range": [
+      0,
+      0.38
+     ],
+     "kind": "slide"
+    },
+    "drawer_4_slide": {
+     "mean": 0.3799999952316284,
+     "lo": 0.37999990582466125,
+     "hi": 0.3800000548362732,
+     "pushed": true,
+     "range": [
+      0,
+      0.38
+     ],
+     "kind": "slide"
+    },
+    "drawer_3_slide": {
+     "mean": 0.3799999952316284,
+     "lo": 0.37999993562698364,
+     "hi": 0.3800000548362732,
+     "pushed": true,
+     "range": [
+      0,
+      0.38
+     ],
+     "kind": "slide"
+    },
+    "drawer_2_slide": {
+     "mean": 0.3799999952316284,
+     "lo": 0.37999993562698364,
+     "hi": 0.3800000548362732,
+     "pushed": true,
+     "range": [
+      0,
+      0.38
+     ],
+     "kind": "slide"
+    },
+    "drawer_1_slide": {
+     "mean": 0.3799999952316284,
+     "lo": 0.37999987602233887,
+     "hi": 0.3800000846385956,
+     "pushed": true,
+     "range": [
+      0,
+      0.38
+     ],
+     "kind": "slide"
+    },
+    "wheel_left_front_roll": {
+     "mean": -0.02068324014544487,
+     "lo": -0.030327707529067993,
+     "hi": 0.00020465128181967884,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_front_swivel": {
+     "mean": 0.031096959486603737,
+     "lo": 0.011490030214190483,
+     "hi": 0.05132124945521355,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_left_rear_roll": {
+     "mean": -0.004188221879303455,
+     "lo": -0.012502211146056652,
+     "hi": -4.578459993354045e-05,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "caster_rear_swivel": {
+     "mean": 0.013259079307317734,
+     "lo": 0.0014169752830639482,
+     "hi": 0.03266425058245659,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_right_front_roll": {
+     "mean": -0.004463645163923502,
+     "lo": -0.016649482771754265,
+     "hi": 0.0026186974719166756,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_right_rear_roll": {
+     "mean": -0.003159767482429743,
+     "lo": -0.01665422134101391,
+     "hi": 0.017451202496886253,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    }
+   }
+  },
+  "toolbox_19in": {
+   "moved_on_start_mm": 0.008530247956514359,
+   "base_drift_mm": 0.012063214555382729,
+   "finite": true,
+   "dofs": [
+    "lid_hinge",
+    "latch_left_open",
+    "latch_right_open",
+    "handle_fold"
+   ],
+   "rest_drift": 0.003939333371818066,
+   "rest": [
+    0.0,
+    0.0,
+    0.0,
+    1.9999999494757503e-05
+   ],
+   "joints": {
+    "lid_hinge": {
+     "mean": 4.468389391831806e-08,
+     "lo": -5.006239867100248e-10,
+     "hi": 2.422039813154697e-07,
+     "pushed": true,
+     "range": [
+      0,
+      1.8325957145940461
+     ],
+     "kind": "hinge"
+    },
+    "latch_left_open": {
+     "mean": 1.7453105449676514,
+     "lo": 1.7453101873397827,
+     "hi": 1.7453107833862305,
+     "pushed": true,
+     "range": [
+      0,
+      1.7453292519943295
+     ],
+     "kind": "hinge"
+    },
+    "latch_right_open": {
+     "mean": 1.7453105449676514,
+     "lo": 1.7453103065490723,
+     "hi": 1.7453105449676514,
+     "pushed": true,
+     "range": [
+      0,
+      1.7453292519943295
+     ],
+     "kind": "hinge"
+    },
+    "handle_fold": {
+     "mean": 1.5707955360412598,
+     "lo": 1.5707955360412598,
+     "hi": 1.5707957744598389,
+     "pushed": true,
+     "range": [
+      0,
+      1.5707963267948966
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "tote_attached_lid": {
+   "moved_on_start_mm": 0.015385042876005173,
+   "base_drift_mm": 0.008730923756957054,
+   "finite": true,
+   "dofs": [
+    "lid_front_hinge",
+    "lid_back_hinge"
+   ],
+   "rest_drift": 0.001234432333149016,
+   "rest": [
+    -0.0,
+    0.0
+   ],
+   "joints": {
+    "lid_front_hinge": {
+     "mean": -4.865000763354388e-12,
+     "lo": -5.089425061943764e-11,
+     "hi": 4.606332676404534e-11,
+     "pushed": true,
+     "range": [
+      0,
+      4.572762640225143
+     ],
+     "kind": "hinge"
+    },
+    "lid_back_hinge": {
+     "mean": 5.4493469292538066e-08,
+     "lo": -1.4815978444104871e-09,
+     "hi": 3.899469902535202e-07,
+     "pushed": true,
+     "range": [
+      0,
+      4.572762640225143
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "valve_station": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "lever_turn",
+    "handwheel_turn",
+    "stem_rise"
+   ],
+   "rest_drift": 0.0,
+   "rest": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "lever_turn": {
+     "mean": 1.5707963705062866,
+     "lo": 1.5707963705062866,
+     "hi": 1.5707963705062866,
+     "pushed": true,
+     "range": [
+      0,
+      1.5707963267948966
+     ],
+     "kind": "hinge"
+    },
+    "handwheel_turn": {
+     "mean": 25.132741928100586,
+     "lo": 25.132741928100586,
+     "hi": 25.132741928100586,
+     "pushed": true,
+     "range": [
+      0,
+      25.132741228718345
+     ],
+     "kind": "hinge"
+    },
+    "stem_rise": {
+     "mean": 7.917017193735665e-13,
+     "lo": 7.917017193735665e-13,
+     "hi": 7.917017193735665e-13,
+     "pushed": true,
+     "range": [
+      0,
+      0.012
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "washer_front_load": {
+   "moved_on_start_mm": 0.0076294527389109135,
+   "base_drift_mm": 0.0002384185791015625,
+   "finite": true,
+   "dofs": [
+    "drum_spin",
+    "door_hinge",
+    "soap_drawer_slide",
+    "knob_program_turn",
+    "button_start_press"
+   ],
+   "rest_drift": 0.028842242434620857,
+   "rest": [
+    -1.9999999494757503e-05,
+    3.9999998989515007e-05,
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "drum_spin": {
+     "mean": -3.7598332710331306e-05,
+     "lo": -0.00017883900727611035,
+     "hi": 0.00015158855239860713,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "door_hinge": {
+     "mean": 2.6179938316345215,
+     "lo": 2.6179938316345215,
+     "hi": 2.6179940700531006,
+     "pushed": true,
+     "range": [
+      0,
+      2.6179938779914944
+     ],
+     "kind": "hinge"
+    },
+    "soap_drawer_slide": {
+     "mean": 0.20000001788139343,
+     "lo": 0.19999998807907104,
+     "hi": 0.20000003278255463,
+     "pushed": true,
+     "range": [
+      0,
+      0.2
+     ],
+     "kind": "slide"
+    },
+    "knob_program_turn": {
+     "mean": 5.235987663269043,
+     "lo": 5.235987663269043,
+     "hi": 5.235987663269043,
+     "pushed": true,
+     "range": [
+      0,
+      5.235987755982989
+     ],
+     "kind": "hinge"
+    },
+    "button_start_press": {
+     "mean": 0.0029984288848936558,
+     "lo": 0.0029984277207404375,
+     "hi": 0.0029984291177242994,
+     "pushed": true,
+     "range": [
+      0,
+      0.003
+     ],
+     "kind": "slide"
+    }
+   }
+  },
+  "wheelie_bin_120l": {
+   "moved_on_start_mm": 0.05054474622011185,
+   "base_drift_mm": 0.03238370642066002,
+   "finite": true,
+   "dofs": [
+    "lid_hinge",
+    "wheel_left_roll",
+    "wheel_right_roll"
+   ],
+   "rest_drift": 2.842926278390223e-06,
+   "rest": [
+    0.0,
+    -0.00139999995008111,
+    -0.0022499999031424522
+   ],
+   "joints": {
+    "lid_hinge": {
+     "mean": 8.358165271005191e-10,
+     "lo": -5.841521155680596e-10,
+     "hi": 2.9524325206864432e-09,
+     "pushed": true,
+     "range": [
+      0,
+      4.572762640225143
+     ],
+     "kind": "hinge"
+    },
+    "wheel_left_roll": {
+     "mean": -0.0027748055290430784,
+     "lo": -0.0036340432707220316,
+     "hi": -0.0014164467575028539,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    },
+    "wheel_right_roll": {
+     "mean": -0.004631604999303818,
+     "lo": -0.007450437638908625,
+     "hi": -0.002586193149909377,
+     "pushed": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "kind": "spin"
+    }
+   }
+  },
+  "window_double_hung_36x60": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "upper_sash_slide",
+    "lower_sash_slide",
+    "lock_turn"
+   ],
+   "rest_drift": 1.1018204577883939e-14,
+   "rest": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "joints": {
+    "upper_sash_slide": {
+     "mean": 0.0005000435630790889,
+     "lo": 0.0005000435630790889,
+     "hi": 0.0005000435630790889,
+     "pushed": true,
+     "range": [
+      0,
+      0.6
+     ],
+     "kind": "slide"
+    },
+    "lower_sash_slide": {
+     "mean": 0.0005000269738957286,
+     "lo": 0.0005000269738957286,
+     "hi": 0.0005000269738957286,
+     "pushed": true,
+     "range": [
+      0,
+      0.6
+     ],
+     "kind": "slide"
+    },
+    "lock_turn": {
+     "mean": 3.1415927410125732,
+     "lo": 3.1415927410125732,
+     "hi": 3.1415927410125732,
+     "pushed": true,
+     "range": [
+      0,
+      3.141592653589793
+     ],
+     "kind": "hinge"
+    }
+   }
+  },
+  "wire_12awg_300mm": {
+   "moved_on_start_mm": 0.0,
+   "base_drift_mm": 0.0,
+   "finite": true,
+   "dofs": [
+    "bend_01",
+    "bend_02",
+    "bend_03",
+    "bend_04",
+    "bend_05",
+    "bend_06",
+    "bend_07",
+    "bend_08",
+    "bend_09",
+    "bend_10",
+    "bend_11",
+    "bend_12",
+    "bend_13",
+    "bend_14",
+    "bend_15",
+    "bend_16",
+    "bend_17",
+    "bend_18",
+    "bend_19",
+    "bend_20",
+    "bend_21",
+    "bend_22",
+    "bend_23",
+    "bend_24",
+    "bend_25",
+    "bend_26",
+    "bend_27",
+    "bend_28",
+    "bend_29",
+    "bend_30",
+    "bend_31",
+    "bend_32",
+    "bend_33",
+    "bend_34",
+    "bend_35",
+    "bend_36",
+    "bend_37",
+    "bend_38",
+    "bend_39",
+    "bend_40",
+    "bend_41",
+    "bend_42",
+    "bend_43",
+    "bend_44",
+    "bend_45",
+    "bend_46",
+    "bend_47",
+    "bend_48",
+    "bend_49",
+    "bend_50",
+    "bend_51",
+    "bend_52",
+    "bend_53",
+    "bend_54",
+    "bend_55",
+    "bend_56",
+    "bend_57",
+    "bend_58",
+    "bend_59"
+   ],
+   "rest_drift": 0.5495964288711548,
+   "rest": [
+    -0.0,
+    0.0013699999544769526,
+    -0.0,
+    0.0010999999940395355,
+    -0.0,
+    0.0008800000068731606,
+    -0.0,
+    0.000699999975040555,
+    -0.0,
+    0.0005499999970197678,
+    -0.0,
+    0.0004299999854993075,
+    -0.0,
+    0.00033000000985339284,
+    -0.0,
+    0.0002500000118743628,
+    -0.0,
+    0.0001900000061141327,
+    -0.0,
+    0.00014000000373926014,
+    -0.0,
+    0.00011000000085914508,
+    -0.0,
+    7.999999797903001e-05,
+    -0.0,
+    5.999999848427251e-05,
+    -0.0,
+    3.9999998989515007e-05,
+    -0.0,
+    2.9999999242136255e-05,
+    -0.0,
+    1.9999999494757503e-05,
+    -0.0,
+    9.999999747378752e-06,
+    -0.0,
+    9.999999747378752e-06,
+    -0.0,
+    9.999999747378752e-06,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "joints": {
+    "bend_01": {
+     "mean": 0.8726646900177002,
+     "lo": 0.8726646900177002,
+     "hi": 0.8726646900177002,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_02": {
+     "mean": 0.8726646900177002,
+     "lo": 0.8726646900177002,
+     "hi": 0.8726646900177002,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_03": {
+     "mean": 0.8726646304130554,
+     "lo": 0.8726646304130554,
+     "hi": 0.8726646304130554,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_04": {
+     "mean": 0.8726646900177002,
+     "lo": 0.8726646900177002,
+     "hi": 0.8726646900177002,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_05": {
+     "mean": 0.8726645708084106,
+     "lo": 0.8726645708084106,
+     "hi": 0.8726645708084106,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_06": {
+     "mean": 0.8726646900177002,
+     "lo": 0.8726646900177002,
+     "hi": 0.8726646900177002,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_07": {
+     "mean": 0.8726645708084106,
+     "lo": 0.8726645708084106,
+     "hi": 0.8726645708084106,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_08": {
+     "mean": 0.8726646900177002,
+     "lo": 0.8726646900177002,
+     "hi": 0.8726646900177002,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_09": {
+     "mean": 0.8726645708084106,
+     "lo": 0.8726645708084106,
+     "hi": 0.8726645708084106,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_10": {
+     "mean": 0.8726646304130554,
+     "lo": 0.8726646304130554,
+     "hi": 0.8726646304130554,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_11": {
+     "mean": 0.8726645708084106,
+     "lo": 0.8726645708084106,
+     "hi": 0.8726645708084106,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    },
+    "bend_12": {
+     "mean": 0.8726646304130554,
+     "lo": 0.8726646304130554,
+     "hi": 0.8726646304130554,
+     "pushed": true,
+     "range": [
+      -0.8726646259971648,
+      0.8726646259971648
+     ],
+     "kind": "hinge"
+    }
+   }
+  }
+ }
+}

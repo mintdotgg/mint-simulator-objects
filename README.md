@@ -3,7 +3,7 @@
 33 objects for robot simulation: doors, drawers, appliances, tools, wiring parts and warehouse gear a robot can open, press, turn and
 carry. Each one has the size of a real one, with masses, friction, collision shapes and, where the real one
 moves, working joints, and comes as **MJCF, URDF,
-OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim, and the measured values are in this repository.
+OpenUSD and GLB**. The MJCF and USD files pass their tests in MuJoCo and Isaac Sim (5.1 and 6.3), and the measured values are in this repository.
 All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 5.0.0.
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
@@ -69,6 +69,20 @@ from isaacsim.core.utils.stage import add_reference_to_stage
 
 add_reference_to_stage("/path/to/objects/door_lever_36x80/door_lever_36x80.usda", "/World/Door")
 ```
+
+In Isaac Sim 6, the older `World` and `SingleArticulation` classes start each sprung joint at its spring's target when you call `world.reset()`. For a
+preloaded spring that lies beyond the stop, so levers snap back once and the office chair hops about 30 mm. Three lines after the reset prevent it:
+
+```python
+import numpy as np
+from isaacsim.core.utils.types import ArticulationAction
+
+targets = obj.get_applied_action().joint_positions
+obj.set_joint_positions(np.zeros(obj.num_dof))
+obj.apply_action(ArticulationAction(joint_positions=targets))  # set_joint_positions() moved the springs' targets too
+```
+
+Dragging a file into the stage and pressing Play needs nothing.
 
 **ROS, Drake, PyBullet**: load the `.urdf`. These files have not been run in a simulator yet, see [Good to know](#good-to-know) for the fixed
 base and the mesh paths.
@@ -175,9 +189,9 @@ the front faces +Z. Floor objects have their origin on the floor.
 | Tray for 20 cylindrical cells | 10 of 10 | 2 of 2 | 0 failures, 1 warning |
 | Double-hung window, 36 x 60 in | 19 of 19 | 9 of 9 | 0 failures, 0 warnings |
 
-MuJoCo 4.2.0: 699 of 699. Isaac Sim 5.1.0.rc.19.5, PhysX: 333 of 333. The validator's warnings are about vertices that touch between separate solid parts and tiny triangles in the lettering.
+MuJoCo 4.2.0: 699 of 699. Isaac Sim 5.1.0.rc.19.5, PhysX: 333 of 333, and the same 333 of 333 in Isaac Sim 6.3.0.rc.22.6. The validator's warnings are about vertices that touch between separate solid parts and tiny triangles in the lettering.
 
-`tests_mujoco.json` and `tests_isaac.json` hold every measured value and its limit. The validator ran with all its default rules.
+`tests_mujoco.json`, `tests_isaac.json` (5.1) and `tests_isaac_6_3.json` hold every measured value and its limit. The validator ran with all its default rules.
 
 Forces and loads are measured in MuJoCo, with set forces and plain blocks as loads, at a time step of 2 ms (1 ms for the driver bit).
 The films above are examples, not part of the tests.
@@ -189,7 +203,8 @@ receptacle they also turn its screws out and snap one tab off.
 **On the GPU:** 64 copies of each object, 2,112 in all, ran together for 30 seconds in Isaac Sim 5.1 with GPU PhysX on one NVIDIA L4
 (TGS, 240 steps a second). We pushed 131 of the 205 joints, up to 12 per object, and left out wheels and other parts that spin freely.
 All values stayed finite, and after the same push each joint stands within 3.4% of its range from where it stands on the CPU. The values
-are in `tests_isaac_gpu.json`.
+are in `tests_isaac_gpu.json`. In Isaac Sim 6.3 we ran 16 copies of each, 528 in all, with the same pushes: each pushed joint stands within 0.1% of
+its range from the CPU (`tests_isaac_gpu_6_3.json`).
 
 **SimReady:** all 33 pass `simready-validate` 2026.10.0 against the profile `Robotics-Prop` 5.0.0 with no blocking failure. Each USD file
 carries a facing direction, a class label, a Wikidata code, material labels, a thumbnail and the provenance fields. Optional parts of the
@@ -212,7 +227,7 @@ list for each object. We have not run NVIDIA's runtime benchmark, and the object
 - Some parts need another part first, as in reality: a lid waits for its latches, a rack for its door. `needs` in `asset.json`
   lists them.
 - URDF has no springs or surface friction, so buttons, levers and flaps do not return by themselves there. Both are in `asset.json`.
-- In USD, joint friction is a force or torque (`physxJointAxis`, Isaac Sim 5). Older versions ignore it, so joints move more freely.
+- In USD, joint friction is a force or torque (`physxJointAxis`, Isaac Sim 5 and 6). Older versions ignore it, so joints move more freely.
 - In MuJoCo the two door bolts can also click in by themselves when a door is pushed shut. In USD and URDF a bolt follows its lever
   or push bar only, and the pedal bin's lid follows its pedal only.
 - The wall outlet grips the plug with six sprung contacts. In our MuJoCo test it takes about 34 N to push the plug in and 24 N to
