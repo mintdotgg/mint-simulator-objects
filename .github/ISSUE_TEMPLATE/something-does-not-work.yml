@@ -1,0 +1,25 @@
+name: Something does not work
+description: An object that does not load, move or rest as it should.
+title: "Problem: "
+body:
+  - type: input
+    id: object
+    attributes:
+      label: Which object and which file?
+      placeholder: door_lever_36x80, the .usda file
+    validations:
+      required: true
+  - type: input
+    id: simulator
+    attributes:
+      label: Simulator and version
+      placeholder: Isaac Sim 6.3, GPU PhysX, 240 steps a second
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: A few lines of code that show it help most.
+    validations:
+      required: true

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "The objects are CC0, so no credit is needed. If you want to cite them in a paper, use this."
+type: dataset
+title: "Mint Simulator Objects: 33 articulated SimReady objects for Isaac Sim, Isaac Lab and MuJoCo"
+authors:
+  - name: "Mint"
+    website: "https://mint.gg"
+url: "https://github.com/mintdotgg/mint-simulator-objects"
+license: CC0-1.0
+version: "1.1.0"
+date-released: "2026-12-23"
+keywords:
+  - robot simulation
+  - articulated objects
+  - SimReady
+  - OpenUSD
+  - MJCF
+  - URDF

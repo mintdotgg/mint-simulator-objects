@@ -1,0 +1,42 @@
+name: Request an object
+description: Say which object your robot needs. We build some of the requests and publish them here under CC0.
+title: "Object: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. If the object is your own design, or you need a whole set, use [mint.gg/made-to-order](https://mint.gg/made-to-order) or write to hello@mint.gg.
+  - type: input
+    id: object
+    attributes:
+      label: What is the object?
+      placeholder: A chest freezer with a sliding glass lid
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What should the robot do with it?
+      placeholder: Slide the lid open with one hand, take a box out, close it again
+    validations:
+      required: true
+  - type: textarea
+    id: size
+    attributes:
+      label: Sizes, a product link or a drawing
+      description: One known measurement is enough to start.
+  - type: dropdown
+    id: simulator
+    attributes:
+      label: Which simulator do you use?
+      multiple: true
+      options:
+        - Isaac Sim
+        - Isaac Lab
+        - MuJoCo
+        - MuJoCo Warp or MJX
+        - Newton
+        - Genesis
+        - Gazebo or ROS
+        - Drake
+        - Another one

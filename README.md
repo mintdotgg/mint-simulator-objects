@@ -9,7 +9,8 @@ In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors 
 
 Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 
-[See them move in the browser](https://mint.gg/made-to-order) · [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip)
+[See them move in the browser](https://mint.gg/made-to-order) · [Download everything as one ZIP](https://github.com/mintdotgg/mint-simulator-objects/archive/refs/heads/main.zip) ·
+[Need another object?](#need-an-object-that-is-not-here)
 
 <table>
 <tr>
@@ -261,5 +262,9 @@ list for each object. We have not run NVIDIA's runtime benchmark, and the object
 
 ## Need an object that is not here?
 
-[Open an issue](https://github.com/mintdotgg/mint-simulator-objects/issues) and say what it is. Mint also builds sets to order, from a
-list, photos or drawings: [mint.gg/made-to-order](https://mint.gg/made-to-order).
+[Request it](https://github.com/mintdotgg/mint-simulator-objects/issues/new?template=request-an-object.yml): say what it is, what the robot
+should do with it and which simulator you use. We build some of the requests and publish them here under CC0.
+
+**For your own parts, or a whole set, Mint builds to order:** $2,500 a month for 25 objects like these, from a list, photos, drawings or STEP
+files, with the same kinds of files and the same tests. Cancel any time, and get a full refund if you reject the first delivery. The rights to
+what we make for you go to you. [See the plan](https://mint.gg/made-to-order#plans) or write to hello@mint.gg.
