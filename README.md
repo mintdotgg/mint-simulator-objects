@@ -84,6 +84,22 @@ obj.apply_action(ArticulationAction(joint_positions=targets))  # set_joint_posit
 
 Dragging a file into the stage and pressing Play needs nothing.
 
+**Isaac Lab 3.1**: [`examples/isaac_lab_doors.py`](examples/isaac_lab_doors.py) loads 1,024 doors at once. Pulled with 60 N, all 1,024 stay shut. With the
+lever turned, all 1,024 open. It simulates 8 seconds in 7 on one NVIDIA L4, and Isaac Sim does not have to be installed.
+
+```python
+door = ArticulationCfg(
+    prim_path="{ENV_REGEX_NS}/Door",
+    spawn=sim_utils.UsdFileCfg(usd_path="/path/to/objects/door_lever_36x80/door_lever_36x80.usda"),
+    actuators={},  # keeps the springs, friction and limits in the file
+)
+```
+
+- All 33 objects load there with all 205 joints and come to rest (PhysX backend, 16 copies each). Load the four without joints as `RigidObjectCfg`.
+- Start loose objects 5 mm above the floor, with `init_state=ArticulationCfg.InitialStateCfg(pos=(0, 0, 0.005))`. Placed exactly on it, this backend
+  threw some copies of the microwave and the toolbox.
+- With the Newton backend the simulation fails when the lever turns, so we do not support it yet.
+
 **ROS, Drake, PyBullet**: load the `.urdf`. These files have not been run in a simulator yet, see [Good to know](#good-to-know) for the fixed
 base and the mesh paths.
 
