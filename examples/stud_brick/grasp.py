@@ -3,7 +3,7 @@ How much pull and twist does each grasp stand? Offsets from a seed, three fricti
 import json, math, sys, numpy as np, mujoco as mj, stud_brick as sb
 SQUEEZE = 20.0                # N on each finger: a choice
 PAD_W, PAD_H, PAD_T = 25.0, 40.0, 5.0   # mm. An assumption
-TRAVEL, PAD_K = 12.9, 0.4     # sprung pad, mm and N/mm. Travel read from fig. 12: their simulated jaws stand 6 mm apart with a 31.8 mm brick in hand, 12.9 mm a side. The spring is a choice
+TRAVEL, PAD_K = 12.9, 0.4     # mm of travel: an assumption
 SWITCH = 25.4/2               # over the studs the brick is 25.4 mm wide: pads that give more than half of it let the jaws shut before they bear, and only the spring presses
 MU = (0.30, 0.45, 0.60)       # pad on brick. Above 25/31.8 = 0.79 stiff pads wedge the brick on two opposite corners, whatever its shape: another experiment
 S = sb.SIZE[16]
