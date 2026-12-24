@@ -1,0 +1,99 @@
+{
+ "mujoco": "4.2.0",
+ "mujoco_warp": "4.2.0",
+ "device": "cpu",
+ "worlds": 10,
+ "time_step": 0.001,
+ "results": [
+  {
+   "test": "no error",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 41.8,
+   "warp_push_N": 41.8,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "1 mm sideways",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 41.8,
+   "warp_push_N": 41.8,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "0.8 mm up",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 41.9,
+   "warp_push_N": 41.9,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "0.8 mm down",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 41.6,
+   "warp_push_N": 41.6,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "rolled by 2 degrees",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 43.4,
+   "warp_push_N": 43.4,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "top first by 3 degrees",
+   "mujoco_mm_left": 0.04,
+   "warp_mm_left": 0.04,
+   "mujoco_push_N": 59.8,
+   "warp_push_N": 59.8,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "turned sideways by 3 degrees",
+   "mujoco_mm_left": 0.0,
+   "warp_mm_left": 0.0,
+   "mujoco_push_N": 53.3,
+   "warp_push_N": 53.3,
+   "need": "both in, push within 10 %",
+   "ok": true
+  },
+  {
+   "test": "2.2 mm sideways",
+   "mujoco_mm_left": 23.06,
+   "warp_mm_left": 23.06,
+   "mujoco_push_N": 80.0,
+   "warp_push_N": 80.0,
+   "need": "both stay out",
+   "ok": true
+  },
+  {
+   "test": "2 mm up",
+   "mujoco_mm_left": 22.44,
+   "warp_mm_left": 22.44,
+   "mujoco_push_N": 80.0,
+   "warp_push_N": 80.0,
+   "need": "both stay out",
+   "ok": true
+  },
+  {
+   "test": "rolled by 7 degrees",
+   "mujoco_mm_left": 17.78,
+   "warp_mm_left": 17.79,
+   "mujoco_push_N": 80.0,
+   "warp_push_N": 80.0,
+   "need": "both stay out",
+   "ok": true
+  }
+ ]
+}

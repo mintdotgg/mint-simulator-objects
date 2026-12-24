@@ -1,0 +1,89 @@
+{
+ "ovphysx": "0.8.1.45833638316",
+ "results": [
+  {
+   "test": "500 steps a second, pushed in: it goes fully in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "   the shutters are open",
+   "value": 5.596,
+   "unit": "mm",
+   "need": "> 4.9 of 5.6",
+   "ok": true
+  },
+  {
+   "test": "   largest push on the way in, against MuJoCo",
+   "value": 1.033,
+   "unit": "(42.7 N to 41.3 N)",
+   "need": "0.75 to 1.25",
+   "ok": true
+  },
+  {
+   "test": "   pull that takes it out, against MuJoCo",
+   "value": 1.003,
+   "unit": "(25.7 N to 25.6 N)",
+   "need": "0.8 to 1.2",
+   "ok": true
+  },
+  {
+   "test": "   pull that takes it out",
+   "value": 25.687,
+   "unit": "N",
+   "need": "<= 36",
+   "ok": true
+  },
+  {
+   "test": "   out again: the shutters are shut",
+   "value": -0.0,
+   "unit": "mm open",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "line and neutral pins without the earth pin, 83 N: the shutters have moved",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "< 0.75: the holes stay covered",
+   "ok": true
+  },
+  {
+   "test": "   and the pins stand",
+   "value": 5.1,
+   "unit": "mm deep",
+   "need": "< 5.6, at the shutters",
+   "ok": true
+  },
+  {
+   "test": "plugged in, no guide, left alone and then pulled at 10 N: it stays in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "measured": "other step rates: mm left, push N, pull N",
+   "value": {
+    "120": [
+     0.0,
+     75.28,
+     72.5
+    ],
+    "240": [
+     0.0,
+     39.11,
+     24.15
+    ],
+    "1000": [
+     0.0,
+     43.66,
+     26.44
+    ]
+   },
+   "unit": ""
+  }
+ ]
+}

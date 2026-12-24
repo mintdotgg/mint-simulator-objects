@@ -1,0 +1,335 @@
+{
+ "mujoco": "4.2.0",
+ "object": "uk_plug",
+ "results": [
+  {
+   "test": "pushed in at 20 mm/s: it goes fully in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "largest push on the way in",
+   "value": 41.345,
+   "unit": "N",
+   "need": "< 80, the limit of our hand (no published limit found)",
+   "ok": true
+  },
+  {
+   "measured": "where the push is largest",
+   "value": 2.4,
+   "unit": "mm left"
+  },
+  {
+   "test": "pull that takes it out",
+   "value": 25.61,
+   "unit": "N",
+   "need": "<= 36, BS 1363-2 clause 13.8 [5] p. 28",
+   "ok": true
+  },
+  {
+   "test": "the same against the value asked for, pull_N = 25",
+   "value": 1.024,
+   "unit": "",
+   "need": "0.9 to 1.1",
+   "ok": true
+  },
+  {
+   "test": "going in, the earth pin touches this much earlier than line and neutral",
+   "value": 3.898,
+   "unit": "mm",
+   "need": "> 1: earth first, clause 10.1 [4] p. 10",
+   "ok": true
+  },
+  {
+   "test": "coming out, line and neutral let go this much earlier than earth",
+   "value": 3.899,
+   "unit": "mm",
+   "need": "> 1: earth last, clause 10.1",
+   "ok": true
+  },
+  {
+   "test": "shutters when the line and neutral pins arrive: air under the pins",
+   "value": 0.155,
+   "unit": "mm",
+   "need": "> 0.1",
+   "ok": true
+  },
+  {
+   "measured": "force that opens the shutters",
+   "value": 7.2,
+   "unit": "N"
+  },
+  {
+   "test": "plug out: the shutters are shut again",
+   "value": -0.001,
+   "unit": "mm open",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "left alone for half a second, then pulled at 10 N: it stays in",
+   "value": 0.063,
+   "unit": "mm left",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "push and pull with steps of 0.5, 1 and 2 ms instead of 0.2: largest change",
+   "value": 3.458,
+   "unit": "%",
+   "need": "< 5. From 3 ms on the forces are wrong",
+   "ok": true
+  },
+  {
+   "measured": "the same with a step of 3 ms, which is too long: push, pull",
+   "value": [
+    54.7,
+    24.9
+   ],
+   "unit": "N"
+  },
+  {
+   "test": "thickest and longest pins, shortest earth pin, tightest socket: it goes in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "   and comes out with",
+   "value": 26.555,
+   "unit": "N",
+   "need": "<= 36",
+   "ok": true
+  },
+  {
+   "test": "thinnest and shortest pins, longest earth pin, widest socket: it goes in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "   and comes out with",
+   "value": 24.691,
+   "unit": "N",
+   "need": "<= 36",
+   "ok": true
+  },
+  {
+   "test": "30 random plugs, sockets and forces, all lined up: gone in",
+   "value": 30.0,
+   "unit": "of 30",
+   "need": "30",
+   "ok": true
+  },
+  {
+   "measured": "their largest push, smallest to largest",
+   "value": [
+    19.3,
+    45.0,
+    58.9
+   ],
+   "unit": "N: min, middle, max"
+  },
+  {
+   "test": "their pull, the largest",
+   "value": 35.657,
+   "unit": "N",
+   "need": "<= 36",
+   "ok": true
+  },
+  {
+   "measured": "their pull",
+   "value": [
+    13.7,
+    28.6,
+    35.7
+   ],
+   "unit": "N: min, middle, max"
+  },
+  {
+   "test": "line and neutral pins without the earth pin, 83 N: the shutters have moved",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "< 0.1: shut",
+   "ok": true
+  },
+  {
+   "test": "   and the pins stand",
+   "value": 5.1,
+   "unit": "mm deep",
+   "need": "< 5.4, at the shutters",
+   "ok": true
+  },
+  {
+   "test": "the line pin alone, 83 N: the shutters have moved",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "< 0.1: shut",
+   "ok": true
+  },
+  {
+   "test": "   and the pins stand",
+   "value": 5.099,
+   "unit": "mm deep",
+   "need": "< 5.4, at the shutters",
+   "ok": true
+  },
+  {
+   "test": "line and neutral pins, looking down by 3 degrees, 83 N: the shutters have moved",
+   "value": 0.178,
+   "unit": "mm",
+   "need": "< 0.75: the holes stay covered",
+   "ok": true
+  },
+  {
+   "test": "   and the pins stand",
+   "value": 5.058,
+   "unit": "mm deep",
+   "need": "< 5.4, at the shutters",
+   "ok": true
+  },
+  {
+   "test": "line and neutral pins, 83 N, and dragged down with 80 N: the shutters have moved",
+   "value": 0.342,
+   "unit": "mm",
+   "need": "< 0.75: the holes stay covered",
+   "ok": true
+  },
+  {
+   "test": "upside down in front of the socket, 83 N: its face stays away",
+   "value": 22.713,
+   "unit": "mm",
+   "need": "> 22: nothing went in",
+   "ok": true
+  },
+  {
+   "test": "   and left_mm says",
+   "value": 38.373,
+   "unit": "mm left",
+   "need": "> 30",
+   "ok": true
+  },
+  {
+   "test": "upside down, earth pin in its own hole, 83 N: its face stays away",
+   "value": 17.673,
+   "unit": "mm",
+   "need": "> 17: line and neutral stand on the face",
+   "ok": true
+  },
+  {
+   "test": "   the shutters open a slit of",
+   "value": 0.654,
+   "unit": "mm",
+   "need": "< 1 of 4.7",
+   "ok": true
+  },
+  {
+   "test": "stopped half way and let go: the middle of its face stands off 5.01 mm, left_mm says",
+   "value": 5.089,
+   "unit": "mm left",
+   "need": "the same up to 0.2 more, for it counts the farthest pin; NOT IN",
+   "ok": true
+  },
+  {
+   "test": "stopped just before the end and let go: the middle of its face stands off 0.94 mm, left_mm says",
+   "value": 1.082,
+   "unit": "mm left",
+   "need": "the same up to 0.2 more, for it counts the farthest pin; NOT IN",
+   "ok": true
+  },
+  {
+   "test": "stopped almost there and let go: the middle of its face stands off 0.59 mm, left_mm says",
+   "value": 0.714,
+   "unit": "mm left",
+   "need": "the same up to 0.2 more, for it counts the farthest pin; NOT IN",
+   "ok": true
+  },
+  {
+   "test": "held by two pads with 70 N, nothing else: it goes in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "   comes out again",
+   "value": 30.018,
+   "unit": "mm out",
+   "need": "> 25",
+   "ok": true
+  },
+  {
+   "test": "   and has slid in the pads",
+   "value": 0.018,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "measured": "the same with less force on the pads (friction 0.8): mm left, mm slid. After 0.5 mm they stand against the shoulder of the plug",
+   "value": {
+    "20": [
+     0.0,
+     0.5
+    ],
+    "30": [
+     0.0,
+     0.5
+    ],
+    "40": [
+     0.0,
+     0.03
+    ],
+    "70": [
+     0.0,
+     0.02
+    ]
+   },
+   "unit": "N: mm, mm"
+  },
+  {
+   "test": "5 mm to the side, pressed on with 6 N and moved across by a hand of 1,000 N/m: the earth pin drops into its hole",
+   "value": 18.234,
+   "unit": "mm from the face",
+   "need": "< 20",
+   "ok": true
+  },
+  {
+   "test": "   and then it goes in",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "measured": "the same with a hand of 200 N/m: friction holds the pin where it is",
+   "value": 22.7,
+   "unit": "mm from the face"
+  },
+  {
+   "test": "uk_plug.xml: the plug lies on the table, after two seconds it has moved",
+   "value": 0.015,
+   "unit": "mm",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "uk_plug_in.xml: after a second",
+   "value": 0.002,
+   "unit": "mm left",
+   "need": "< 0.5, shutters open",
+   "ok": true
+  },
+  {
+   "test": "uk_plug_hand.xml: the slider at its end",
+   "value": 0.0,
+   "unit": "mm left",
+   "need": "40 at the start, < 0.05 at the end",
+   "ok": true
+  }
+ ]
+}

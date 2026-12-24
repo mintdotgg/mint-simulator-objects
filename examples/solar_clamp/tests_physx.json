@@ -1,0 +1,81 @@
+{
+ "ovphysx": "0.8.1.45833638316",
+ "results": [
+  {
+   "test": "500 steps a second, loose on the rails for a second: largest movement of a corner",
+   "value": 0.0006,
+   "unit": "mm peak to peak",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "   it lies at the height of the rail",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "0 +-0.3",
+   "ok": true
+  },
+  {
+   "test": "   uplift 1500 Pa for 0.1 s, clamps open: it moves",
+   "value": 779.7353,
+   "unit": "mm",
+   "need": "> 50",
+   "ok": true
+  },
+  {
+   "test": "   clamped, a second at rest: largest movement of a corner",
+   "value": 0.0001,
+   "unit": "mm peak to peak",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "   uplift 2400 Pa, 7455 N: it moves",
+   "value": 0.0003,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "   uplift 4800 Pa, 14910 N: it moves",
+   "value": 0.002,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "   let down 20 mm beside its place, slid home, let go: the mid clamps reach over the frame by",
+   "value": 11.4753,
+   "unit": "mm",
+   "need": ">= 10",
+   "ok": true
+  },
+  {
+   "test": "   it lies at the height of the rail",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "0 +-0.3",
+   "ok": true
+  },
+  {
+   "measured": "other step rates: corner noise at rest, movement at 2400 Pa and at 4800 Pa, mm",
+   "value": {
+    "120": [
+     0.0,
+     0.018,
+     0.045
+    ],
+    "240": [
+     0.0,
+     0.001,
+     0.002
+    ],
+    "1000": [
+     0.0,
+     0.001,
+     0.003
+    ]
+   }
+  }
+ ]
+}
