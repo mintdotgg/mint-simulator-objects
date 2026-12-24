@@ -1,0 +1,243 @@
+{
+ "ovphysx": "0.8.1.45833638316",
+ "results": [
+  {
+   "test": "240 Hz, 64 iterations: two bricks at rest for a second: height is off by",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.05, tilt < 0.1 deg",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: pull-off force, asked 10 N",
+   "value": 14.75,
+   "unit": "N",
+   "need": "6 to 18, the range on real bricks",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: press-on force",
+   "value": 17.5,
+   "unit": "N",
+   "need": "< 30",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: holds half the asked force: creeps in a second",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: pushed across with 8 N at half height: it has moved",
+   "value": 0.15,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: a tower of four after 2 s: its top has moved",
+   "value": 0.003,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: dropped at 1 m/s, six turns, half of them on a brick: lowest corner at the end",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "> -1: nothing went through",
+   "ok": true
+  },
+  {
+   "measured": "clutch by step rate and position iterations, 10 N asked",
+   "value": [
+    {
+     "hz": 120,
+     "position_iterations": 16,
+     "pull_off_N": 4.0,
+     "press_on_N": 7.0
+    },
+    {
+     "hz": 120,
+     "position_iterations": 64,
+     "pull_off_N": 12.25,
+     "press_on_N": 15.5
+    },
+    {
+     "hz": 240,
+     "position_iterations": 16,
+     "pull_off_N": 6.5,
+     "press_on_N": 9.5
+    },
+    {
+     "hz": 240,
+     "position_iterations": 64,
+     "pull_off_N": 14.75,
+     "press_on_N": 17.5
+    },
+    {
+     "hz": 500,
+     "position_iterations": 32,
+     "pull_off_N": 13.38,
+     "press_on_N": 15.72
+    }
+   ]
+  },
+  {
+   "measured": "steps a second on the CPU",
+   "value": [
+    {
+     "bricks": 1,
+     "steps_per_s": 2652
+    },
+    {
+     "bricks": 50,
+     "steps_per_s": 242
+    }
+   ]
+  },
+  {
+   "measured": "pull in OvPhysX, N, friction 0.45, 10 seeds",
+   "value": {
+    "box stiff sides": [
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "box stiff studs": [
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "box sprung sides": [
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "box sprung studs": [
+     18.58,
+     18.48,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "true stiff sides": [
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "true stiff studs": [
+     12.6,
+     13.44,
+     12.29,
+     14.7,
+     17.85,
+     17.01,
+     14.91,
+     17.22,
+     15.54,
+     17.75
+    ],
+    "true sprung sides": [
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58,
+     18.58
+    ],
+    "true sprung studs": [
+     4.72,
+     3.88,
+     5.14,
+     4.2,
+     5.14,
+     4.83,
+     4.93,
+     5.04,
+     4.31,
+     5.14
+    ],
+    "true sprung 12.5 mm studs": [
+     12.6,
+     9.55,
+     15.44,
+     14.91,
+     17.43,
+     17.01,
+     15.64,
+     17.11,
+     15.44,
+     17.95
+    ]
+   }
+  },
+  {
+   "test": "240 Hz, 64 iterations: one box, soft pads: pull of the stud pinch over the side grasp",
+   "value": 1.0,
+   "unit": "",
+   "need": "1.0",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: true shape, soft pads: the same",
+   "value": 0.263,
+   "unit": "",
+   "need": "< 0.4",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: true shape, stiff pads: the same",
+   "value": 0.819,
+   "unit": "",
+   "need": "> 0.6: the studs alone do not make the pinch weak",
+   "ok": true
+  },
+  {
+   "test": "240 Hz, 64 iterations: true shape, pads that give 12.5 mm instead of 12.9: pull of the stud pinch over the side grasp",
+   "value": 0.836,
+   "unit": "",
+   "need": "> 0.6: the same switch",
+   "ok": true
+  }
+ ]
+}

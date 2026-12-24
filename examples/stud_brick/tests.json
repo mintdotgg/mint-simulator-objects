@@ -1,0 +1,442 @@
+{
+ "mujoco": "4.2.0",
+ "results": [
+  {
+   "test": "two bricks at rest on the table: the upper one is seated",
+   "value": -0.0,
+   "unit": "mm from 19.2",
+   "need": "< 0.02, tilt < 0.02 deg",
+   "ok": true
+  },
+  {
+   "test": "16 mm brick: pull-off force, asked 10 N",
+   "value": 10.325,
+   "unit": "N",
+   "need": "within 12%",
+   "ok": true
+  },
+  {
+   "test": "16 mm brick: press-on force at 10 mm/s",
+   "value": 10.768,
+   "unit": "N",
+   "need": "between 1 and 2.2 times the pull-off",
+   "ok": true
+  },
+  {
+   "test": "8 mm brick: pull-off force, asked 10.6 N",
+   "value": 10.781,
+   "unit": "N",
+   "need": "within 12%",
+   "ok": true
+  },
+  {
+   "test": "8 mm brick: press-on force at 10 mm/s",
+   "value": 11.079,
+   "unit": "N",
+   "need": "between 1 and 2.2 times the pull-off",
+   "ok": true
+  },
+  {
+   "test": "asked for 6, 12 and 18 N (the range on real bricks): worst ratio measured/asked",
+   "value": 1.047,
+   "unit": "",
+   "need": "0.88 to 1.12",
+   "ok": true
+  },
+  {
+   "measured": "press-on force set by the ramp, 10 N of pull-off asked",
+   "value": [
+    {
+     "ramp_mm": 1.2,
+     "press_on_N": 10.8,
+     "pull_off_N": 10.3
+    },
+    {
+     "ramp_mm": 0.6,
+     "press_on_N": 10.8,
+     "pull_off_N": 10.3
+    },
+    {
+     "ramp_mm": 0.3,
+     "press_on_N": 12.0,
+     "pull_off_N": 10.3
+    },
+    {
+     "ramp_mm": 0.15,
+     "press_on_N": 14.4,
+     "pull_off_N": 10.3
+    }
+   ],
+   "unit": ""
+  },
+  {
+   "test": "the ramp sets the press-on force: steepest over gentlest, pull-off within 12 %",
+   "value": 1.333,
+   "unit": "times",
+   "need": "> 1.2",
+   "ok": true
+  },
+  {
+   "test": "holds 0.9 of the asked force for a second",
+   "value": 0.055,
+   "unit": "mm up",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "lets go at 1.15 of it",
+   "value": 6.203,
+   "unit": "mm up",
+   "need": "> 5",
+   "ok": true
+  },
+  {
+   "test": "creep under half the force",
+   "value": 0.03,
+   "unit": "mm in a second",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "offset by two studs, four of eight hold: share of the full force",
+   "value": 0.512,
+   "unit": "",
+   "need": "0.4 to 0.6",
+   "ok": true
+  },
+  {
+   "test": "a soft wrist, up to 0.4 mm and 1 degree off, five seeds: largest force to seat it",
+   "value": 10.92,
+   "unit": "N",
+   "need": "seated every time below 40",
+   "ok": true
+  },
+  {
+   "test": "the wrong place, 3 mm off: it does not go on",
+   "value": 3.313,
+   "unit": "mm above seated",
+   "need": "not seated at 40 N",
+   "ok": true
+  },
+  {
+   "test": "pushed along the brick with 20 N at its lower edge: it stays on",
+   "value": 0.099,
+   "unit": "mm moved",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "test": "pushed along the brick with 8 N at half height: it stays on",
+   "value": 0.029,
+   "unit": "mm moved",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "test": "pushed across the brick with 20 N at its lower edge: it stays on",
+   "value": 0.086,
+   "unit": "mm moved",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "test": "pushed across the brick with 8 N at half height: it stays on",
+   "value": 0.021,
+   "unit": "mm moved",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "measured": "pushed across at half height, it tips off at (a lever: 10 N of clutch cannot hold more)",
+   "value": 19.0,
+   "unit": "N"
+  },
+  {
+   "test": "one brick set down: it lies level",
+   "value": -0.0,
+   "unit": "mm over the table",
+   "need": "< 0.02, tilt < 0.02 deg",
+   "ok": true
+  },
+  {
+   "test": "a tower of four stands for 3 s: the top brick has moved",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "lifted by its top brick: the three below come along",
+   "value": 20.156,
+   "unit": "mm over the table",
+   "need": "20, all four still together",
+   "ok": true
+  },
+  {
+   "measured": "for comparison, collision shape one box: the second brick comes to rest at",
+   "value": 23.8,
+   "unit": "mm (a real one: 19.2)"
+  },
+  {
+   "measured": "for comparison, collision shape one hull: the second brick comes to rest at",
+   "value": 23.8,
+   "unit": "mm (a real one: 19.2)"
+  },
+  {
+   "test": "dropped at 1 m/s in eight random turns: deepest contact",
+   "value": 0.556,
+   "unit": "mm",
+   "need": "< 0.75, half the thinnest wall; none went through",
+   "ok": true
+  },
+  {
+   "test": "dropped at 1 m/s on another brick, eight turns: deepest contact",
+   "value": 0.511,
+   "unit": "mm",
+   "need": "< 0.75, half the thinnest wall",
+   "ok": true
+  },
+  {
+   "test": "fingertip at 0.5 m/s, then 30 N, on roof, studs and wall: it sinks in",
+   "value": 0.642,
+   "unit": "mm",
+   "need": "< 0.75, half the roof",
+   "ok": true
+  },
+  {
+   "test": "8 mm brick: volume times density of ABS against the published mass",
+   "value": 1.056,
+   "unit": "",
+   "need": "0.92 to 1.08 (2.16 g)",
+   "ok": true
+  },
+  {
+   "test": "seeds 0 to 19, friction 0.45: one box, soft pads: pull of the stud pinch over the side grasp",
+   "value": 0.997,
+   "unit": "",
+   "need": "1.0: the box cannot tell them apart",
+   "ok": true
+  },
+  {
+   "test": "seeds 0 to 19, friction 0.45: true shape, soft pads: the same",
+   "value": 0.272,
+   "unit": "",
+   "need": "< 0.4: the stud pinch is weak (pads give 12.9 mm)",
+   "ok": true
+  },
+  {
+   "test": "seeds 0 to 19, friction 0.45: true shape, stiff pads: the same",
+   "value": 1.002,
+   "unit": "",
+   "need": "1.0: studs alone do not change the pull",
+   "ok": true
+  },
+  {
+   "test": "seeds 0 to 19, friction 0.45: true shape, stiff pads: twist about the vertical, studs over sides",
+   "value": 0.635,
+   "unit": "",
+   "need": "< 0.8",
+   "ok": true
+  },
+  {
+   "test": "seeds 20 to 39, friction 0.45: one box, soft pads: pull of the stud pinch over the side grasp",
+   "value": 0.998,
+   "unit": "",
+   "need": "1.0: the box cannot tell them apart",
+   "ok": true
+  },
+  {
+   "test": "seeds 20 to 39, friction 0.45: true shape, soft pads: the same",
+   "value": 0.272,
+   "unit": "",
+   "need": "< 0.4: the stud pinch is weak (pads give 12.9 mm)",
+   "ok": true
+  },
+  {
+   "test": "seeds 20 to 39, friction 0.45: true shape, stiff pads: the same",
+   "value": 0.991,
+   "unit": "",
+   "need": "1.0: studs alone do not change the pull",
+   "ok": true
+  },
+  {
+   "test": "seeds 20 to 39, friction 0.45: true shape, stiff pads: twist about the vertical, studs over sides",
+   "value": 0.634,
+   "unit": "",
+   "need": "< 0.8",
+   "ok": true
+  },
+  {
+   "measured": "pull of the stud pinch, N, friction 0.45, by pad travel; the switch is at 12.7 mm, half the width over the studs",
+   "value": [
+    {
+     "pad_travel_mm": 6.0,
+     "box": 18.5,
+     "true": 18.4
+    },
+    {
+     "pad_travel_mm": 8.0,
+     "box": 18.5,
+     "true": 18.4
+    },
+    {
+     "pad_travel_mm": 10.9,
+     "box": 18.5,
+     "true": 18.4
+    },
+    {
+     "pad_travel_mm": 12.0,
+     "box": 18.4,
+     "true": 18.2
+    },
+    {
+     "pad_travel_mm": 12.5,
+     "box": 18.4,
+     "true": 18.2
+    },
+    {
+     "pad_travel_mm": 12.9,
+     "box": 18.4,
+     "true": 5.0
+    },
+    {
+     "pad_travel_mm": 14.0,
+     "box": 18.4,
+     "true": 5.0
+    },
+    {
+     "pad_travel_mm": 15.5,
+     "box": 18.4,
+     "true": 5.0
+    }
+   ],
+   "unit": ""
+  },
+  {
+   "test": "true shape: pads that give 12.5 mm against 12.9 mm, pull of the stud pinch",
+   "value": 3.64,
+   "unit": "times",
+   "need": "> 2.5: it is a switch, not a slope",
+   "ok": true
+  },
+  {
+   "measured": "pull of the stud pinch, N, friction 0.45, by pad spring",
+   "value": [
+    {
+     "pad_spring_N_per_mm": 0.1,
+     "box": 18.5,
+     "true": 1.6
+    },
+    {
+     "pad_spring_N_per_mm": 0.2,
+     "box": 18.5,
+     "true": 2.8
+    },
+    {
+     "pad_spring_N_per_mm": 0.4,
+     "box": 18.4,
+     "true": 5.0
+    },
+    {
+     "pad_spring_N_per_mm": 0.8,
+     "box": 18.4,
+     "true": 9.6
+    },
+    {
+     "pad_spring_N_per_mm": 1.4,
+     "box": 18.4,
+     "true": 16.2
+    }
+   ],
+   "unit": ""
+  },
+  {
+   "measured": "step time: clutch force (10 N asked) and how deep a brick dropped at 1 m/s sinks in (walls 1.5 mm)",
+   "value": [
+    {
+     "step_ms": 0.25,
+     "pull_off_N": 10.3,
+     "sinks_in_at_1_m_per_s_mm": 0.4
+    },
+    {
+     "step_ms": 0.5,
+     "pull_off_N": 10.3,
+     "sinks_in_at_1_m_per_s_mm": 0.56
+    },
+    {
+     "step_ms": 1.0,
+     "pull_off_N": 10.3,
+     "sinks_in_at_1_m_per_s_mm": 1.6
+    },
+    {
+     "step_ms": 2.0,
+     "pull_off_N": 10.4,
+     "sinks_in_at_1_m_per_s_mm": 2.6
+    }
+   ],
+   "unit": ""
+  },
+  {
+   "measured": "steps a second on one core, 0.5 ms steps",
+   "value": [
+    {
+     "shape": "one box",
+     "bricks": 1,
+     "steps_per_s": 157456,
+     "contacts": 4,
+     "settled_s": 158.06
+    },
+    {
+     "shape": "one box",
+     "bricks": 50,
+     "steps_per_s": 4263,
+     "contacts": 300,
+     "settled_s": 4.86
+    },
+    {
+     "shape": "one hull",
+     "bricks": 1,
+     "steps_per_s": 145383,
+     "contacts": 4,
+     "settled_s": 145.98
+    },
+    {
+     "shape": "one hull",
+     "bricks": 50,
+     "steps_per_s": 907,
+     "contacts": 200,
+     "settled_s": 1.51
+    },
+    {
+     "shape": "true, 51 pieces",
+     "bricks": 1,
+     "steps_per_s": 76834,
+     "contacts": 16,
+     "settled_s": 77.43
+    },
+    {
+     "shape": "true, 51 pieces",
+     "bricks": 50,
+     "steps_per_s": 192,
+     "contacts": 871,
+     "settled_s": 0.79
+    },
+    {
+     "shape": "true, tubes solid, 30 pieces",
+     "bricks": 1,
+     "steps_per_s": 124360,
+     "contacts": 16,
+     "settled_s": 124.96
+    },
+    {
+     "shape": "true, tubes solid, 30 pieces",
+     "bricks": 50,
+     "steps_per_s": 208,
+     "contacts": 751,
+     "settled_s": 0.81
+    }
+   ],
+   "unit": ""
+  }
+ ]
+}
