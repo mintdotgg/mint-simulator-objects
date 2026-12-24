@@ -1,0 +1,385 @@
+<!-- 1U cable management arm with rail tabs, support bar, stop bracket and server rear. CC0 1.0, public domain. Made by cable_arm.py; change numbers there.
+     Metres, kilograms, seconds. x away from the robot, y to its left, z up, bench top z = 0. Joint zero = everything fitted. Keyframes: start, task, finished. -->
+<mujoco model="cable_arm">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.0002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <size memory="64M"/>
+  <statistic center="0.4 0 0.08" extent="0.7"/>
+  <visual><global offwidth="2000" offheight="1500"/><quality shadowsize="8192"/><map znear="0.02"/></visual>
+  <default>
+    <default class="part"><geom group="1" condim="4" friction="0.25 0.001 0.0001" solref="0.0006 1" solimp="0.99 0.9995 0.00005"/></default>
+    <default class="hit"><geom group="3" condim="4" friction="0.25 0.001 0.0001" solref="0.0006 1" solimp="0.99 0.9995 0.00005"/></default>
+    <default class="look"><geom group="2" contype="0" conaffinity="0"/></default>
+  </default>
+  <asset>
+    <material name="black" rgba="0.17 0.18 0.2 1" specular="0.45" shininess="0.5"/><material name="dark" rgba="0.1 0.11 0.12 1" specular="0.45" shininess="0.5"/><material name="steel" rgba="0.72 0.74 0.77 1" specular="0.45" shininess="0.5"/><material name="rail" rgba="0.6 0.63 0.67 1" specular="0.45" shininess="0.5"/><material name="case" rgba="0.34 0.36 0.39 1" specular="0.45" shininess="0.5"/><material name="panel" rgba="0.52 0.54 0.57 1" specular="0.45" shininess="0.5"/><material name="blue" rgba="0.1 0.36 0.78 1" specular="0.45" shininess="0.5"/><material name="yellow" rgba="0.98 0.76 0.1 1" specular="0.45" shininess="0.5"/><material name="bench" rgba="0.9 0.9 0.89 1" specular="0.45" shininess="0.5"/><material name="post" rgba="0.13 0.14 0.15 1" specular="0.45" shininess="0.5"/><material name="green" rgba="0.2 0.62 0.35 1" specular="0.45" shininess="0.5"/>
+    <mesh name="rack_outer_tab_end" vertex="0.001 -0.01 -0.001  0.001 -0.01 0.001  0.001 0.01 -0.001  0.001 0.01 0.001  -0.001 -0.008 -0.0004  -0.001 -0.008 0.0004  -0.001 0.008 -0.0004  -0.001 0.008 0.0004"/>
+    <mesh name="rack_outer_tab_tooth" vertex="-0.0023 -0.008 -0.00125  -0.0023 0.008 -0.00125  0.0013 -0.008 0.00125  0.0013 0.008 0.00125  0.0023 -0.008 0.00125  0.0023 0.008 0.00125  0.0023 -0.008 -0.00125  0.0023 0.008 -0.00125"/>
+    <mesh name="server_inner_tab_end" vertex="0.001 -0.01 -0.001  0.001 -0.01 0.001  0.001 0.01 -0.001  0.001 0.01 0.001  -0.001 -0.008 -0.0004  -0.001 -0.008 0.0004  -0.001 0.008 -0.0004  -0.001 0.008 0.0004"/>
+    <mesh name="server_inner_tab_tooth" vertex="-0.0023 -0.008 -0.00125  -0.0023 0.008 -0.00125  0.0013 -0.008 0.00125  0.0013 0.008 0.00125  0.0023 -0.008 0.00125  0.0023 0.008 0.00125  0.0023 -0.008 -0.00125  0.0023 0.008 -0.00125"/>
+    <mesh name="plunger_head" vertex="-0.00475 -0.0035 0.0001  -0.00475 0.0035 0.0001  0.00125 -0.0035 0.0047  0.00125 0.0035 0.0047  0.00475 -0.0035 0.0047  0.00475 0.0035 0.0047  0.00475 -0.0035 -0.0047  0.00475 0.0035 -0.0047  -0.00475 -0.0035 -0.0047  -0.00475 0.0035 -0.0047"/>
+    <mesh name="inner_basket_hit_floor_end" vertex="-0.0185 -0.007 -0.00125  -0.0185 -0.007 0.00125  0.0185 -0.007 -0.00125  0.0185 -0.007 0.00125  0.0085 0.007 -0.00125  0.0085 0.007 0.00125  -0.0185 0.007 -0.00125  -0.0185 0.007 0.00125"/>
+    <mesh name="inner_basket_f_end" vertex="-0.0185 -0.007 -0.00125  -0.0185 -0.007 0.00125  0.0185 -0.007 -0.00125  0.0185 -0.007 0.00125  0.0085 0.007 -0.00125  0.0085 0.007 0.00125  -0.0185 0.007 -0.00125  -0.0185 0.007 0.00125"/>
+    <mesh name="inner_basket_hit_bevel_rear" vertex="-0.002 -0.179 0.002  -0.002 0.179 0.002  0.002 -0.179 -0.002  0.002 0.179 -0.002  0.002 -0.179 0.0005  0.002 0.179 0.0005  0.0005 -0.179 0.002  0.0005 0.179 0.002"/>
+    <mesh name="inner_basket_rear_bevel" vertex="-0.002 -0.179 0.002  -0.002 0.179 0.002  0.002 -0.179 -0.002  0.002 0.179 -0.002  0.002 -0.179 0.0005  0.002 0.179 0.0005  0.0005 -0.179 0.002  0.0005 0.179 0.002"/>
+    <mesh name="inner_basket_hit_bevel_front" vertex="0.002 -0.179 0.002  0.002 0.179 0.002  -0.002 -0.179 -0.002  -0.002 0.179 -0.002  -0.002 -0.179 0.0005  -0.002 0.179 0.0005  -0.0005 -0.179 0.002  -0.0005 0.179 0.002"/>
+    <mesh name="inner_basket_front_bevel" vertex="0.002 -0.179 0.002  0.002 0.179 0.002  -0.002 -0.179 -0.002  -0.002 0.179 -0.002  -0.002 -0.179 0.0005  -0.002 0.179 0.0005  -0.0005 -0.179 0.002  -0.0005 0.179 0.002"/>
+    <mesh name="inner_basket_hit_rear_end_bevel" vertex="-0.002 -0.007 0.002  -0.002 0.007 0.002  0.002 -0.007 -0.002  0.002 0.007 -0.002  0.002 -0.007 0.0005  0.002 0.007 0.0005  0.0005 -0.007 0.002  0.0005 0.007 0.002"/>
+    <mesh name="inner_basket_hit_end0" vertex="0.00788388 -0.00611612 -0.01875  0.00788388 -0.00611612 0.01875  -0.00611612 0.00788388 -0.01875  -0.00611612 0.00788388 0.01875  -0.00788388 0.00611612 -0.01875  -0.00788388 0.00611612 0.01875  0.00611612 -0.00788388 -0.01875  0.00611612 -0.00788388 0.01875"/>
+    <mesh name="inner_basket_hit_end1" vertex="0.0155 0.00125 -0.01875  0.0155 0.00125 0.01875  -0.0155 0.00125 -0.01875  -0.0155 0.00125 0.01875  -0.0155 -0.00125 -0.01875  -0.0155 -0.00125 0.01875  0.0155 -0.00125 -0.01875  0.0155 -0.00125 0.01875"/>
+    <mesh name="inner_basket_rear_end_bevel" vertex="-0.002 -0.007 0.002  -0.002 0.007 0.002  0.002 -0.007 -0.002  0.002 0.007 -0.002  0.002 -0.007 0.0005  0.002 0.007 0.0005  0.0005 -0.007 0.002  0.0005 0.007 0.002"/>
+    <mesh name="inner_basket_end0" vertex="0.00788388 -0.00611612 -0.01875  0.00788388 -0.00611612 0.01875  -0.00611612 0.00788388 -0.01875  -0.00611612 0.00788388 0.01875  -0.00788388 0.00611612 -0.01875  -0.00788388 0.00611612 0.01875  0.00611612 -0.00788388 -0.01875  0.00611612 -0.00788388 0.01875"/>
+    <mesh name="inner_basket_end1" vertex="0.0155 0.00125 -0.01875  0.0155 0.00125 0.01875  -0.0155 0.00125 -0.01875  -0.0155 0.00125 0.01875  -0.0155 -0.00125 -0.01875  -0.0155 -0.00125 0.01875  0.0155 -0.00125 -0.01875  0.0155 -0.00125 0.01875"/>
+    <mesh name="outer_basket_hit_floor_end" vertex="-0.0185 -0.014 -0.00125  -0.0185 -0.014 0.00125  0.0185 -0.014 -0.00125  0.0185 -0.014 0.00125  -0.0065 -0.014 -0.00125  -0.0065 -0.014 0.00125  -0.0145 0.014 -0.00125  -0.0145 0.014 0.00125  -0.0185 0.014 -0.00125  -0.0185 0.014 0.00125"/>
+    <mesh name="outer_basket_f_end" vertex="-0.0185 -0.014 -0.00125  -0.0185 -0.014 0.00125  0.0185 -0.014 -0.00125  0.0185 -0.014 0.00125  -0.0065 -0.014 -0.00125  -0.0065 -0.014 0.00125  -0.0145 0.014 -0.00125  -0.0145 0.014 0.00125  -0.0185 0.014 -0.00125  -0.0185 0.014 0.00125"/>
+    <mesh name="outer_basket_hit_bevel_rear" vertex="-0.002 -0.1795 0.002  -0.002 0.1795 0.002  0.002 -0.1795 -0.002  0.002 0.1795 -0.002  0.002 -0.1795 0.0005  0.002 0.1795 0.0005  0.0005 -0.1795 0.002  0.0005 0.1795 0.002"/>
+    <mesh name="outer_basket_rear_bevel" vertex="-0.002 -0.1795 0.002  -0.002 0.1795 0.002  0.002 -0.1795 -0.002  0.002 0.1795 -0.002  0.002 -0.1795 0.0005  0.002 0.1795 0.0005  0.0005 -0.1795 0.002  0.0005 0.1795 0.002"/>
+    <mesh name="outer_basket_hit_bevel_front" vertex="0.002 -0.1855 0.002  0.002 0.1855 0.002  -0.002 -0.1855 -0.002  -0.002 0.1855 -0.002  -0.002 -0.1855 0.0005  -0.002 0.1855 0.0005  -0.0005 -0.1855 0.002  -0.0005 0.1855 0.002"/>
+    <mesh name="outer_basket_front_bevel" vertex="0.002 -0.1855 0.002  0.002 0.1855 0.002  -0.002 -0.1855 -0.002  -0.002 0.1855 -0.002  -0.002 -0.1855 0.0005  -0.002 0.1855 0.0005  -0.0005 -0.1855 0.002  -0.0005 0.1855 0.002"/>
+    <mesh name="outer_basket_hit_rear_end_bevel" vertex="-0.002 -0.014 0.002  -0.002 0.014 0.002  0.002 -0.014 -0.002  0.002 0.014 -0.002  0.002 -0.014 0.0005  0.002 0.014 0.0005  0.0005 -0.014 0.002  0.0005 0.014 0.002"/>
+    <mesh name="outer_basket_hit_end0" vertex="0.0145 0.00125 -0.00925  0.0145 0.00125 0.00925  -0.0145 0.00125 -0.00925  -0.0145 0.00125 0.00925  -0.0145 -0.00125 -0.00925  -0.0145 -0.00125 0.00925  0.0145 -0.00125 -0.00925  0.0145 -0.00125 0.00925"/>
+    <mesh name="outer_basket_hit_end1" vertex="0.0052019 -0.0136566 -0.00925  0.0052019 -0.0136566 0.00925  -0.0027981 0.0143434 -0.00925  -0.0027981 0.0143434 0.00925  -0.0052019 0.0136566 -0.00925  -0.0052019 0.0136566 0.00925  0.0027981 -0.0143434 -0.00925  0.0027981 -0.0143434 0.00925"/>
+    <mesh name="outer_basket_hit_end2" vertex="0.004 0.00125 -0.00925  0.004 0.00125 0.00925  -0.004 0.00125 -0.00925  -0.004 0.00125 0.00925  -0.004 -0.00125 -0.00925  -0.004 -0.00125 0.00925  0.004 -0.00125 -0.00925  0.004 -0.00125 0.00925"/>
+    <mesh name="outer_basket_hit_near_cut" vertex="-0.006 0.005375 -0.018  -0.006 0.005375 0.018  0.006 -0.006625 -0.018  0.006 -0.006625 0.018  0.006 -0.004125 -0.018  0.006 -0.004125 0.018  -0.0035 0.006625 -0.018  -0.0035 0.006625 0.018"/>
+    <mesh name="outer_basket_rear_end_bevel" vertex="-0.002 -0.014 0.002  -0.002 0.014 0.002  0.002 -0.014 -0.002  0.002 0.014 -0.002  0.002 -0.014 0.0005  0.002 0.014 0.0005  0.0005 -0.014 0.002  0.0005 0.014 0.002"/>
+    <mesh name="outer_basket_end0" vertex="0.0145 0.00125 -0.00925  0.0145 0.00125 0.00925  -0.0145 0.00125 -0.00925  -0.0145 0.00125 0.00925  -0.0145 -0.00125 -0.00925  -0.0145 -0.00125 0.00925  0.0145 -0.00125 -0.00925  0.0145 -0.00125 0.00925"/>
+    <mesh name="outer_basket_end1" vertex="0.0052019 -0.0136566 -0.00925  0.0052019 -0.0136566 0.00925  -0.0027981 0.0143434 -0.00925  -0.0027981 0.0143434 0.00925  -0.0052019 0.0136566 -0.00925  -0.0052019 0.0136566 0.00925  0.0027981 -0.0143434 -0.00925  0.0027981 -0.0143434 0.00925"/>
+    <mesh name="outer_basket_end2" vertex="0.004 0.00125 -0.00925  0.004 0.00125 0.00925  -0.004 0.00125 -0.00925  -0.004 0.00125 0.00925  -0.004 -0.00125 -0.00925  -0.004 -0.00125 0.00925  0.004 -0.00125 -0.00925  0.004 -0.00125 0.00925"/>
+    <mesh name="outer_basket_near_cut" vertex="-0.006 0.005375 -0.018  -0.006 0.005375 0.018  0.006 -0.006625 -0.018  0.006 -0.006625 0.018  0.006 -0.004125 -0.018  0.006 -0.004125 0.018  -0.0035 0.006625 -0.018  -0.0035 0.006625 0.018"/>
+    <mesh name="outer_clip_floor_lip" vertex="-0.0025 -0.014 0.001725  -0.0025 0.014 0.001725  0.0025 -0.014 -0.000175  0.0025 0.014 -0.000175  0.0025 -0.014 -0.001725  0.0025 0.014 -0.001725  -0.0025 -0.014 -0.000525  -0.0025 0.014 -0.000525"/>
+    <mesh name="outer_clip_side_l" vertex="-0.0145 -0.0018 -0.00445  -0.0145 -0.0018 0.00445  -0.0105 -0.0018 -0.00445  -0.0105 -0.0018 0.00445  0.0145 0.0002 -0.00445  0.0145 0.0002 0.00445  0.0145 0.0018 -0.00445  0.0145 0.0018 0.00445  -0.0145 0.0006 -0.00445  -0.0145 0.0006 0.00445"/>
+    <mesh name="outer_clip_side_r" vertex="-0.0145 0.0018 -0.00445  -0.0145 0.0018 0.00445  -0.0105 0.0018 -0.00445  -0.0105 0.0018 0.00445  0.0145 -0.0002 -0.00445  0.0145 -0.0002 0.00445  0.0145 -0.0018 -0.00445  0.0145 -0.0018 0.00445  -0.0145 -0.0006 -0.00445  -0.0145 -0.0006 0.00445"/>
+    <mesh name="outer_clip_roof_lip" vertex="-0.00165 -0.0124 -0.00075  -0.00165 0.0124 -0.00075  0.00165 -0.0124 0.0005  0.00165 0.0124 0.0005  0.00165 -0.0124 0.00075  0.00165 0.0124 0.00075  -0.00165 -0.0124 0.00075  -0.00165 0.0124 0.00075"/>
+    <mesh name="outer_catch_hook" vertex="-0.00225 -0.006 -0.002325  -0.00225 0.006 -0.002325  -0.00105 -0.006 -0.002325  -0.00105 0.006 -0.002325  0.00225 -0.006 0.000925  0.00225 0.006 0.000925  0.00225 -0.006 0.002325  0.00225 0.006 0.002325  -0.00225 -0.006 0.002325  -0.00225 0.006 0.002325"/>
+    <mesh name="outer_catch_riser" vertex="0.0035 -0.006 -0.0035  0.0035 0.006 -0.0035  0.0035 -0.006 -0.0015  0.0035 0.006 -0.0015  -0.0035 -0.006 0.0035  -0.0035 0.006 0.0035  -0.0035 -0.006 0.0015  -0.0035 0.006 0.0015"/>
+    <mesh name="inner_clip_floor_lip" vertex="-0.0025 -0.014 0.001725  -0.0025 0.014 0.001725  0.0025 -0.014 -0.000175  0.0025 0.014 -0.000175  0.0025 -0.014 -0.001725  0.0025 0.014 -0.001725  -0.0025 -0.014 -0.000525  -0.0025 0.014 -0.000525"/>
+    <mesh name="inner_clip_side_l" vertex="-0.0145 -0.0018 -0.00445  -0.0145 -0.0018 0.00445  -0.0105 -0.0018 -0.00445  -0.0105 -0.0018 0.00445  0.0145 0.0002 -0.00445  0.0145 0.0002 0.00445  0.0145 0.0018 -0.00445  0.0145 0.0018 0.00445  -0.0145 0.0006 -0.00445  -0.0145 0.0006 0.00445"/>
+    <mesh name="inner_clip_side_r" vertex="-0.0145 0.0018 -0.00445  -0.0145 0.0018 0.00445  -0.0105 0.0018 -0.00445  -0.0105 0.0018 0.00445  0.0145 -0.0002 -0.00445  0.0145 -0.0002 0.00445  0.0145 -0.0018 -0.00445  0.0145 -0.0018 0.00445  -0.0145 -0.0006 -0.00445  -0.0145 -0.0006 0.00445"/>
+    <mesh name="inner_clip_roof_lip" vertex="-0.00165 -0.0124 -0.00075  -0.00165 0.0124 -0.00075  0.00165 -0.0124 0.0005  0.00165 0.0124 0.0005  0.00165 -0.0124 0.00075  0.00165 0.0124 0.00075  -0.00165 -0.0124 0.00075  -0.00165 0.0124 0.00075"/>
+    <mesh name="inner_catch_hook" vertex="-0.00225 -0.006 -0.002325  -0.00225 0.006 -0.002325  -0.00105 -0.006 -0.002325  -0.00105 0.006 -0.002325  0.00225 -0.006 0.000925  0.00225 0.006 0.000925  0.00225 -0.006 0.002325  0.00225 0.006 0.002325  -0.00225 -0.006 0.002325  -0.00225 0.006 0.002325"/>
+    <mesh name="inner_catch_riser" vertex="0.0035 -0.006 -0.0035  0.0035 0.006 -0.0035  0.0035 -0.006 -0.0015  0.0035 0.006 -0.0015  -0.0035 -0.006 0.0035  -0.0035 0.006 0.0035  -0.0035 -0.006 0.0015  -0.0035 0.006 0.0015"/>
+  </asset>
+  <worldbody>
+    <light pos="-0.4 -0.5 1.4" dir="0.5 0.45 -1" diffuse="0.6 0.6 0.6"/><geom name="ground" type="plane" size="3 3 0.1" pos="0 0 -0.75" rgba="0.95 0.95 0.95 1"/>
+    <body name="rack" pos="0 0 0">
+      <geom name="rack_bench" class="part" pos="0.34 0 -0.01" material="bench" type="box" size="0.42 0.4 0.01"/>
+      <geom name="rack_post_l" class="part" pos="0.465 0.241 0.12" material="post" type="box" size="0.01 0.01 0.12"/>
+      <geom name="rack_hole_l0" class="look" pos="0.45505 0.241 0.014" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l1" class="look" pos="0.45505 0.241 0.029875" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l2" class="look" pos="0.45505 0.241 0.04575" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l3" class="look" pos="0.45505 0.241 0.061625" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l4" class="look" pos="0.45505 0.241 0.0775" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l5" class="look" pos="0.45505 0.241 0.093375" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l6" class="look" pos="0.45505 0.241 0.10925" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l7" class="look" pos="0.45505 0.241 0.125125" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l8" class="look" pos="0.45505 0.241 0.141" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l9" class="look" pos="0.45505 0.241 0.156875" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l10" class="look" pos="0.45505 0.241 0.17275" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l11" class="look" pos="0.45505 0.241 0.188625" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l12" class="look" pos="0.45505 0.241 0.2045" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_l13" class="look" pos="0.45505 0.241 0.220375" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_rail_l" class="part" pos="0.5875 0.2246 0.084" material="rail" type="box" size="0.1325 0.003 0.014"/>
+      <geom name="rack_rail_end_l" class="part" pos="0.42325 0.2275 0.089" material="rail" type="box" size="0.03175 0.003 0.012"/>
+      <geom name="rack_post_r" class="part" pos="0.465 -0.241 0.12" material="post" type="box" size="0.01 0.01 0.12"/>
+      <geom name="rack_hole_r0" class="look" pos="0.45505 -0.241 0.014" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r1" class="look" pos="0.45505 -0.241 0.029875" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r2" class="look" pos="0.45505 -0.241 0.04575" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r3" class="look" pos="0.45505 -0.241 0.061625" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r4" class="look" pos="0.45505 -0.241 0.0775" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r5" class="look" pos="0.45505 -0.241 0.093375" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r6" class="look" pos="0.45505 -0.241 0.10925" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r7" class="look" pos="0.45505 -0.241 0.125125" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r8" class="look" pos="0.45505 -0.241 0.141" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r9" class="look" pos="0.45505 -0.241 0.156875" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r10" class="look" pos="0.45505 -0.241 0.17275" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r11" class="look" pos="0.45505 -0.241 0.188625" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r12" class="look" pos="0.45505 -0.241 0.2045" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_hole_r13" class="look" pos="0.45505 -0.241 0.220375" material="bench" type="box" size="0.00025 0.0047 0.0047"/>
+      <geom name="rack_rail_r" class="part" pos="0.5875 -0.2246 0.084" material="rail" type="box" size="0.1325 0.003 0.014"/>
+      <geom name="rack_rail_end_r" class="part" pos="0.421 -0.2275 0.089" material="rail" type="box" size="0.034 0.003 0.012"/>
+      <geom name="rack_outer_stop" class="part" pos="0.38925 0.21925 0.089" material="rail" type="box" size="0.00225 0.01125 0.012"/>
+      <geom name="rack_outer_tab" class="part" pos="0.373 0.218 0.089" material="steel" friction="0.2 0.001 0.0001" type="box" size="0.014 0.01 0.001"/>
+      <geom name="rack_outer_tab_end" class="part" pos="0.358 0.218 0.089" material="steel" friction="0.2 0.001 0.0001" type="mesh" mesh="rack_outer_tab_end"/>
+      <geom name="rack_outer_tab_tooth" class="part" pos="0.3747 0.218 0.09125" material="steel" friction="0.2 0.001 0.0001" type="mesh" mesh="rack_outer_tab_tooth"/>
+      <geom name="rack_lug_drop" class="look" pos="0.39 0.2284 0.0734" material="rail" type="box" size="0.0097 0.0019 0.0272"/>
+      <geom name="rack_lug" class="look" pos="0.39 0.2223 0.0488" material="rail" type="box" size="0.01 0.0083 0.0028"/>
+      <geom name="rack_fork_floor" class="part" pos="0.3905 -0.222 0.05035" material="rail" type="box" size="0.0185 0.009 0.00135"/>
+      <geom name="rack_fork_roof" class="part" pos="0.3955 -0.222 0.05855" material="rail" type="box" size="0.0135 0.009 0.00125"/>
+      <geom name="rack_fork_stop" class="part" pos="0.40705 -0.222 0.0544" material="rail" type="box" size="0.00195 0.009 0.0054"/>
+      <geom name="rack_fork_web" class="look" pos="0.4035 -0.2285 0.0685" material="rail" type="box" size="0.0055 0.002 0.0115"/>
+      <geom name="rack_plunger_guide" class="look" pos="0.392 -0.2205 0.0481" material="rail" type="box" size="0.0085 0.0065 0.0009"/>
+      <body name="server" pos="0.48 0 0.0795">
+        <joint name="server" type="slide" axis="1 0 0" range="0 0.65" damping="15" frictionloss="6" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+        <inertial pos="0.118623 0.00189478 0.000147247" mass="15.35" fullinertia="0.253189 0.0783282 0.326819 0.00410372 0.000197798 -0.000272154"/>
+        <geom name="server_case" class="part" pos="0.12 0 0" material="case" type="box" size="0.12 0.2172 0.0215"/>
+        <geom name="server_member_l" class="part" pos="0.12 0.2193 0.0045" material="steel" type="box" size="0.12 0.0021 0.014"/>
+        <geom name="server_member_r" class="part" pos="0.12 -0.2193 0.0045" material="steel" type="box" size="0.12 0.0021 0.014"/>
+        <geom name="server_inner_bracket" class="part" pos="-0.0215 0.19635 0.0095" material="rail" type="box" size="0.0215 0.02085 0.012"/>
+        <geom name="server_inner_tab" class="part" pos="-0.057 0.188 0.0095" material="steel" friction="0.2 0.001 0.0001" type="box" size="0.014 0.01 0.001"/>
+        <geom name="server_inner_tab_end" class="part" pos="-0.072 0.188 0.0095" material="steel" friction="0.2 0.001 0.0001" type="mesh" mesh="server_inner_tab_end"/>
+        <geom name="server_inner_tab_tooth" class="part" pos="-0.0553 0.188 0.01175" material="steel" friction="0.2 0.001 0.0001" type="mesh" mesh="server_inner_tab_tooth"/>
+        <geom name="server_frame" class="look" pos="-0.0004 0 0" material="panel" type="box" size="0.0004 0.2157 0.0205"/>
+        <geom name="server_psu0" class="look" pos="-0.00125 -0.17 0" material="case" type="box" size="0.00125 0.04 0.0175"/>
+        <geom name="server_psu0_slit0" class="look" pos="-0.00255 -0.184 -0.0122" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_slit1" class="look" pos="-0.00255 -0.184 -0.0072" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_slit2" class="look" pos="-0.00255 -0.184 -0.0022" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_slit3" class="look" pos="-0.00255 -0.184 0.0028" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_slit4" class="look" pos="-0.00255 -0.184 0.0078" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_slit5" class="look" pos="-0.00255 -0.184 0.0128" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu0_inlet" class="look" pos="-0.0026 -0.147 -0.0045" material="dark" type="box" size="0.0003 0.011 0.009"/>
+        <geom name="server_psu0_led" class="look" pos="-0.00265 -0.138 0.011" material="green" type="box" size="0.00035 0.002 0.0015"/>
+        <geom name="server_psu1" class="look" pos="-0.00125 -0.085 0" material="case" type="box" size="0.00125 0.04 0.0175"/>
+        <geom name="server_psu1_slit0" class="look" pos="-0.00255 -0.099 -0.0122" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_slit1" class="look" pos="-0.00255 -0.099 -0.0072" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_slit2" class="look" pos="-0.00255 -0.099 -0.0022" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_slit3" class="look" pos="-0.00255 -0.099 0.0028" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_slit4" class="look" pos="-0.00255 -0.099 0.0078" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_slit5" class="look" pos="-0.00255 -0.099 0.0128" material="dark" type="box" size="0.00025 0.02 0.0013"/>
+        <geom name="server_psu1_inlet" class="look" pos="-0.0026 -0.062 -0.0045" material="dark" type="box" size="0.0003 0.011 0.009"/>
+        <geom name="server_psu1_led" class="look" pos="-0.00265 -0.053 0.011" material="green" type="box" size="0.00035 0.002 0.0015"/>
+        <geom name="server_port0" class="look" pos="-0.0011 0.02 -0.0095" material="dark" type="box" size="0.0005 0.007 0.006"/>
+        <geom name="server_port1" class="look" pos="-0.0011 0.04 -0.0095" material="dark" type="box" size="0.0005 0.007 0.006"/>
+        <geom name="server_port2" class="look" pos="-0.0011 0.066 -0.0095" material="dark" type="box" size="0.0005 0.007 0.006"/>
+        <geom name="server_port3" class="look" pos="-0.0011 0.086 -0.0095" material="dark" type="box" size="0.0005 0.007 0.006"/>
+        <geom name="server_port4" class="look" pos="-0.0011 0.106 -0.0095" material="dark" type="box" size="0.0005 0.007 0.006"/>
+        <geom name="server_card0" class="look" pos="-0.0012 0.035 0.009" material="steel" type="box" size="0.0006 0.032 0.0075"/>
+        <geom name="server_card0_port" class="look" pos="-0.002 0.028 0.009" material="dark" type="box" size="0.0004 0.013 0.0045"/>
+        <geom name="server_card1" class="look" pos="-0.0012 0.105 0.009" material="steel" type="box" size="0.0006 0.032 0.0075"/>
+        <geom name="server_card1_port" class="look" pos="-0.002 0.098 0.009" material="dark" type="box" size="0.0004 0.013 0.0045"/>
+        <geom name="server_vent0" class="look" pos="-0.001 0.1775 -0.0143" material="dark" type="box" size="0.0004 0.0325 0.0012"/>
+        <geom name="server_vent1" class="look" pos="-0.001 0.1775 -0.0093" material="dark" type="box" size="0.0004 0.0325 0.0012"/>
+        <geom name="server_vent2" class="look" pos="-0.001 0.1775 -0.0043" material="dark" type="box" size="0.0004 0.0325 0.0012"/>
+        <geom name="server_vent3" class="look" pos="-0.001 0.1775 0.0007" material="dark" type="box" size="0.0004 0.0325 0.0012"/>
+        <geom name="server_vent4" class="look" pos="-0.001 0.1775 0.0057" material="dark" type="box" size="0.0004 0.0325 0.0012"/>
+      </body>
+      <body name="bar" pos="0.39 0.222 0.0545">
+        <joint name="bar" type="hinge" axis="0 0 1" range="-0.488692 0.000226893" damping="0.004" frictionloss="0.15" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+        <inertial pos="-0.00636712 -0.256436 -4.78522e-05" mass="0.4" fullinertia="0.00723299 0.000120857 0.00735217 -0.000414488 -7.14904e-07 -3.25026e-06"/>
+        <geom name="bar_long" class="part" pos="0 -0.2185 0" material="steel" type="box" size="0.015 0.2085 0.0025"/>
+        <geom name="bar_end_front" class="part" pos="0.0112 -0.43675 0" material="steel" type="box" size="0.0038 0.00975 0.0025"/>
+        <geom name="bar_end_rear" class="part" pos="-0.00925 -0.43675 0" material="steel" type="box" size="0.00575 0.00975 0.0025"/>
+        <geom name="bar_foot" class="part" pos="-0.0385 -0.41825 -0.0002" material="steel" type="box" size="0.0235 0.02825 0.0023"/>
+        <geom name="bar_tongue" class="look" pos="0 -0.003 0" material="steel" type="box" size="0.007 0.007 0.0025"/>
+        <geom name="bar_pin" class="look" pos="0 0 -0.006" material="steel" type="cylinder" size="0.003 0.0035"/>
+        <geom name="bar_lip" class="look" pos="-0.0142 -0.1995 -0.0045" material="steel" type="box" size="0.0008 0.1825 0.002"/>
+        <geom name="bar_lip2" class="look" pos="0.0142 -0.2195 -0.0045" material="steel" type="box" size="0.0008 0.2025 0.002"/>
+        <geom name="bar_groove0" class="part" pos="-0.0494 -0.4374 -0.0038" material="steel" friction="0.15 0.001 0.0001" type="box" size="0.0028 0.0028 0.0013"/>
+        <geom name="bar_groove1" class="part" pos="-0.0494 -0.4466 -0.0038" material="steel" friction="0.15 0.001 0.0001" type="box" size="0.0028 0.0028 0.0013"/>
+        <geom name="bar_groove2" class="part" pos="-0.0586 -0.4374 -0.0038" material="steel" friction="0.15 0.001 0.0001" type="box" size="0.0028 0.0028 0.0013"/>
+        <geom name="bar_groove3" class="part" pos="-0.0586 -0.4466 -0.0038" material="steel" friction="0.15 0.001 0.0001" type="box" size="0.0028 0.0028 0.0013"/>
+        <body name="stop_slide" pos="-0.054 -0.442 0.0055">
+          <joint name="stop_slide" type="slide" axis="0 0 1" range="-0.003 0" damping="1" frictionloss="0" stiffness="1333.33" springref="0.003" armature="0.004" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
+          <inertial pos="0 0 0.017" mass="0.008" fullinertia="1.07919e-06 1.07919e-06 2.40386e-08 0 0 0"/>
+          <geom name="stop_slide_post" class="look" pos="0 0 0.017" material="steel" type="cylinder" size="0.0024 0.02"/>
+          <body name="stop_bracket" pos="0 0 0">
+            <joint name="stop_bracket" type="hinge" axis="0 0 1" range="-0.0261799 1.59698" damping="0.004" frictionloss="0.012" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+            <inertial pos="0 0.0213278 0.0179793" mass="0.045" fullinertia="1.21488e-05 5.22785e-06 7.19034e-06 0 0 -2.118e-07"/>
+            <geom name="stop_bracket_plate" class="part" pos="0 0.0215 0.0182" material="blue" type="box" size="0.003 0.0215 0.018"/>
+            <geom name="stop_bracket_barrel" class="look" pos="0 0 0.0182" material="blue" type="cylinder" size="0.0046 0.018"/>
+            <geom name="stop_bracket_key_a" class="part" pos="0 0.0055 -0.00935" material="blue" friction="0.15 0.001 0.0001" type="box" size="0.0015 0.0025 0.00125"/>
+            <geom name="stop_bracket_key_b" class="part" pos="0 -0.0055 -0.00935" material="blue" friction="0.15 0.001 0.0001" type="box" size="0.0015 0.0025 0.00125"/>
+          </body>
+        </body>
+      </body>
+      <body name="plunger" pos="0.393 -0.2205 0.05">
+        <joint name="plunger" type="slide" axis="0 0 1" range="-0.0055 0" damping="2" frictionloss="0" stiffness="833.333" springref="0.0042" armature="0.01" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
+        <inertial pos="-0.0167633 -0.00826904 -0.00348965" mass="0.02" fullinertia="7.74621e-07 5.22347e-06 5.65613e-06 -9.48738e-07 -4.80694e-07 -2.49783e-07"/>
+        <geom name="plunger_head" class="part" pos="-0.00085 0 0.0007" material="yellow" friction="0.15 0.001 0.0001" type="mesh" mesh="plunger_head"/>
+        <geom name="plunger_yoke" class="look" pos="-0.001 -0.00585 -0.005" material="yellow" type="box" size="0.0037 0.00935 0.0008"/>
+        <geom name="plunger_finger_tab" class="part" pos="-0.0225 -0.01125 -0.005" material="yellow" type="box" size="0.0255 0.00425 0.001"/>
+      </body>
+    </body>
+    <body name="inner_basket" pos="0.3895 -0.205 0.08">
+      <freejoint name="arm"/>
+      <inertial pos="0.024331 0.185377 -0.00494614" mass="0.5" fullinertia="0.0070018 0.000252826 0.00708785 -0.000106357 1.74412e-06 8.16436e-06"/>
+      <geom name="inner_basket_hit_floor" class="hit" pos="0.025 0.185 -0.01875" material="black" type="box" size="0.0185 0.179 0.00125"/>
+      <geom name="inner_basket_hit_floor_end" class="hit" pos="0.025 0.371 -0.01875" material="black" type="mesh" mesh="inner_basket_hit_floor_end"/>
+      <geom name="inner_basket_f_end" class="look" pos="0.025 0.371 -0.01875" material="black" type="mesh" mesh="inner_basket_f_end"/>
+      <geom name="inner_basket_hit_rear" class="hit" pos="0.00375 0.185 0.002" material="black" type="box" size="0.00125 0.179 0.018"/>
+      <geom name="inner_basket_hit_bevel_rear" class="hit" pos="0.0045 0.185 -0.018" material="black" type="mesh" mesh="inner_basket_hit_bevel_rear"/>
+      <geom name="inner_basket_rear_bevel" class="look" pos="0.0045 0.185 -0.018" material="black" type="mesh" mesh="inner_basket_rear_bevel"/>
+      <geom name="inner_basket_rear_low" class="look" pos="0.00375 0.185 -0.012" material="black" type="box" size="0.00125 0.179 0.004"/>
+      <geom name="inner_basket_rear_top" class="look" pos="0.00375 0.185 0.0165" material="black" type="box" size="0.00125 0.179 0.0035"/>
+      <geom name="inner_basket_rear_post0" class="look" pos="0.00375 0.021 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post1" class="look" pos="0.00375 0.06375 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post2" class="look" pos="0.00375 0.1065 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post3" class="look" pos="0.00375 0.14925 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post4" class="look" pos="0.00375 0.192 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post5" class="look" pos="0.00375 0.23475 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post6" class="look" pos="0.00375 0.2775 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post7" class="look" pos="0.00375 0.32025 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_rear_post8" class="look" pos="0.00375 0.3605 0.0025" material="black" type="box" size="0.00125 0.0035 0.0105"/>
+      <geom name="inner_basket_hit_front" class="hit" pos="0.04625 0.185 0.002" material="black" type="box" size="0.00125 0.179 0.018"/>
+      <geom name="inner_basket_hit_bevel_front" class="hit" pos="0.0455 0.185 -0.018" material="black" type="mesh" mesh="inner_basket_hit_bevel_front"/>
+      <geom name="inner_basket_front_bevel" class="look" pos="0.0455 0.185 -0.018" material="black" type="mesh" mesh="inner_basket_front_bevel"/>
+      <geom name="inner_basket_front_low" class="look" pos="0.04625 0.185 -0.012" material="black" type="box" size="0.00125 0.179 0.004"/>
+      <geom name="inner_basket_front_top" class="look" pos="0.04625 0.185 0.0165" material="black" type="box" size="0.00125 0.179 0.0035"/>
+      <geom name="inner_basket_front_post0" class="look" pos="0.04625 0.021 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post1" class="look" pos="0.04625 0.06375 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post2" class="look" pos="0.04625 0.1065 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post3" class="look" pos="0.04625 0.14925 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post4" class="look" pos="0.04625 0.192 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post5" class="look" pos="0.04625 0.23475 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post6" class="look" pos="0.04625 0.2775 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post7" class="look" pos="0.04625 0.32025 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+      <geom name="inner_basket_front_post8" class="look" pos="0.04625 0.3605 0.0025" material="black" type="box" size="0.00125 0.0035 0.0105"/>
+      <geom name="inner_basket_hit_rear_end" class="hit" pos="0.00375 0.371 0.002" material="black" type="box" size="0.00125 0.007 0.018"/>
+      <geom name="inner_basket_hit_rear_end_bevel" class="hit" pos="0.0045 0.371 -0.018" material="black" type="mesh" mesh="inner_basket_hit_rear_end_bevel"/>
+      <geom name="inner_basket_hit_end0" class="hit" pos="0.0396161 0.370116 0.00125" material="black" type="mesh" mesh="inner_basket_hit_end0"/>
+      <geom name="inner_basket_hit_end1" class="hit" pos="0.018 0.37675 0.00125" material="black" type="mesh" mesh="inner_basket_hit_end1"/>
+      <geom name="inner_basket_hit_near" class="hit" pos="0.025 0.00725 0.00125" material="black" type="box" size="0.02 0.00125 0.01875"/>
+      <geom name="inner_basket_rear_end" class="look" pos="0.00375 0.371 0.002" material="black" type="box" size="0.00125 0.007 0.018"/>
+      <geom name="inner_basket_rear_end_bevel" class="look" pos="0.0045 0.371 -0.018" material="black" type="mesh" mesh="inner_basket_rear_end_bevel"/>
+      <geom name="inner_basket_end0" class="look" pos="0.0396161 0.370116 0.00125" material="black" type="mesh" mesh="inner_basket_end0"/>
+      <geom name="inner_basket_end1" class="look" pos="0.018 0.37675 0.00125" material="black" type="mesh" mesh="inner_basket_end1"/>
+      <geom name="inner_basket_near" class="look" pos="0.025 0.00725 0.00125" material="black" type="box" size="0.02 0.00125 0.01875"/>
+      <geom name="inner_basket_f_a" class="look" pos="0.011 0.185 -0.01875" material="black" type="box" size="0.0045 0.179 0.00125"/>
+      <geom name="inner_basket_f_b" class="look" pos="0.039 0.185 -0.01875" material="black" type="box" size="0.0045 0.179 0.00125"/>
+      <geom name="inner_basket_f_rib0" class="look" pos="0.025 0.021 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib1" class="look" pos="0.025 0.06375 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib2" class="look" pos="0.025 0.1065 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib3" class="look" pos="0.025 0.14925 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib4" class="look" pos="0.025 0.192 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib5" class="look" pos="0.025 0.23475 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib6" class="look" pos="0.025 0.2775 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib7" class="look" pos="0.025 0.32025 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+      <geom name="inner_basket_f_rib8" class="look" pos="0.025 0.36 -0.01875" material="black" type="box" size="0.0185 0.004 0.0011"/>
+      <geom name="inner_basket_loop1" class="look" pos="0.025 0.06375 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+      <geom name="inner_basket_loop_grip1" class="look" pos="0.0055 0.06375 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+      <geom name="inner_basket_loop3" class="look" pos="0.025 0.14925 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+      <geom name="inner_basket_loop_grip3" class="look" pos="0.0055 0.14925 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+      <geom name="inner_basket_loop5" class="look" pos="0.025 0.23475 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+      <geom name="inner_basket_loop_grip5" class="look" pos="0.0055 0.23475 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+      <geom name="inner_basket_loop7" class="look" pos="0.025 0.32025 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+      <geom name="inner_basket_loop_grip7" class="look" pos="0.0055 0.32025 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+      <geom name="inner_basket_elbow" class="part" pos="0 0 0.00075" material="case" type="cylinder" size="0.006 0.01925"/>
+      <geom name="inner_basket_elbow_lug" class="look" pos="0.00325 0.0035 0" material="black" type="box" size="0.00325 0.0035 0.014"/>
+      <geom name="inner_basket_lug0" class="look" pos="0.0065 0.387 -0.017" material="black" type="box" size="0.004 0.01 0.002"/>
+      <geom name="inner_basket_lug1" class="look" pos="0.0065 0.387 -0.004" material="black" type="box" size="0.004 0.01 0.002"/>
+      <body name="outer_basket" pos="0 0 0">
+        <joint name="outer_basket" type="hinge" axis="0 0 1" range="-0.0174533 2.96706" damping="0.004" frictionloss="0.1" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+        <inertial pos="-0.025674 0.196265 -0.00562063" mass="0.48" fullinertia="0.00675394 0.000234494 0.00683203 4.97953e-05 4.42789e-07 4.15215e-05"/>
+        <geom name="outer_basket_hit_floor" class="hit" pos="-0.025 0.1915 -0.01875" material="black" type="box" size="0.0185 0.1855 0.00125"/>
+        <geom name="outer_basket_hit_floor_end" class="hit" pos="-0.025 0.391 -0.01875" material="black" type="mesh" mesh="outer_basket_hit_floor_end"/>
+        <geom name="outer_basket_f_end" class="look" pos="-0.025 0.391 -0.01875" material="black" type="mesh" mesh="outer_basket_f_end"/>
+        <geom name="outer_basket_hit_rear" class="hit" pos="-0.04625 0.1975 0.002" material="black" type="box" size="0.00125 0.1795 0.018"/>
+        <geom name="outer_basket_hit_bevel_rear" class="hit" pos="-0.0455 0.1975 -0.018" material="black" type="mesh" mesh="outer_basket_hit_bevel_rear"/>
+        <geom name="outer_basket_rear_bevel" class="look" pos="-0.0455 0.1975 -0.018" material="black" type="mesh" mesh="outer_basket_rear_bevel"/>
+        <geom name="outer_basket_rear_low" class="look" pos="-0.04625 0.1975 -0.012" material="black" type="box" size="0.00125 0.1795 0.004"/>
+        <geom name="outer_basket_rear_top" class="look" pos="-0.04625 0.1975 0.0165" material="black" type="box" size="0.00125 0.1795 0.0035"/>
+        <geom name="outer_basket_rear_post0" class="look" pos="-0.04625 0.0225 0.0025" material="black" type="box" size="0.00125 0.0045 0.0105"/>
+        <geom name="outer_basket_rear_post1" class="look" pos="-0.04625 0.067125 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post2" class="look" pos="-0.04625 0.11325 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post3" class="look" pos="-0.04625 0.159375 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post4" class="look" pos="-0.04625 0.2055 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post5" class="look" pos="-0.04625 0.251625 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post6" class="look" pos="-0.04625 0.29775 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_rear_post7" class="look" pos="-0.04625 0.343875 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_hit_front" class="hit" pos="-0.00375 0.1915 0.002" material="black" type="box" size="0.00125 0.1855 0.018"/>
+        <geom name="outer_basket_hit_bevel_front" class="hit" pos="-0.0045 0.1915 -0.018" material="black" type="mesh" mesh="outer_basket_hit_bevel_front"/>
+        <geom name="outer_basket_front_bevel" class="look" pos="-0.0045 0.1915 -0.018" material="black" type="mesh" mesh="outer_basket_front_bevel"/>
+        <geom name="outer_basket_front_low" class="look" pos="-0.00375 0.1915 -0.012" material="black" type="box" size="0.00125 0.1855 0.004"/>
+        <geom name="outer_basket_front_top" class="look" pos="-0.00375 0.1915 0.0165" material="black" type="box" size="0.00125 0.1855 0.0035"/>
+        <geom name="outer_basket_front_post0" class="look" pos="-0.00375 0.021 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post1" class="look" pos="-0.00375 0.067125 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post2" class="look" pos="-0.00375 0.11325 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post3" class="look" pos="-0.00375 0.159375 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post4" class="look" pos="-0.00375 0.2055 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post5" class="look" pos="-0.00375 0.251625 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post6" class="look" pos="-0.00375 0.29775 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_front_post7" class="look" pos="-0.00375 0.343875 0.0025" material="black" type="box" size="0.00125 0.006 0.0105"/>
+        <geom name="outer_basket_hit_rear_end" class="hit" pos="-0.04625 0.391 -0.0075" material="black" type="box" size="0.00125 0.014 0.0085"/>
+        <geom name="outer_basket_hit_rear_end_bevel" class="hit" pos="-0.0455 0.391 -0.018" material="black" type="mesh" mesh="outer_basket_hit_rear_end_bevel"/>
+        <geom name="outer_basket_hit_end0" class="hit" pos="-0.017 0.37575 -0.00825" material="black" type="mesh" mesh="outer_basket_hit_end0"/>
+        <geom name="outer_basket_hit_end1" class="hit" pos="-0.0367019 0.390657 -0.00825" material="black" type="mesh" mesh="outer_basket_hit_end1"/>
+        <geom name="outer_basket_hit_end2" class="hit" pos="-0.0435 0.40375 -0.00825" material="black" type="mesh" mesh="outer_basket_hit_end2"/>
+        <geom name="outer_basket_hit_step" class="hit" pos="-0.0395 0.37575 0.0105" material="black" type="box" size="0.008 0.00125 0.0095"/>
+        <geom name="outer_basket_hit_near" class="hit" pos="-0.02025 0.00725 0.00125" material="black" type="box" size="0.01525 0.00125 0.01875"/>
+        <geom name="outer_basket_hit_near_cut" class="hit" pos="-0.0415 0.012625 0.002" material="black" type="mesh" mesh="outer_basket_hit_near_cut"/>
+        <geom name="outer_basket_rear_end" class="look" pos="-0.04625 0.391 -0.0075" material="black" type="box" size="0.00125 0.014 0.0085"/>
+        <geom name="outer_basket_rear_end_bevel" class="look" pos="-0.0455 0.391 -0.018" material="black" type="mesh" mesh="outer_basket_rear_end_bevel"/>
+        <geom name="outer_basket_end0" class="look" pos="-0.017 0.37575 -0.00825" material="black" type="mesh" mesh="outer_basket_end0"/>
+        <geom name="outer_basket_end1" class="look" pos="-0.0367019 0.390657 -0.00825" material="black" type="mesh" mesh="outer_basket_end1"/>
+        <geom name="outer_basket_end2" class="look" pos="-0.0435 0.40375 -0.00825" material="black" type="mesh" mesh="outer_basket_end2"/>
+        <geom name="outer_basket_step" class="look" pos="-0.0395 0.37575 0.0105" material="black" type="box" size="0.008 0.00125 0.0095"/>
+        <geom name="outer_basket_near" class="look" pos="-0.02025 0.00725 0.00125" material="black" type="box" size="0.01525 0.00125 0.01875"/>
+        <geom name="outer_basket_near_cut" class="look" pos="-0.0415 0.012625 0.002" material="black" type="mesh" mesh="outer_basket_near_cut"/>
+        <geom name="outer_basket_f_a" class="look" pos="-0.039 0.1915 -0.01875" material="black" type="box" size="0.0045 0.1855 0.00125"/>
+        <geom name="outer_basket_f_b" class="look" pos="-0.011 0.1915 -0.01875" material="black" type="box" size="0.0045 0.1855 0.00125"/>
+        <geom name="outer_basket_f_rib0" class="look" pos="-0.025 0.021 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib1" class="look" pos="-0.025 0.067125 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib2" class="look" pos="-0.025 0.11325 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib3" class="look" pos="-0.025 0.159375 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib4" class="look" pos="-0.025 0.2055 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib5" class="look" pos="-0.025 0.251625 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib6" class="look" pos="-0.025 0.29775 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_f_rib7" class="look" pos="-0.025 0.343875 -0.01875" material="black" type="box" size="0.0185 0.007 0.0011"/>
+        <geom name="outer_basket_loop1" class="look" pos="-0.025 0.067125 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+        <geom name="outer_basket_loop_grip1" class="look" pos="-0.0445 0.067125 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+        <geom name="outer_basket_loop3" class="look" pos="-0.025 0.159375 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+        <geom name="outer_basket_loop_grip3" class="look" pos="-0.0445 0.159375 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+        <geom name="outer_basket_loop5" class="look" pos="-0.025 0.251625 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+        <geom name="outer_basket_loop_grip5" class="look" pos="-0.0445 0.251625 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+        <geom name="outer_basket_loop7" class="look" pos="-0.025 0.343875 0.01865" material="dark" type="box" size="0.0215 0.0065 0.00105"/>
+        <geom name="outer_basket_loop_grip7" class="look" pos="-0.0445 0.343875 0.0201" material="case" type="box" size="0.002 0.004 0.0004"/>
+        <geom name="outer_basket_elbow_lug" class="look" pos="-0.00325 0.0035 0" material="black" type="box" size="0.00325 0.0035 0.014"/>
+        <geom name="outer_basket_lug0" class="look" pos="-0.0435 0.4155 -0.017" material="black" type="box" size="0.004 0.0115 0.002"/>
+        <geom name="outer_basket_lug1" class="look" pos="-0.0435 0.4155 -0.004" material="black" type="box" size="0.004 0.0115 0.002"/>
+        <body name="outer_clip" pos="-0.0435 0.423 -0.005">
+          <joint name="outer_clip" type="hinge" axis="0 0 1" range="-1.74533 0.122173" damping="0.004" frictionloss="0.1" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+          <inertial pos="0.0174283 2.84217e-17 0.00947984" mass="0.055" fullinertia="5.89813e-06 1.09297e-05 1.22264e-05 -4.9416e-23 -2.61503e-06 2.79679e-23"/>
+          <geom name="outer_clip_floor" class="part" pos="0.023 0 0.011725" material="black" friction="0.2 0.001 0.0001" type="box" size="0.012 0.014 0.001125"/>
+          <geom name="outer_clip_floor_lip" class="part" pos="0.0375 0 0.011125" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="outer_clip_floor_lip"/>
+          <geom name="outer_clip_nose" class="part" pos="0.0395 0 0.009825" material="black" friction="0.2 0.001 0.0001" type="box" size="0.0015 0.008 0.000825"/>
+          <geom name="outer_clip_side_l" class="part" pos="0.0255 0.0122 0.01505" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="outer_clip_side_l"/>
+          <geom name="outer_clip_side_r" class="part" pos="0.0255 -0.0122 0.01505" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="outer_clip_side_r"/>
+          <geom name="outer_clip_roof" class="part" pos="0.01675 0 0.0159" material="black" friction="0.2 0.001 0.0001" type="box" size="0.00575 0.0124 0.00075"/>
+          <geom name="outer_clip_roof_lip" class="part" pos="0.02415 0 0.0159" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="outer_clip_roof_lip"/>
+          <geom name="outer_clip_barrel" class="part" pos="0 0 -0.002" material="black" type="cylinder" size="0.004 0.011"/>
+          <geom name="outer_clip_arm" class="part" pos="0.0155 0 0.0098" material="black" type="box" size="0.0195 0.014 0.0008"/>
+          <body name="outer_catch" pos="0.0195 0 0.0158">
+            <joint name="outer_catch" type="hinge" axis="0 -1 0" range="0 0.3" damping="0.0006" frictionloss="0" stiffness="0.724142" springref="-0.225957" armature="2e-06" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
+            <inertial pos="-0.00334879 -2.84217e-17 0.00495337" mass="0.005" fullinertia="9.34576e-08 6.20446e-07 6.47989e-07 -4.93038e-36 1.13026e-07 -4.43734e-37"/>
+            <geom name="outer_catch_hook" class="part" pos="0.01415 0 0.001875" material="yellow" friction="0.2 0.001 0.0001" type="mesh" mesh="outer_catch_hook"/>
+            <geom name="outer_catch_plate" class="part" pos="0.0037 0 0.0032" material="yellow" friction="0.2 0.001 0.0001" type="box" size="0.0082 0.006 0.001"/>
+            <geom name="outer_catch_riser" class="part" pos="-0.008 0 0.0057" material="yellow" type="mesh" mesh="outer_catch_riser"/>
+            <geom name="outer_catch_finger_tab" class="part" pos="-0.017 0 0.0082" material="yellow" type="box" size="0.0055 0.006 0.001"/>
+          </body>
+        </body>
+      </body>
+      <body name="inner_clip" pos="0.0065 0.393 -0.005">
+        <joint name="inner_clip" type="hinge" axis="0 0 1" range="-0.0872665 1.74533" damping="0.004" frictionloss="0.1" stiffness="0" springref="0" armature="1e-05" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001" solreffriction="0.0004 1" solimpfriction="0.9999 0.9999 0.001"/>
+        <inertial pos="0.0174283 0 0.00947984" mass="0.055" fullinertia="5.89813e-06 1.09297e-05 1.22264e-05 0 -2.61503e-06 0"/>
+        <geom name="inner_clip_floor" class="part" pos="0.023 0 0.011725" material="black" friction="0.2 0.001 0.0001" type="box" size="0.012 0.014 0.001125"/>
+        <geom name="inner_clip_floor_lip" class="part" pos="0.0375 0 0.011125" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="inner_clip_floor_lip"/>
+        <geom name="inner_clip_nose" class="part" pos="0.0395 0 0.009825" material="black" friction="0.2 0.001 0.0001" type="box" size="0.0015 0.008 0.000825"/>
+        <geom name="inner_clip_side_l" class="part" pos="0.0255 0.0122 0.01505" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="inner_clip_side_l"/>
+        <geom name="inner_clip_side_r" class="part" pos="0.0255 -0.0122 0.01505" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="inner_clip_side_r"/>
+        <geom name="inner_clip_roof" class="part" pos="0.01675 0 0.0159" material="black" friction="0.2 0.001 0.0001" type="box" size="0.00575 0.0124 0.00075"/>
+        <geom name="inner_clip_roof_lip" class="part" pos="0.02415 0 0.0159" material="black" friction="0.2 0.001 0.0001" type="mesh" mesh="inner_clip_roof_lip"/>
+        <geom name="inner_clip_barrel" class="part" pos="0 0 -0.002" material="black" type="cylinder" size="0.004 0.011"/>
+        <geom name="inner_clip_arm" class="part" pos="0.0155 0 0.0098" material="black" type="box" size="0.0195 0.014 0.0008"/>
+        <body name="inner_catch" pos="0.0195 0 0.0158">
+          <joint name="inner_catch" type="hinge" axis="0 -1 0" range="0 0.3" damping="0.0006" frictionloss="0" stiffness="0.724142" springref="-0.225957" armature="2e-06" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
+          <inertial pos="-0.00334879 0 0.00495337" mass="0.005" fullinertia="9.34576e-08 6.20446e-07 6.47989e-07 0 1.13026e-07 0"/>
+          <geom name="inner_catch_hook" class="part" pos="0.01415 0 0.001875" material="yellow" friction="0.2 0.001 0.0001" type="mesh" mesh="inner_catch_hook"/>
+          <geom name="inner_catch_plate" class="part" pos="0.0037 0 0.0032" material="yellow" friction="0.2 0.001 0.0001" type="box" size="0.0082 0.006 0.001"/>
+          <geom name="inner_catch_riser" class="part" pos="-0.008 0 0.0057" material="yellow" type="mesh" mesh="inner_catch_riser"/>
+          <geom name="inner_catch_finger_tab" class="part" pos="-0.017 0 0.0082" material="yellow" type="box" size="0.0055 0.006 0.001"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="rack" body2="server"/>
+    <exclude body1="rack" body2="plunger"/>
+    <exclude body1="inner_basket" body2="inner_catch"/>
+    <exclude body1="outer_basket" body2="outer_catch"/>
+  </contact>
+  <equality><joint name="front_latches" joint1="server" polycoef="0 0 0 0 0" solref="0.002 1" solimp="0.99 0.999 0.0001"/></equality>
+  <keyframe>
+    <key name="start" qpos="0 -0.3490659 2.240103e-07 0 4.040471e-07 0.2395 -0.205 0.02 1 1.761247e-09 6.690607e-10 4.081096e-08 0.2617994 9.630025e-11 -6.366984e-05 -6.093566e-11 -6.365848e-05"/>
+    <key name="task" qpos="0 0 2.240103e-07 0 4.040471e-07 0.2395 -0.205 0.02 1 1.761247e-09 6.690607e-10 4.081096e-08 0.2617994 9.630025e-11 -6.366984e-05 -6.093566e-11 -6.365848e-05"/>
+    <key name="finished" qpos="3.99469e-11 1.483441e-06 2.240104e-07 8.70468e-10 4.040471e-07 0.3894916 -0.2049319 0.07701895 0.9999913 0.003586401 -0.002151279 -3.568673e-05 -3.09364e-06 9.27741e-08 -6.366974e-05 -7.774124e-05 -6.365837e-05"/>
+  </keyframe>
+</mujoco>

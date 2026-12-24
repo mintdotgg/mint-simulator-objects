@@ -1,0 +1,636 @@
+{
+ "license": "CC0 1.0",
+ "simulator": "MuJoCo 4.2.0",
+ "note": "simulated, nothing was measured on a real part",
+ "parameters": {
+  "arm_kg": 1.1,
+  "hinge_drag": 0.1,
+  "catch_N": 25.0,
+  "clip_mu": 0.2,
+  "server_kg": 15.35,
+  "rail_drag": 6.0,
+  "bar_N": 7.0,
+  "stop_N": 8.0
+ },
+ "results": [
+  {
+   "test": "14 sizes printed in the task, largest difference (outer basket, length)",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "keyframes of the file, start / task / finished: score of finished",
+   "value": 1.0,
+   "unit": "",
+   "need": "1, the other two 0",
+   "ok": true
+  },
+  {
+   "test": "mass of the whole arm",
+   "value": 1.1,
+   "unit": "kg",
+   "need": "1.10, as a real 1U arm (HPE P26489-B21, 2.43 lb)",
+   "ok": true
+  },
+  {
+   "test": "inner clip: push until it snaps on",
+   "value": 26.768,
+   "unit": "N",
+   "need": "15 to 30 (30 is the most a maker allows for pushing on its edge clips)",
+   "ok": true
+  },
+  {
+   "test": "inner clip: home after the snap, front to stop face",
+   "value": 0.076,
+   "unit": "mm",
+   "need": "< 0.15, catch down",
+   "ok": true
+  },
+  {
+   "test": "inner clip: pulled with the stated 50 N: it gives",
+   "value": 0.401,
+   "unit": "mm",
+   "need": "< 0.6 (the play is 0.4)",
+   "ok": true
+  },
+  {
+   "test": "inner clip: pulled with twice that, 100 N: it gives",
+   "value": 0.414,
+   "unit": "mm",
+   "need": "< 0.6",
+   "ok": true
+  },
+  {
+   "test": "inner clip: 100 N at 50 degrees, as the arm pulls when the server is out: it gives",
+   "value": 0.228,
+   "unit": "mm",
+   "need": "< 0.6, still latched",
+   "ok": true
+  },
+  {
+   "test": "inner clip: press on its finger tab that frees the catch",
+   "value": 15.0,
+   "unit": "N",
+   "need": "<= 20, one fingertip",
+   "ok": true
+  },
+  {
+   "test": "inner clip: finger tab pressed and pulled with 10 N: it comes off",
+   "value": 35.298,
+   "unit": "mm off",
+   "need": "> 30, off the tab",
+   "ok": true
+  },
+  {
+   "test": "inner clip: pushed on but stopped 2 mm short: a 10 N pull takes it off",
+   "value": 42.121,
+   "unit": "mm off",
+   "need": "> 10, it was not latched",
+   "ok": true
+  },
+  {
+   "test": "inner clip: hand +1.0 mm to the side, +0.0 mm in height: it still snaps on, front",
+   "value": 0.077,
+   "unit": "mm",
+   "need": "latched",
+   "ok": true
+  },
+  {
+   "test": "inner clip: hand -1.0 mm to the side, +0.0 mm in height: it still snaps on, front",
+   "value": 0.076,
+   "unit": "mm",
+   "need": "latched",
+   "ok": true
+  },
+  {
+   "test": "inner clip: hand +0.0 mm to the side, +1.0 mm in height: it still snaps on, front",
+   "value": 0.066,
+   "unit": "mm",
+   "need": "latched",
+   "ok": true
+  },
+  {
+   "test": "inner clip: hand +0.0 mm to the side, -1.0 mm in height: it still snaps on, front",
+   "value": 0.081,
+   "unit": "mm",
+   "need": "latched",
+   "ok": true
+  },
+  {
+   "test": "outer clip: push until it snaps on",
+   "value": 21.624,
+   "unit": "N",
+   "need": "15 to 30 (30 is the most a maker allows for pushing on its edge clips)",
+   "ok": true
+  },
+  {
+   "test": "outer clip: home after the snap, front to stop face",
+   "value": 0.025,
+   "unit": "mm",
+   "need": "< 0.15, catch down",
+   "ok": true
+  },
+  {
+   "test": "outer clip: pulled with the stated 50 N: it gives",
+   "value": 0.395,
+   "unit": "mm",
+   "need": "< 0.6 (the play is 0.4)",
+   "ok": true
+  },
+  {
+   "test": "outer clip: pulled with twice that, 100 N: it gives",
+   "value": 0.396,
+   "unit": "mm",
+   "need": "< 0.6",
+   "ok": true
+  },
+  {
+   "test": "outer clip: 100 N at 50 degrees, as the arm pulls when the server is out: it gives",
+   "value": 0.235,
+   "unit": "mm",
+   "need": "< 0.6, still latched",
+   "ok": true
+  },
+  {
+   "test": "outer clip: press on its finger tab that frees the catch",
+   "value": 15.0,
+   "unit": "N",
+   "need": "<= 20, one fingertip",
+   "ok": true
+  },
+  {
+   "test": "outer clip: finger tab pressed and pulled with 10 N: it comes off",
+   "value": 35.863,
+   "unit": "mm off",
+   "need": "> 30, off the tab",
+   "ok": true
+  },
+  {
+   "test": "outer clip: pushed on but stopped 2 mm short: a 10 N pull takes it off",
+   "value": 29.417,
+   "unit": "mm off",
+   "need": "> 10, it was not latched",
+   "ok": true
+  },
+  {
+   "test": "drag of the elbow: turned with 95 % of 0.1 N m it moves",
+   "value": 0.0,
+   "unit": "degrees in 1 s",
+   "need": "< 0.5, it stays",
+   "ok": true
+  },
+  {
+   "test": "drag of the elbow: turned with 105 % it moves",
+   "value": 9.017,
+   "unit": "degrees in 1 s",
+   "need": "> 3, it turns",
+   "ok": true
+  },
+  {
+   "test": "drag of the inner clip's hinge: turned with 95 % of 0.1 N m it moves",
+   "value": 0.005,
+   "unit": "degrees in 1 s",
+   "need": "< 0.5, it stays",
+   "ok": true
+  },
+  {
+   "test": "drag of the inner clip's hinge: turned with 105 % it moves",
+   "value": 70.93,
+   "unit": "degrees in 1 s",
+   "need": "> 3, it turns",
+   "ok": true
+  },
+  {
+   "test": "drag of the outer clip's hinge: turned with 95 % of 0.1 N m it moves",
+   "value": 0.005,
+   "unit": "degrees in 1 s",
+   "need": "< 0.5, it stays",
+   "ok": true
+  },
+  {
+   "test": "drag of the outer clip's hinge: turned with 105 % it moves",
+   "value": 7.001,
+   "unit": "degrees in 1 s",
+   "need": "> 3, it turns",
+   "ok": true
+  },
+  {
+   "test": "support bar: push that swings it in and locks it",
+   "value": 9.237,
+   "unit": "N",
+   "need": "2 to 25",
+   "ok": true
+  },
+  {
+   "test": "support bar: its plunger has jumped up, mm below the top",
+   "value": -0.0,
+   "unit": "mm",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "support bar: pulled back with 100 N at its end, it gives",
+   "value": 0.5,
+   "unit": "mm",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "support bar: 12 N on its yellow tab and a 5 N pull open it",
+   "value": 209.262,
+   "unit": "mm",
+   "need": "> 30",
+   "ok": true
+  },
+  {
+   "test": "stop bracket: pushed open with 20 N at its end without pressing it down, it gives",
+   "value": 2.115,
+   "unit": "mm",
+   "need": "< 3, it holds",
+   "ok": true
+  },
+  {
+   "test": "stop bracket: press that frees it",
+   "value": 7.5,
+   "unit": "N",
+   "need": "<= 12",
+   "ok": true
+  },
+  {
+   "test": "stop bracket: pressed and turned with 2 N, it opens and springs up again at",
+   "value": 91.5,
+   "unit": "degrees",
+   "need": "88 to 92, key up",
+   "ok": true
+  },
+  {
+   "test": "stop bracket: open, pushed with 15 N without pressing, it stays at",
+   "value": 87.678,
+   "unit": "degrees",
+   "need": "> 86",
+   "ok": true
+  },
+  {
+   "test": "server pulled out by, the arm follows",
+   "value": 599.7,
+   "unit": "mm",
+   "need": ">= 595, both clips on",
+   "ok": true
+  },
+  {
+   "test": "server pushed back to",
+   "value": 0.29,
+   "unit": "mm",
+   "need": "< 3, and all steps still count as done",
+   "ok": true
+  },
+  {
+   "test": "largest pull on the way out",
+   "value": 15.3,
+   "unit": "N",
+   "need": "< 30 (15 kg of server, 6 N of rail drag, the arm)",
+   "ok": true
+  },
+  {
+   "test": "deepest overlap of touching parts on the way",
+   "value": 0.006,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "least room left to a hinge's stop",
+   "value": 5.0,
+   "unit": "degrees",
+   "need": "> 0.5",
+   "ok": true
+  },
+  {
+   "test": "deepest overlap of joined parts, 25 places on the way",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "elbow opens to, with the server 600 mm out",
+   "value": 98.46,
+   "unit": "degrees",
+   "need": "< 165 (its stop is at 170)",
+   "ok": true
+  },
+  {
+   "test": "USD file: largest distance of a part from its place in the MuJoCo file",
+   "value": 0.0,
+   "unit": "mm",
+   "need": "< 0.01",
+   "ok": true
+  },
+  {
+   "test": "USD file: mass of the arm",
+   "value": 1.1,
+   "unit": "kg",
+   "need": "1.10",
+   "ok": true
+  },
+  {
+   "test": "stop bracket left shut: the inner clip stops short of home by",
+   "value": 12.654,
+   "unit": "mm",
+   "need": "not latched, score 0",
+   "ok": true
+  },
+  {
+   "test": "right ending: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, the inner clip is a good 1 mm short, its catch rides on the tooth: score",
+   "value": 0.333,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, the outer clip is a good 1 mm short, its catch rides on the tooth: score",
+   "value": 0.333,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, the arm lies upside down, hinge end on the bar, clip end on top of the rails: score",
+   "value": 0.0,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, the support bar is 5 mm short, its plunger is still pressed down: score",
+   "value": 0.333,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, the stop bracket stands 8 degrees from shut and has not sprung up: score",
+   "value": 0.667,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "wrong ending, a gripper still holds the outer basket: score",
+   "value": 0.0,
+   "unit": "",
+   "need": "< 1, refused",
+   "ok": true
+  },
+  {
+   "test": "partial marks, both clips on and on the bar, stop bracket open: score",
+   "value": 0.667,
+   "unit": "",
+   "need": "0.67",
+   "ok": true
+  },
+  {
+   "test": "partial marks, only the inner clip on, outer arm 15 degrees open: score",
+   "value": 0.333,
+   "unit": "",
+   "need": "0.33",
+   "ok": true
+  },
+  {
+   "test": "partial marks, the task's published start: score",
+   "value": 0.0,
+   "unit": "",
+   "need": "0.00",
+   "ok": true
+  },
+  {
+   "test": "the arm fell off the bench on the way and was fitted afterwards: score",
+   "value": 0.0,
+   "unit": "",
+   "need": "0 for the whole trial, as the task says",
+   "ok": true
+  },
+  {
+   "test": "time step 0.5 ms: both clips snap on and hold 100 N",
+   "value": 2.0,
+   "unit": "of 2",
+   "need": "2",
+   "ok": true
+  },
+  {
+   "test": "time step 1 ms: both clips snap on and hold 100 N",
+   "value": 2.0,
+   "unit": "of 2",
+   "need": "2",
+   "ok": true
+  },
+  {
+   "test": "scripted run with hinge drag 0.02 N m: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run with hinge drag 0.25 N m: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run with clip friction 0.10: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run with clip friction 0.30: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run with the arm at 0.85 kg, the task's own estimate: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run with the task's own start, with the bar already in place: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "scripted run, nominal parts: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1, and the server slides",
+   "ok": true
+  },
+  {
+   "test": "scripted run, time needed",
+   "value": 28.8,
+   "unit": "s",
+   "need": "<= 60, the task's limit",
+   "ok": true
+  },
+  {
+   "test": "scripted run, ten seeds: finished with score 1",
+   "value": 10.0,
+   "unit": "of 10",
+   "need": ">= 9",
+   "ok": true
+  },
+  {
+   "test": "of these, server out 600 mm and back afterwards",
+   "value": 10.0,
+   "unit": "of 10",
+   "need": "all",
+   "ok": true
+  }
+ ],
+ "wrong_endings": [
+  {
+   "name": "inner_not_latched",
+   "text": "the inner clip is a good 1 mm short, its catch rides on the tooth",
+   "score": 0.333,
+   "published_rules_alone": 0.333,
+   "refused_for": "inner_clip (catch_mm)",
+   "in_use": "a pull of 15 N takes the clip 7 mm back off its tab (a clip that is on gives 0.4 mm at 100 N)"
+  },
+  {
+   "name": "outer_not_latched",
+   "text": "the outer clip is a good 1 mm short, its catch rides on the tooth",
+   "score": 0.333,
+   "published_rules_alone": 0.333,
+   "refused_for": "outer_clip (catch_mm)",
+   "in_use": "a pull of 15 N takes the clip 22 mm back off its tab (a clip that is on gives 0.4 mm at 100 N)"
+  },
+  {
+   "name": "upside_down",
+   "text": "the arm lies upside down, hinge end on the bar, clip end on top of the rails",
+   "score": 0.0,
+   "published_rules_alone": 0.0,
+   "refused_for": "inner_clip (front_mm, height_mm, turn_deg, catch_mm); outer_clip (height_mm, turn_deg, catch_mm, front_mm); on_bar (rest_mm)",
+   "in_use": "the server slides out without the arm: no clip is on a tab"
+  },
+  {
+   "name": "bar_not_locked",
+   "text": "the support bar is 5 mm short, its plunger is still pressed down",
+   "score": 0.333,
+   "published_rules_alone": 1.0,
+   "refused_for": "bar_locked (bar_mm, plunger_mm)",
+   "in_use": "10 N on the bar's end moves it 200 mm away"
+  },
+  {
+   "name": "stop_not_locked",
+   "text": "the stop bracket stands 8 degrees from shut and has not sprung up",
+   "score": 0.667,
+   "published_rules_alone": 1.0,
+   "refused_for": "stop_locked (key_mm)",
+   "in_use": "3 N on the stop bracket swings it 45 mm open"
+  },
+  {
+   "name": "hand_still_on",
+   "text": "a gripper still holds the outer basket",
+   "score": 0.0,
+   "published_rules_alone": 0.0,
+   "refused_for": "a hand is 0 mm away, 30 needed",
+   "in_use": "the hand carries the arm: whether it stays by itself is not known yet"
+  }
+ ],
+ "runs": [
+  {
+   "seed": null,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 0,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 1,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 2,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 3,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 4,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 5,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 6,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 7,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 8,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  },
+  {
+   "seed": 9,
+   "score": 1.0,
+   "sec": 28.8,
+   "slide": true,
+   "why": "nothing"
+  }
+ ]
+}

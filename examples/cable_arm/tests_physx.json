@@ -1,0 +1,56 @@
+{
+ "license": "CC0 1.0",
+ "ovphysx": "0.8.1.45833638316",
+ "steps_per_second": 1000,
+ "results": [
+  {
+   "test": "start pose left alone for 1 s: the part that moves most (outer_catch)",
+   "value": 0.203,
+   "unit": "mm",
+   "need": "< 1, score 0",
+   "ok": true
+  },
+  {
+   "test": "fitted arm left alone for 1 s: score",
+   "value": 1.0,
+   "unit": "",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "outer clip: push until it snaps on",
+   "value": 22.981,
+   "unit": "N",
+   "need": "15 to 32 (MuJoCo 21.6)",
+   "ok": true
+  },
+  {
+   "test": "outer clip: catch behind the tooth",
+   "value": 2.151,
+   "unit": "mm",
+   "need": ">= 1.5, latched",
+   "ok": true
+  },
+  {
+   "test": "outer clip: pulled with 100 N, it gives",
+   "value": 0.394,
+   "unit": "mm",
+   "need": "< 0.8",
+   "ok": true
+  },
+  {
+   "test": "server out 600 mm and back at three speeds: arm follows, clips stay on, score 1",
+   "value": 3.0,
+   "unit": "of 3",
+   "need": "3",
+   "ok": true
+  },
+  {
+   "test": "largest pull on the way out",
+   "value": 18.714,
+   "unit": "N",
+   "need": "< 30 (MuJoCo 15.3)",
+   "ok": true
+  }
+ ]
+}
