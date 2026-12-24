@@ -2,14 +2,6 @@
  "mujoco": "4.2.0",
  "results": [
   {
-   "measured": "original file, 5 N, lever untouched",
-   "degrees": 54.61
-  },
-  {
-   "measured": "original file, -5 N, lever untouched",
-   "degrees": 1.25
-  },
-  {
    "test": "with latch, 5 N, lever untouched: stays shut",
    "degrees": 0.03,
    "ok": true
