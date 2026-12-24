@@ -1,0 +1,68 @@
+{
+ "mujoco": "4.2.0",
+ "results": [
+  {
+   "test": "holes in the wall, of 3,000 rays",
+   "value": 0.0,
+   "unit": "rays",
+   "ok": true
+  },
+  {
+   "test": "holes in the floor, of 3,000 rays",
+   "value": 0.0,
+   "unit": "rays",
+   "ok": true
+  },
+  {
+   "test": "collision surface against the visible inside, worst",
+   "value": 0.239,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "test": "the same, average",
+   "value": 0.048,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "test": "empty, it stands still for 3 s",
+   "value": 0.0,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "test": "320 diced pieces (0.6 kg) dropped in: still inside",
+   "value": 320.0,
+   "unit": "of 320",
+   "ok": true
+  },
+  {
+   "test": "at rest, the deepest a piece sinks into the floor",
+   "value": 0.019,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "test": "lifted and shaken sideways for 3 s: pieces still inside",
+   "value": 320.0,
+   "unit": "of 320",
+   "ok": true
+  },
+  {
+   "test": "a second pan nests in the first",
+   "value": 36.69,
+   "unit": "mm higher",
+   "ok": true
+  },
+  {
+   "test": "USD opens, collision shapes in it",
+   "value": 33.0,
+   "unit": "shapes",
+   "ok": true
+  },
+  {
+   "note": "The USD was opened and counted, it was not run in Isaac Sim."
+  }
+ ]
+}
