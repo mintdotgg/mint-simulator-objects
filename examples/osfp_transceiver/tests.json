@@ -1,0 +1,83 @@
+{
+ "mujoco": "4.2.0",
+ "specification": "OSFP Module Specification Rev 5.0, table 9-1",
+ "results": [
+  {
+   "test": "pushed in from outside: it seats",
+   "value": -0.002,
+   "unit": "mm from the stop",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "insertion force",
+   "value": 33.643,
+   "unit": "N",
+   "need": "<= 40, table 9-1",
+   "ok": true
+  },
+  {
+   "test": "both flaps are in their pockets",
+   "value": -0.0,
+   "unit": "mm from fully in",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "pulled at 125 N on its body: it stays",
+   "value": 0.182,
+   "unit": "mm out",
+   "need": "< 0.30, the latch has 0.21 of play",
+   "ok": true
+  },
+  {
+   "test": "the same at 200 N",
+   "value": 0.184,
+   "unit": "mm out",
+   "need": "< 0.35",
+   "ok": true
+  },
+  {
+   "test": "pulled by its tab: it comes out",
+   "value": -94.834,
+   "unit": "mm",
+   "need": "< -88",
+   "ok": true
+  },
+  {
+   "test": "extraction force at the tab",
+   "value": 16.28,
+   "unit": "N",
+   "need": "<= 30, table 9-1",
+   "ok": true
+  },
+  {
+   "test": "hand 0.1 mm off sideways: it still seats",
+   "value": -0.002,
+   "unit": "mm from the stop",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "hand -0.1 mm off sideways: it still seats",
+   "value": -0.002,
+   "unit": "mm from the stop",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "hand turned 0.5 degrees: it still seats",
+   "value": -0.005,
+   "unit": "mm from the stop",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "stopped 4 mm short: it is not latched, 20 N takes it out",
+   "value": -12.022,
+   "unit": "mm",
+   "need": "< -6",
+   "ok": true
+  }
+ ]
+}

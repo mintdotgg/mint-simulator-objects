@@ -1,0 +1,696 @@
+{
+ "summary": {
+  "drawers": 30,
+  "error_percent": {
+   "mass": {
+    "median": 1.5,
+    "worst": 2.3
+   },
+   "friction": {
+    "median": 1.0,
+    "worst": 3.1
+   },
+   "damping": {
+    "median": 0.9,
+    "worst": 4.5
+   }
+  },
+  "unseen_pull_force_error_N": {
+   "median": 0.36,
+   "worst": 0.86
+  },
+  "same_before_fitting_N": {
+   "median": 10.08,
+   "worst": 16.87
+  },
+  "unseen_error_percent_of_peak": {
+   "median": 1.2,
+   "worst": 2.3
+  },
+  "recording": "100 Hz, noise 0.4 mm and 0.25 N, five pulls",
+  "mujoco": "4.2.0",
+  "real_drawer_measured": false
+ },
+ "drawers": [
+  {
+   "hidden": {
+    "mass": 8.25,
+    "friction": 10.87,
+    "damping": 23.72,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.38,
+    "friction": 10.79,
+    "damping": 23.86,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.015151848124424383,
+    "friction": 0.0072707733397171515,
+    "damping": 0.005966477005638238
+   },
+   "unseen_rms": 0.44205726461663586,
+   "before_rms": 15.44773582042409,
+   "peak": 40.0540652433926
+  },
+  {
+   "hidden": {
+    "mass": 7.85,
+    "friction": 1.41,
+    "damping": 14.86,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 7.93,
+    "friction": 1.36,
+    "damping": 15.12,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.010839728882934496,
+    "friction": 0.03080723101212568,
+    "damping": 0.017552804338710315
+   },
+   "unseen_rms": 0.1632211530665315,
+   "before_rms": 5.124882711295137,
+   "peak": 23.356032898825564
+  },
+  {
+   "hidden": {
+    "mass": 9.27,
+    "friction": 7.19,
+    "damping": 6.57,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 9.35,
+    "friction": 7.26,
+    "damping": 6.46,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.009322263574950806,
+    "friction": 0.010349046795170347,
+    "damping": 0.017396739865807254
+   },
+   "unseen_rms": 0.24008721888380172,
+   "before_rms": 8.781381688898126,
+   "peak": 33.528082530302164
+  },
+  {
+   "hidden": {
+    "mass": 9.45,
+    "friction": 3.1,
+    "damping": 6.46,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 9.66,
+    "friction": 3.13,
+    "damping": 6.32,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.023204285952626247,
+    "friction": 0.009659546411460607,
+    "damping": 0.0216812773586752
+   },
+   "unseen_rms": 0.41260699930502737,
+   "before_rms": 7.07608634934061,
+   "peak": 27.74389646593671
+  },
+  {
+   "hidden": {
+    "mass": 10.92,
+    "friction": 11.3,
+    "damping": 18.6,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 11.1,
+    "friction": 11.21,
+    "damping": 18.65,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.016227065245683958,
+    "friction": 0.007661635573736114,
+    "damping": 0.0026643558787518007
+   },
+   "unseen_rms": 0.7534464226880033,
+   "before_rms": 16.869154427485093,
+   "peak": 47.83832254600604
+  },
+  {
+   "hidden": {
+    "mass": 7.95,
+    "friction": 2.81,
+    "damping": 11.87,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.09,
+    "friction": 2.87,
+    "damping": 11.75,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.017834511571370726,
+    "friction": 0.02182480302885037,
+    "damping": 0.010125078296759682
+   },
+   "unseen_rms": 0.2814126806468705,
+   "before_rms": 5.27036824956956,
+   "peak": 24.594657312849215
+  },
+  {
+   "hidden": {
+    "mass": 4.1,
+    "friction": 5.64,
+    "damping": 23.89,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 4.19,
+    "friction": 5.67,
+    "damping": 23.8,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.021866386014528505,
+    "friction": 0.005321791435476397,
+    "damping": 0.003654164252894332
+   },
+   "unseen_rms": 0.2375146290376863,
+   "before_rms": 8.687616236479839,
+   "peak": 22.673795225477683
+  },
+  {
+   "hidden": {
+    "mass": 5.14,
+    "friction": 10.31,
+    "damping": 24.23,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 5.22,
+    "friction": 10.45,
+    "damping": 23.91,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.016965905370778023,
+    "friction": 0.012957204661792732,
+    "damping": 0.013414074379716645
+   },
+   "unseen_rms": 0.46125800706438935,
+   "before_rms": 13.81273697412434,
+   "peak": 29.49378071532271
+  },
+  {
+   "hidden": {
+    "mass": 3.01,
+    "friction": 2.59,
+    "damping": 18.53,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 3.06,
+    "friction": 2.61,
+    "damping": 18.48,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01791171989655438,
+    "friction": 0.006746034034731174,
+    "damping": 0.0028259861383611584
+   },
+   "unseen_rms": 0.11775320426471507,
+   "before_rms": 4.124955725185382,
+   "peak": 15.542555967795906
+  },
+  {
+   "hidden": {
+    "mass": 8.69,
+    "friction": 1.66,
+    "damping": 23.05,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.81,
+    "friction": 1.68,
+    "damping": 22.97,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.013375782898543687,
+    "friction": 0.013506940953037283,
+    "damping": 0.0035946253085996638
+   },
+   "unseen_rms": 0.17632283118137235,
+   "before_rms": 7.560279985019463,
+   "peak": 28.56785552301417
+  },
+  {
+   "hidden": {
+    "mass": 7.27,
+    "friction": 5.23,
+    "damping": 27.02,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 7.4,
+    "friction": 5.19,
+    "damping": 27.14,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.017772887044051666,
+    "friction": 0.008183807878883953,
+    "damping": 0.004552315008676144
+   },
+   "unseen_rms": 0.22593731489566732,
+   "before_rms": 10.384254970203616,
+   "peak": 30.76620474440358
+  },
+  {
+   "hidden": {
+    "mass": 7.95,
+    "friction": 9.62,
+    "damping": 23.34,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.12,
+    "friction": 9.51,
+    "damping": 23.56,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.02122466820724145,
+    "friction": 0.011032529338274477,
+    "damping": 0.009264633592103388
+   },
+   "unseen_rms": 0.4528748711523695,
+   "before_rms": 13.940955493052932,
+   "peak": 36.75452274450574
+  },
+  {
+   "hidden": {
+    "mass": 9.66,
+    "friction": 6.23,
+    "damping": 18.85,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 9.82,
+    "friction": 6.32,
+    "damping": 18.77,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.016497342759272282,
+    "friction": 0.014549553135392745,
+    "damping": 0.004471020292560746
+   },
+   "unseen_rms": 0.325141466601255,
+   "before_rms": 10.808084384751139,
+   "peak": 35.967068861693384
+  },
+  {
+   "hidden": {
+    "mass": 11.03,
+    "friction": 5.27,
+    "damping": 18.43,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 11.21,
+    "friction": 5.25,
+    "damping": 18.38,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.016501421614120382,
+    "friction": 0.0033863089133567836,
+    "damping": 0.002959220793144479
+   },
+   "unseen_rms": 0.3164583934382471,
+   "before_rms": 11.450696275698247,
+   "peak": 38.71861377146442
+  },
+  {
+   "hidden": {
+    "mass": 6.3,
+    "friction": 10.88,
+    "damping": 11.9,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 6.43,
+    "friction": 11.04,
+    "damping": 11.49,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.02088873700931848,
+    "friction": 0.01532613372507563,
+    "damping": 0.034400056362294706
+   },
+   "unseen_rms": 0.45238132208762544,
+   "before_rms": 10.88742666076645,
+   "peak": 30.843405542828414
+  },
+  {
+   "hidden": {
+    "mass": 4.33,
+    "friction": 4.84,
+    "damping": 23.4,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 4.39,
+    "friction": 4.9,
+    "damping": 23.28,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01372289636491364,
+    "friction": 0.012627490437086664,
+    "damping": 0.00510706203614919
+   },
+   "unseen_rms": 0.2568427761855101,
+   "before_rms": 7.833884423946305,
+   "peak": 22.119724457186038
+  },
+  {
+   "hidden": {
+    "mass": 9.84,
+    "friction": 6.88,
+    "damping": 11.66,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 9.99,
+    "friction": 6.97,
+    "damping": 11.52,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.015214494064433204,
+    "friction": 0.012053264521256546,
+    "damping": 0.012232275437716877
+   },
+   "unseen_rms": 0.309059107990179,
+   "before_rms": 10.054688143724631,
+   "peak": 35.61543248426567
+  },
+  {
+   "hidden": {
+    "mass": 9.85,
+    "friction": 10.81,
+    "damping": 15.89,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 10.03,
+    "friction": 10.82,
+    "damping": 15.7,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01842211442629993,
+    "friction": 0.0007440679136421213,
+    "damping": 0.01162947737889386
+   },
+   "unseen_rms": 0.6084993745704602,
+   "before_rms": 14.567639226736974,
+   "peak": 42.90878365709769
+  },
+  {
+   "hidden": {
+    "mass": 3.44,
+    "friction": 11.25,
+    "damping": 15.58,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 3.49,
+    "friction": 11.37,
+    "damping": 15.31,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.014637951724647102,
+    "friction": 0.010902430413370467,
+    "damping": 0.017524847668582866
+   },
+   "unseen_rms": 0.5083117342999162,
+   "before_rms": 11.761103541925207,
+   "peak": 23.629264762178387
+  },
+  {
+   "hidden": {
+    "mass": 3.41,
+    "friction": 8.97,
+    "damping": 7.15,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 3.45,
+    "friction": 9.11,
+    "damping": 6.83,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.011975730758503111,
+    "friction": 0.015406372203942587,
+    "damping": 0.04503127289461595
+   },
+   "unseen_rms": 0.4148799226642149,
+   "before_rms": 6.778562228380956,
+   "peak": 18.79898409845927
+  },
+  {
+   "hidden": {
+    "mass": 10.53,
+    "friction": 11.55,
+    "damping": 16.67,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 10.69,
+    "friction": 11.62,
+    "damping": 16.52,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.015131016244034345,
+    "friction": 0.006443194978010824,
+    "damping": 0.008906755279762146
+   },
+   "unseen_rms": 0.8583459840025458,
+   "before_rms": 16.273788103386277,
+   "peak": 45.51911102581327
+  },
+  {
+   "hidden": {
+    "mass": 2.44,
+    "friction": 1.2,
+    "damping": 25.36,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 2.5,
+    "friction": 1.21,
+    "damping": 25.33,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.022945085877303484,
+    "friction": 0.00858839578884063,
+    "damping": 0.0009588080455364967
+   },
+   "unseen_rms": 0.06507391690692949,
+   "before_rms": 5.385692957626059,
+   "peak": 17.40131868370603
+  },
+  {
+   "hidden": {
+    "mass": 5.88,
+    "friction": 11.84,
+    "damping": 18.62,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 5.95,
+    "friction": 12.04,
+    "damping": 18.06,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01313586984933024,
+    "friction": 0.016822057269875845,
+    "damping": 0.03022251402654741
+   },
+   "unseen_rms": 0.4680600957948537,
+   "before_rms": 13.886928347665515,
+   "peak": 32.21911248368818
+  },
+  {
+   "hidden": {
+    "mass": 4.0,
+    "friction": 7.77,
+    "damping": 9.24,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 4.07,
+    "friction": 7.91,
+    "damping": 8.84,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01602542399032636,
+    "friction": 0.018877147724025933,
+    "damping": 0.04229115193859112
+   },
+   "unseen_rms": 0.44612339551704217,
+   "before_rms": 6.19906729079232,
+   "peak": 19.54459670113683
+  },
+  {
+   "hidden": {
+    "mass": 4.0,
+    "friction": 10.06,
+    "damping": 24.81,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 4.04,
+    "friction": 10.04,
+    "damping": 24.91,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.010212969921080006,
+    "friction": 0.002642199049839533,
+    "damping": 0.004296660771209826
+   },
+   "unseen_rms": 0.4410770203403561,
+   "before_rms": 13.52865374674144,
+   "peak": 27.87504290719157
+  },
+  {
+   "hidden": {
+    "mass": 8.76,
+    "friction": 9.22,
+    "damping": 23.91,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.84,
+    "friction": 9.24,
+    "damping": 23.78,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.009226445939644723,
+    "friction": 0.0020626983538345467,
+    "damping": 0.005432525384237219
+   },
+   "unseen_rms": 0.4876013043543741,
+   "before_rms": 14.321669548448861,
+   "peak": 39.07324148806557
+  },
+  {
+   "hidden": {
+    "mass": 3.67,
+    "friction": 5.1,
+    "damping": 4.45,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 3.71,
+    "friction": 5.1,
+    "damping": 4.43,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.01154842979083659,
+    "friction": 0.00020758389455355353,
+    "damping": 0.0044942283025866114
+   },
+   "unseen_rms": 0.29358142918357877,
+   "before_rms": 1.8671696807687033,
+   "peak": 14.860836229278597
+  },
+  {
+   "hidden": {
+    "mass": 8.67,
+    "friction": 5.27,
+    "damping": 11.36,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.81,
+    "friction": 5.39,
+    "damping": 11.07,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.015370437748065457,
+    "friction": 0.022105471153238687,
+    "damping": 0.025929933259229987
+   },
+   "unseen_rms": 0.3371955679520748,
+   "before_rms": 7.550972798165493,
+   "peak": 30.11270080291448
+  },
+  {
+   "hidden": {
+    "mass": 5.79,
+    "friction": 6.91,
+    "damping": 18.5,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 5.87,
+    "friction": 6.89,
+    "damping": 18.49,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.013887707028797713,
+    "friction": 0.002688994115454646,
+    "damping": 0.0007175046267063889
+   },
+   "unseen_rms": 0.3091151019677513,
+   "before_rms": 8.611292248417438,
+   "peak": 26.003591666983727
+  },
+  {
+   "hidden": {
+    "mass": 7.97,
+    "friction": 9.23,
+    "damping": 11.29,
+    "travel": 0.4
+   },
+   "found": {
+    "mass": 8.07,
+    "friction": 9.15,
+    "damping": 11.48,
+    "travel": 0.4
+   },
+   "err": {
+    "mass": 0.012630118850960992,
+    "friction": 0.008080137683321276,
+    "damping": 0.016554474379517403
+   },
+   "unseen_rms": 0.3809673150558274,
+   "before_rms": 10.101165980544751,
+   "peak": 33.778934486387165
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+"""osfp.png: the module outside its cage, and the pull force on the way in and out."""
+import json, numpy as np, mujoco as mj, osfp
+import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+x = osfp.mjcf(-62).replace("<worldbody>", '<statistic extent="0.1" center="0 0 0"/><visual><map znear="0.02"/><global offwidth="1500" offheight="1300"/><quality shadowsize="8192"/><headlight ambient="0.42 0.42 0.42" diffuse="0.35 0.35 0.35" specular="0.1 0.1 0.1"/></visual>\n  <worldbody><light pos="-0.25 -0.25 0.4" dir="0.5 0.5 -0.8" diffuse="0.55 0.55 0.55" castshadow="true"/><geom type="box" size="3 3 0.001" pos="0 0 -0.0022" rgba="0.96 0.96 0.95 1" contype="0" conaffinity="0"/>', 1)
+x = x.replace('<geom name="cage_top"', '<geom rgba="0.8 0.82 0.84 0.22" name="cage_top"')
+m = mj.MjModel.from_xml_string(x); d = mj.MjData(m); mj.mj_forward(m, d); c = mj.MjvCamera(); c.lookat[:] = [-0.086, 0, 0.002]; c.distance = 0.215; c.azimuth = 38; c.elevation = -38; o = mj.MjvOption(); o.sitegroup[:] = 0
+with mj.Renderer(m, 1300, 1500) as r: r.update_scene(d, c, o); im = r.render()
+q = json.load(open("curves.json")); plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 12}); f, a = plt.subplots(1, 2, figsize=(13, 5.6), gridspec_kw=dict(width_ratios=[1.0, 1.0]), facecolor="white"); a[0].imshow(im); a[0].axis("off"); b = a[1]
+P, O = np.array(q["push"]), np.array(q["out"]); b.plot(-P[:, 0], P[:, 1], color="#1f6fd1", lw=2, label="Pushing in"); b.plot(-O[:, 0], -O[:, 1], color="#e06a1a", lw=2, label="Pulling out by the tab")
+b.axhline(40, color="#1f6fd1", lw=1, ls=(0, (4, 3))); b.axhline(30, color="#e06a1a", lw=1, ls=(0, (4, 3))); b.text(0, 40.7, "limit going in, 40 N", ha="right", color="#1f6fd1", fontsize=10); b.text(0, 30.7, "limit coming out, 30 N", ha="right", color="#e06a1a", fontsize=10)
+b.set_xlim(8, -0.4); b.set_ylim(-2, 50); b.set_xlabel("Millimetres left to go"); b.set_ylabel("Force, N"); b.spines[["top", "right"]].set_visible(False); b.grid(axis="y", color="#e9ebee"); b.legend(frameon=False, loc="upper left"); b.set_title("Force in the last 8 mm, against the OSFP limits", loc="left", fontsize=13.5, fontweight="bold")
+f.text(0.995, 0.012, "Simulated in MuJoCo. Limits: OSFP Module Specification Rev 5.0, table 9-1. No real module was measured.", ha="right", fontsize=9, color="#5b626a"); f.tight_layout(rect=(0, .03, 1, 1)); f.savefig("osfp.png", dpi=120)

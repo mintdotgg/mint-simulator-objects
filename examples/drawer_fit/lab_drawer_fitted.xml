@@ -1,0 +1,28 @@
+<mujoco model="lab_drawer">
+  <compiler angle="radian"/>
+  <option timestep="0.001" integrator="implicitfast"/>
+  <default><default class="cabinet"><geom contype="1" conaffinity="1" friction="0.5 0.005 0.0001"/></default><default class="drawer"><geom contype="1" conaffinity="1" friction="0.5 0.005 0.0001"/></default></default>
+  <worldbody>
+    <body name="cabinet">
+      <geom name="side_l" type="box" size="0.25 0.009 0.108" pos="-0.25 0.234 0.09" rgba="0.86 0.87 0.88 1" class="cabinet"/>
+      <geom name="side_r" type="box" size="0.25 0.009 0.108" pos="-0.25 -0.234 0.09" rgba="0.86 0.87 0.88 1" class="cabinet"/>
+      <geom name="bottom" type="box" size="0.25 0.225 0.009" pos="-0.25 0 -0.009" rgba="0.86 0.87 0.88 1" class="cabinet"/>
+      <geom name="top" type="box" size="0.25 0.225 0.009" pos="-0.25 0 0.189" rgba="0.86 0.87 0.88 1" class="cabinet"/>
+      <geom name="back" type="box" size="0.009 0.243 0.108" pos="-0.509 0 0.09" rgba="0.86 0.87 0.88 1" class="cabinet"/>
+      <body name="drawer">
+        <inertial pos="-0.188276 0 0.0613009" mass="9.66282" diaginertia="0.242047 0.347461 0.536894"/>
+        <joint name="slide" type="slide" axis="1 0 0" limited="true" range="0 0.370102" frictionloss="3.14683" damping="6.2833" solreflimit="0.004 1" solreffriction="0.004 1"/>
+        <site name="grip" pos="0.056 0 0.09" size="0.004" rgba="1 0 0 0"/>
+      <geom name="front" type="box" size="0.01 0.241 0.106" pos="0.0115 0 0.09" rgba="0.20 0.33 0.45 1" class="drawer"/>
+      <geom name="floor" type="box" size="0.24 0.21 0.00625" pos="-0.24 0 0.01825" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="wall_l" type="box" size="0.24 0.00625 0.07" pos="-0.24 0.20375 0.082" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="wall_r" type="box" size="0.24 0.00625 0.07" pos="-0.24 -0.20375 0.082" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="wall_back" type="box" size="0.00625 0.1975 0.07" pos="-0.47375 0 0.082" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="post_l" type="box" size="0.016 0.005 0.005" pos="0.037 0.064 0.09" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="post_r" type="box" size="0.016 0.005 0.005" pos="0.037 -0.064 0.09" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      <geom name="handle" type="box" size="0.006 0.069 0.006" pos="0.056 0 0.09" rgba="0.72 0.73 0.75 1" class="drawer"/>
+      </body>
+    </body>
+  </worldbody>
+  <contact><exclude body1="cabinet" body2="drawer"/></contact>
+</mujoco>

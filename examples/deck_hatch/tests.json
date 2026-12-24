@@ -1,0 +1,114 @@
+{
+ "mujoco": "4.2.0",
+ "results": [
+  {
+   "test": "at rest the lid is shut",
+   "value": -0.016,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "test": "dogs in, 600 N at the grip: stays shut",
+   "value": 0.046,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "test": "the wheel turns 120 degrees and pulls the dogs in",
+   "value": 119.851,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "measured": "torque to turn the wheel",
+   "value": 3.65,
+   "unit": "N m"
+  },
+  {
+   "test": "unlocked, the lid does not rise by itself",
+   "value": -0.016,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "test": "the lid opens",
+   "value": 97.732,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "measured": "largest grip force while opening in 4 s",
+   "value": 98.4,
+   "unit": "N"
+  },
+  {
+   "test": "let go, it stays open",
+   "value": 100.275,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "test": "it closes and the wheel locks it again",
+   "value": 0.149,
+   "unit": "deg on the wheel",
+   "ok": true
+  },
+  {
+   "test": "locked again: 600 N does not open it",
+   "value": 0.046,
+   "unit": "deg",
+   "ok": true
+  },
+  {
+   "measured": "upward force at the grip at standstill, without friction, by lid angle",
+   "value": [
+    [
+     0,
+     72.1
+    ],
+    [
+     10,
+     83.9
+    ],
+    [
+     20,
+     89.2
+    ],
+    [
+     30,
+     88.3
+    ],
+    [
+     40,
+     81.7
+    ],
+    [
+     50,
+     70.1
+    ],
+    [
+     60,
+     54.4
+    ],
+    [
+     70,
+     35.5
+    ],
+    [
+     80,
+     14.4
+    ],
+    [
+     90,
+     -7.6
+    ]
+   ],
+   "unit": "deg, N"
+  },
+  {
+   "measured": "the same with a broken counterbalance (spring=0)",
+   "value": 246.2,
+   "unit": "N"
+  }
+ ]
+}

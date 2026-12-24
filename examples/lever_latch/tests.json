@@ -1,0 +1,58 @@
+{
+ "mujoco": "4.2.0",
+ "results": [
+  {
+   "measured": "original file, 5 N, lever untouched",
+   "degrees": 54.61
+  },
+  {
+   "measured": "original file, -5 N, lever untouched",
+   "degrees": 1.25
+  },
+  {
+   "test": "with latch, 5 N, lever untouched: stays shut",
+   "degrees": 0.03,
+   "ok": true
+  },
+  {
+   "test": "with latch, -5 N, lever untouched: stays shut",
+   "degrees": 0.03,
+   "ok": true
+  },
+  {
+   "test": "with latch, 60 N, lever untouched: stays shut",
+   "degrees": 0.04,
+   "ok": true
+  },
+  {
+   "test": "with latch, -60 N, lever untouched: stays shut",
+   "degrees": 0.04,
+   "ok": true
+  },
+  {
+   "test": "with latch, 200 N, lever untouched: stays shut",
+   "degrees": 0.06,
+   "ok": true
+  },
+  {
+   "test": "with latch, -200 N, lever untouched: stays shut",
+   "degrees": 0.06,
+   "ok": true
+  },
+  {
+   "test": "with latch, 5 N, lever held at 45 degrees: opens",
+   "degrees": 54.14,
+   "ok": true
+  },
+  {
+   "test": "with latch, 5 N, lever held at -45 degrees: opens",
+   "degrees": 54.14,
+   "ok": true
+  },
+  {
+   "test": "with latch, 60 N, lever only at 20 degrees: stays shut",
+   "degrees": 0.04,
+   "ok": true
+  }
+ ]
+}

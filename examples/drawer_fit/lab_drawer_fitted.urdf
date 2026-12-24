@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot name="lab_drawer">
+  <link name="cabinet">
+    <visual><origin xyz="-0.25 0.234 0.09"/><geometry><box size="0.5 0.018 0.216"/></geometry><material name="side_l_colour"><color rgba="0.86 0.87 0.88 1"/></material></visual>
+    <collision><origin xyz="-0.25 0.234 0.09"/><geometry><box size="0.5 0.018 0.216"/></geometry></collision>
+    <visual><origin xyz="-0.25 -0.234 0.09"/><geometry><box size="0.5 0.018 0.216"/></geometry><material name="side_r_colour"><color rgba="0.86 0.87 0.88 1"/></material></visual>
+    <collision><origin xyz="-0.25 -0.234 0.09"/><geometry><box size="0.5 0.018 0.216"/></geometry></collision>
+    <visual><origin xyz="-0.25 0 -0.009"/><geometry><box size="0.5 0.45 0.018"/></geometry><material name="bottom_colour"><color rgba="0.86 0.87 0.88 1"/></material></visual>
+    <collision><origin xyz="-0.25 0 -0.009"/><geometry><box size="0.5 0.45 0.018"/></geometry></collision>
+    <visual><origin xyz="-0.25 0 0.189"/><geometry><box size="0.5 0.45 0.018"/></geometry><material name="top_colour"><color rgba="0.86 0.87 0.88 1"/></material></visual>
+    <collision><origin xyz="-0.25 0 0.189"/><geometry><box size="0.5 0.45 0.018"/></geometry></collision>
+    <visual><origin xyz="-0.509 0 0.09"/><geometry><box size="0.018 0.486 0.216"/></geometry><material name="back_colour"><color rgba="0.86 0.87 0.88 1"/></material></visual>
+    <collision><origin xyz="-0.509 0 0.09"/><geometry><box size="0.018 0.486 0.216"/></geometry></collision>
+  </link>
+  <link name="drawer">
+    <inertial><origin xyz="-0.188276 0 0.0613009"/><mass value="9.66282"/><inertia ixx="0.242047" iyy="0.347461" izz="0.536894" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0.0115 0 0.09"/><geometry><box size="0.02 0.482 0.212"/></geometry><material name="front_colour"><color rgba="0.20 0.33 0.45 1"/></material></visual>
+    <collision><origin xyz="0.0115 0 0.09"/><geometry><box size="0.02 0.482 0.212"/></geometry></collision>
+    <visual><origin xyz="-0.24 0 0.01825"/><geometry><box size="0.48 0.42 0.0125"/></geometry><material name="floor_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="-0.24 0 0.01825"/><geometry><box size="0.48 0.42 0.0125"/></geometry></collision>
+    <visual><origin xyz="-0.24 0.20375 0.082"/><geometry><box size="0.48 0.0125 0.14"/></geometry><material name="wall_l_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="-0.24 0.20375 0.082"/><geometry><box size="0.48 0.0125 0.14"/></geometry></collision>
+    <visual><origin xyz="-0.24 -0.20375 0.082"/><geometry><box size="0.48 0.0125 0.14"/></geometry><material name="wall_r_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="-0.24 -0.20375 0.082"/><geometry><box size="0.48 0.0125 0.14"/></geometry></collision>
+    <visual><origin xyz="-0.47375 0 0.082"/><geometry><box size="0.0125 0.395 0.14"/></geometry><material name="wall_back_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="-0.47375 0 0.082"/><geometry><box size="0.0125 0.395 0.14"/></geometry></collision>
+    <visual><origin xyz="0.037 0.064 0.09"/><geometry><box size="0.032 0.01 0.01"/></geometry><material name="post_l_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="0.037 0.064 0.09"/><geometry><box size="0.032 0.01 0.01"/></geometry></collision>
+    <visual><origin xyz="0.037 -0.064 0.09"/><geometry><box size="0.032 0.01 0.01"/></geometry><material name="post_r_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="0.037 -0.064 0.09"/><geometry><box size="0.032 0.01 0.01"/></geometry></collision>
+    <visual><origin xyz="0.056 0 0.09"/><geometry><box size="0.012 0.138 0.012"/></geometry><material name="handle_colour"><color rgba="0.72 0.73 0.75 1"/></material></visual>
+    <collision><origin xyz="0.056 0 0.09"/><geometry><box size="0.012 0.138 0.012"/></geometry></collision>
+  </link>
+  <joint name="slide" type="prismatic"><parent link="cabinet"/><child link="drawer"/><axis xyz="1 0 0"/><limit lower="0" upper="0.370102" effort="200" velocity="2"/><dynamics friction="3.14683" damping="6.2833"/></joint>
+</robot>

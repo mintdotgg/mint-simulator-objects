@@ -1,0 +1,50 @@
+<mujoco model="deck_hatch">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <default><geom friction="0.5 0.005 0.0001" solref="0.004 1"/></default>
+  <asset><material name="coaming" rgba="0.55 0.60 0.63 1"/><material name="deck" rgba="0.33 0.38 0.41 1"/><material name="lid" rgba="0.80 0.82 0.82 1"/><material name="steel" rgba="0.30 0.32 0.34 1"/><material name="wheel" rgba="0.78 0.16 0.12 1"/></asset>
+  <worldbody>
+    <body name="coaming" pos="0 0 0.168">
+      <geom name="wall_front" type="box" size="0.308 0.004 0.08" pos="0 -0.304 -0.08" material="coaming"/>
+      <geom name="wall_back" type="box" size="0.308 0.004 0.08" pos="0 0.304 -0.08" material="coaming"/>
+      <geom name="wall_l" type="box" size="0.004 0.3 0.08" pos="-0.304 0 -0.08" material="coaming"/>
+      <geom name="wall_r" type="box" size="0.004 0.3 0.08" pos="0.304 0 -0.08" material="coaming"/>
+      <geom name="deck_front" type="box" size="0.55 0.12 0.004" pos="0 -0.428 -0.164" material="deck"/>
+      <geom name="deck_back" type="box" size="0.55 0.12 0.004" pos="0 0.428 -0.164" material="deck"/>
+      <geom name="deck_l" type="box" size="0.121 0.308 0.004" pos="-0.429 0 -0.164" material="deck"/>
+      <geom name="deck_r" type="box" size="0.121 0.308 0.004" pos="0.429 0 -0.164" material="deck"/>
+      <geom name="striker_front" type="box" size="0.04 0.01 0.005" pos="0 -0.29 -0.0335" material="steel"/>
+      <geom name="striker_l" type="box" size="0.01 0.04 0.005" pos="-0.29 0 -0.0335" material="steel"/>
+      <geom name="striker_r" type="box" size="0.01 0.04 0.005" pos="0.29 0 -0.0335" material="steel"/>
+      <body name="lid" pos="0 0.36 0">
+        <inertial mass="36" pos="0 -0.36 0.006" diaginertia="1.4292 1.4292 2.8584"/>
+        <joint name="hinge" type="hinge" axis="-1 0 0" range="0 1.75" frictionloss="2" damping="4" stiffness="60" springref="1.6"/>
+        <site name="grip" pos="0 -0.655 0.062" size="0.004" rgba="0 0 0 0"/>
+        <geom name="lid_plate" type="box" size="0.345 0.345 0.006" pos="0 -0.36 0.006" material="lid"/>
+        <geom name="grip_l" type="box" size="0.007 0.007 0.022" pos="-0.075 -0.655 0.034" material="steel"/>
+        <geom name="grip_r" type="box" size="0.007 0.007 0.022" pos="0.075 -0.655 0.034" material="steel"/>
+        <geom name="grip" type="capsule" size="0.009" fromto="-0.075 -0.655 0.062 0.075 -0.655 0.062" material="steel"/>
+        <geom name="knuckle_-1" type="box" size="0.03 0.018 0.01" pos="-0.2 -0.012 0.01" material="steel"/>
+        <geom name="knuckle_1" type="box" size="0.03 0.018 0.01" pos="0.2 -0.012 0.01" material="steel"/>
+        <geom name="guide_0_-0.215" type="box" size="0.018 0.018 0.0265" pos="0 -0.575 -0.0265" material="lid" contype="0" conaffinity="0"/>
+        <geom name="guide_-0.215_0" type="box" size="0.018 0.018 0.0265" pos="-0.215 -0.36 -0.0265" material="lid" contype="0" conaffinity="0"/>
+        <geom name="guide_0.215_0" type="box" size="0.018 0.018 0.0265" pos="0.215 -0.36 -0.0265" material="lid" contype="0" conaffinity="0"/>
+        <body name="wheel" pos="0 -0.36 0.012"><inertial mass="2.4" pos="0 0 0.07" diaginertia="0.018 0.018 0.034"/>
+          <joint name="wheel" type="hinge" axis="0 0 1" range="0 2.0944" frictionloss="3" damping="0.4" armature="0.02"/>
+          <geom name="rim_0" type="capsule" size="0.011" fromto="0.15 0 0.085 0.142658 0.0463525 0.085" material="wheel"/><geom name="rim_1" type="capsule" size="0.011" fromto="0.142658 0.0463525 0.085 0.121353 0.0881678 0.085" material="wheel"/><geom name="rim_2" type="capsule" size="0.011" fromto="0.121353 0.0881678 0.085 0.0881678 0.121353 0.085" material="wheel"/><geom name="rim_3" type="capsule" size="0.011" fromto="0.0881678 0.121353 0.085 0.0463525 0.142658 0.085" material="wheel"/><geom name="rim_4" type="capsule" size="0.011" fromto="0.0463525 0.142658 0.085 9.18485e-18 0.15 0.085" material="wheel"/><geom name="rim_5" type="capsule" size="0.011" fromto="9.18485e-18 0.15 0.085 -0.0463525 0.142658 0.085" material="wheel"/><geom name="rim_6" type="capsule" size="0.011" fromto="-0.0463525 0.142658 0.085 -0.0881678 0.121353 0.085" material="wheel"/><geom name="rim_7" type="capsule" size="0.011" fromto="-0.0881678 0.121353 0.085 -0.121353 0.0881678 0.085" material="wheel"/><geom name="rim_8" type="capsule" size="0.011" fromto="-0.121353 0.0881678 0.085 -0.142658 0.0463525 0.085" material="wheel"/><geom name="rim_9" type="capsule" size="0.011" fromto="-0.142658 0.0463525 0.085 -0.15 1.83697e-17 0.085" material="wheel"/><geom name="rim_10" type="capsule" size="0.011" fromto="-0.15 1.83697e-17 0.085 -0.142658 -0.0463525 0.085" material="wheel"/><geom name="rim_11" type="capsule" size="0.011" fromto="-0.142658 -0.0463525 0.085 -0.121353 -0.0881678 0.085" material="wheel"/><geom name="rim_12" type="capsule" size="0.011" fromto="-0.121353 -0.0881678 0.085 -0.0881678 -0.121353 0.085" material="wheel"/><geom name="rim_13" type="capsule" size="0.011" fromto="-0.0881678 -0.121353 0.085 -0.0463525 -0.142658 0.085" material="wheel"/><geom name="rim_14" type="capsule" size="0.011" fromto="-0.0463525 -0.142658 0.085 -2.75546e-17 -0.15 0.085" material="wheel"/><geom name="rim_15" type="capsule" size="0.011" fromto="-2.75546e-17 -0.15 0.085 0.0463525 -0.142658 0.085" material="wheel"/><geom name="rim_16" type="capsule" size="0.011" fromto="0.0463525 -0.142658 0.085 0.0881678 -0.121353 0.085" material="wheel"/><geom name="rim_17" type="capsule" size="0.011" fromto="0.0881678 -0.121353 0.085 0.121353 -0.0881678 0.085" material="wheel"/><geom name="rim_18" type="capsule" size="0.011" fromto="0.121353 -0.0881678 0.085 0.142658 -0.0463525 0.085" material="wheel"/><geom name="rim_19" type="capsule" size="0.011" fromto="0.142658 -0.0463525 0.085 0.15 -3.67394e-17 0.085" material="wheel"/><geom name="spoke_0" type="capsule" size="0.008" fromto="0 0 0.073 0.15 0 0.085" material="wheel"/><geom name="spoke_1" type="capsule" size="0.008" fromto="0 0 0.073 -0.075 0.129904 0.085" material="wheel"/><geom name="spoke_2" type="capsule" size="0.008" fromto="0 0 0.073 -0.075 -0.129904 0.085" material="wheel"/><geom name="stem" type="cylinder" size="0.016" fromto="0 0 0.002 0 0 0.081" material="steel"/></body>
+        <body name="dog_front" pos="0 -0.36 -0.045"><inertial mass="0.6" pos="0 -0.237 0" diaginertia="0.0006 0.0006 0.0006"/>
+          <joint name="dog_front" type="slide" axis="0 1 0" range="-0.001 0.028" damping="20" armature="0.05"/><geom name="dog_front" type="box" size="0.012 0.055 0.006" pos="0 -0.237 0" material="steel"/></body>
+        <body name="dog_l" pos="0 -0.36 -0.045"><inertial mass="0.6" pos="-0.237 0 0" diaginertia="0.0006 0.0006 0.0006"/>
+          <joint name="dog_l" type="slide" axis="1 0 0" range="-0.001 0.028" damping="20" armature="0.05"/><geom name="dog_l" type="box" size="0.055 0.012 0.006" pos="-0.237 0 0" material="steel"/></body>
+        <body name="dog_r" pos="0 -0.36 -0.045"><inertial mass="0.6" pos="0.237 0 0" diaginertia="0.0006 0.0006 0.0006"/>
+          <joint name="dog_r" type="slide" axis="-1 0 0" range="-0.001 0.028" damping="20" armature="0.05"/><geom name="dog_r" type="box" size="0.055 0.012 0.006" pos="0.237 0 0" material="steel"/></body>
+      </body>
+    </body>
+  </worldbody>
+  <contact><exclude body1="coaming" body2="lid"/><exclude body1="dog_front" body2="dog_l"/><exclude body1="dog_front" body2="dog_r"/><exclude body1="dog_l" body2="dog_r"/></contact>
+  <equality>
+    <joint name="dog_front_follows_wheel" joint1="dog_front" joint2="wheel" polycoef="0 0.0124141 0 0 0" solref="0.004 1"/>
+    <joint name="dog_l_follows_wheel" joint1="dog_l" joint2="wheel" polycoef="0 0.0124141 0 0 0" solref="0.004 1"/>
+    <joint name="dog_r_follows_wheel" joint1="dog_r" joint2="wheel" polycoef="0 0.0124141 0 0 0" solref="0.004 1"/>
+  </equality>
+</mujoco>
