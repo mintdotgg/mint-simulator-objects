@@ -1,0 +1,1238 @@
+{
+ "mujoco": "4.2.0",
+ "seeds": 5,
+ "passed": 68,
+ "checks": 68,
+ "results": [
+  {
+   "test": "tilted by 20 degrees, everything in and each part when its turn comes: largest lift off the seat",
+   "worst": 0.007,
+   "all_seeds": [
+    0.001,
+    0.005,
+    0.001,
+    0.002,
+    0.007
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "tilted by 20 degrees: largest slide, all of it play in the guides",
+   "worst": 2.0,
+   "all_seeds": [
+    0.6,
+    2.0,
+    0.6,
+    1.9,
+    0.885
+   ],
+   "unit": "mm",
+   "need": "< the part's clearance + 0.2",
+   "ok": true
+  },
+  {
+   "test": "shroud pushed sideways with 40 N: moves",
+   "worst": 1.0,
+   "all_seeds": [
+    0.6,
+    0.801,
+    0.6,
+    0.801,
+    1.0
+   ],
+   "unit": "mm",
+   "need": "< 1.1, its play is 0.6 x 0.8",
+   "ok": true
+  },
+  {
+   "test": "bar pulled up with 80 N, not released: rises",
+   "worst": 0.474,
+   "all_seeds": [
+    0.474,
+    0.474,
+    0.474,
+    0.474,
+    0.474
+   ],
+   "unit": "mm",
+   "need": "< 1.2, latches have 0.5 of play",
+   "ok": true
+  },
+  {
+   "test": "riser pulled up with 20 N at its front grip: its connector rises",
+   "worst": 0.297,
+   "all_seeds": [
+    0.279,
+    0.297,
+    0.279,
+    0.263,
+    0.277
+   ],
+   "unit": "mm",
+   "need": "< 1.0, it lets go after 3.5",
+   "ok": true
+  },
+  {
+   "test": "fan pulled up with 60 N, not released: rises",
+   "worst": 1.801,
+   "all_seeds": [
+    1.786,
+    1.771,
+    1.756,
+    1.772,
+    1.801
+   ],
+   "unit": "mm",
+   "need": "< 2.5, latch has 0.5 of play, the fan tips in its bay",
+   "ok": true
+  },
+  {
+   "test": "cage pulled up with 150 N, not released: rises",
+   "worst": 0.821,
+   "all_seeds": [
+    0.765,
+    0.801,
+    0.821,
+    0.808,
+    0.76
+   ],
+   "unit": "mm",
+   "need": "< 1.5, hooks have 0.5 of play",
+   "ok": true
+  },
+  {
+   "test": "shroud, the same pull held for 2 s more: creeps",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "bar, the same pull held for 2 s more: creeps",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "riser, the same pull held for 2 s more: creeps",
+   "worst": 0.013,
+   "all_seeds": [
+    0.011,
+    0.012,
+    0.012,
+    0.013,
+    0.011
+   ],
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "fan, the same pull held for 2 s more: creeps",
+   "worst": 0.006,
+   "all_seeds": [
+    0.003,
+    0.005,
+    0.004,
+    0.006,
+    0.002
+   ],
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "cage, the same pull held for 2 s more: creeps",
+   "worst": 0.004,
+   "all_seeds": [
+    0.003,
+    0.004,
+    0.003,
+    0.004,
+    0.003
+   ],
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "shroud comes out (lifted at its grip): largest force, weight included",
+   "worst": 5.742,
+   "all_seeds": [
+    5.742,
+    5.742,
+    5.742,
+    5.742,
+    5.742
+   ],
+   "unit": "N",
+   "need": "4 to 8, and out",
+   "ok": true
+  },
+  {
+   "test": "shroud comes out: the parts whose turn is later move",
+   "worst": 0.001,
+   "all_seeds": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "bar comes out (knob turned, front latch pinched with 10 N): largest force, weight included",
+   "worst": 4.586,
+   "all_seeds": [
+    4.37,
+    4.32,
+    4.334,
+    4.042,
+    4.586
+   ],
+   "unit": "N",
+   "need": "3 to 8, and out",
+   "ok": true
+  },
+  {
+   "test": "bar comes out: the parts whose turn is later move",
+   "worst": 0.001,
+   "all_seeds": [
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "torque that turns the knob",
+   "worst": 0.1,
+   "all_seeds": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "unit": "N m",
+   "need": "0.05 to 0.2",
+   "ok": true
+  },
+  {
+   "test": "riser comes out (lifted at its front grip): largest force, weight included",
+   "worst": 30.675,
+   "all_seeds": [
+    30.675,
+    30.538,
+    30.21,
+    30.657,
+    30.617
+   ],
+   "unit": "N",
+   "need": "25 to 35, and out",
+   "ok": true
+  },
+  {
+   "test": "riser comes out: the parts whose turn is later move",
+   "worst": 0.001,
+   "all_seeds": [
+    0.001,
+    0.001,
+    0.001,
+    0.0,
+    0.001
+   ],
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "fan comes out (latch pinched with 10 N): largest force, weight included",
+   "worst": 14.946,
+   "all_seeds": [
+    14.669,
+    14.669,
+    14.946,
+    14.67,
+    14.669
+   ],
+   "unit": "N",
+   "need": "11 to 16, and out",
+   "ok": true
+  },
+  {
+   "test": "fan comes out: the parts whose turn is later move",
+   "worst": 0.001,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "cage comes out (both levers up): largest force, weight included",
+   "worst": 14.831,
+   "all_seeds": [
+    14.83,
+    14.831,
+    14.83,
+    14.83,
+    14.83
+   ],
+   "unit": "N",
+   "need": "11 to 18, and out",
+   "ok": true
+  },
+  {
+   "test": "cage comes out: the parts whose turn is later move",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "force at the tip that opens a cage lever",
+   "worst": 4.151,
+   "all_seeds": [
+    4.151,
+    4.151,
+    4.151,
+    4.151,
+    4.151
+   ],
+   "unit": "N",
+   "need": "3 to 6",
+   "ok": true
+  },
+  {
+   "test": "fan latch pinched with 5 N only, pulled up with 60 N: rises",
+   "worst": 1.746,
+   "all_seeds": [
+    1.736,
+    1.729,
+    1.741,
+    1.746,
+    1.738
+   ],
+   "unit": "mm",
+   "need": "< 2.5",
+   "ok": true
+  },
+  {
+   "test": "bar latch pinched with 5 N only, pulled up with 80 N: rises",
+   "worst": 10.293,
+   "all_seeds": [
+    10.274,
+    10.254,
+    10.235,
+    10.213,
+    10.293
+   ],
+   "unit": "mm",
+   "need": "< 13, held at its front end",
+   "ok": true
+  },
+  {
+   "test": "fan pulled with 60 N first, latch pinched with 10 N after: still locked by friction, rises",
+   "worst": 1.822,
+   "all_seeds": [
+    1.784,
+    1.783,
+    1.8,
+    1.822,
+    1.767
+   ],
+   "unit": "mm",
+   "need": "< 2.5",
+   "ok": true
+  },
+  {
+   "test": "cage levers only 25 degrees up, 150 N: rises",
+   "worst": 0.502,
+   "all_seeds": [
+    0.502,
+    0.501,
+    0.502,
+    0.501,
+    0.502
+   ],
+   "unit": "mm",
+   "need": "< 1.8",
+   "ok": true
+  },
+  {
+   "test": "only one cage lever up, 75 N: the middle rises, the other end is held",
+   "worst": 16.822,
+   "all_seeds": [
+    16.079,
+    15.764,
+    16.74,
+    16.355,
+    16.822
+   ],
+   "unit": "mm",
+   "need": "< 30 of 75",
+   "ok": true
+  },
+  {
+   "test": "fan put back but stopped 4 mm short: it is not latched, 30 N takes it out, rises",
+   "worst": 40.454,
+   "all_seeds": [
+    40.888,
+    40.572,
+    40.47,
+    40.454,
+    40.783
+   ],
+   "unit": "mm",
+   "need": "> 20",
+   "ok": true
+  },
+  {
+   "test": "bar laid in, front end not pressed until it clicks: 40 N takes it out, rises",
+   "worst": 40.227,
+   "all_seeds": [
+    40.332,
+    40.426,
+    40.703,
+    40.227,
+    40.658
+   ],
+   "unit": "mm",
+   "need": "> 20",
+   "ok": true
+  },
+  {
+   "test": "riser pulled with 60 N, shroud and bar still in: rises",
+   "worst": 1.183,
+   "all_seeds": [
+    1.18,
+    1.182,
+    1.181,
+    1.182,
+    1.183
+   ],
+   "unit": "mm",
+   "need": "< 2.0",
+   "ok": true
+  },
+  {
+   "test": "riser pulled with 60 N, shroud out, bar still in: rises",
+   "worst": 1.183,
+   "all_seeds": [
+    1.18,
+    1.182,
+    1.181,
+    1.182,
+    1.183
+   ],
+   "unit": "mm",
+   "need": "< 2.0",
+   "ok": true
+  },
+  {
+   "test": "cage pulled with 150 N, levers closed, everything in: rises",
+   "worst": 0.802,
+   "all_seeds": [
+    0.765,
+    0.787,
+    0.796,
+    0.802,
+    0.774
+   ],
+   "unit": "mm",
+   "need": "< 1.5",
+   "ok": true
+  },
+  {
+   "test": "fan released and lifted 15 mm, shroud still in: it pushes the shroud up by",
+   "worst": 3.082,
+   "all_seeds": [
+    3.1,
+    3.113,
+    3.098,
+    3.082,
+    3.1
+   ],
+   "unit": "mm",
+   "need": "> 2: a part moved before its turn",
+   "ok": true
+  },
+  {
+   "test": "bar pulled with 80 N, knob turned, front latch forgotten: its front end rises",
+   "worst": 1.315,
+   "all_seeds": [
+    1.315,
+    1.314,
+    1.311,
+    1.306,
+    1.315
+   ],
+   "unit": "mm",
+   "need": "< 2.0",
+   "ok": true
+  },
+  {
+   "test": "bar pulled with 80 N, front latch pinched, knob forgotten: rises",
+   "worst": 0.474,
+   "all_seeds": [
+    0.474,
+    0.474,
+    0.474,
+    0.474,
+    0.474
+   ],
+   "unit": "mm",
+   "need": "< 1.5",
+   "ok": true
+  },
+  {
+   "test": "fan lifted without its latch, cage levers up (as in the clip): the cage comes along, rises",
+   "worst": 41.017,
+   "all_seeds": [
+    41.028,
+    41.023,
+    41.017,
+    41.017,
+    41.034
+   ],
+   "unit": "mm",
+   "need": "> 20: a part moved before its turn",
+   "ok": true
+  },
+  {
+   "test": "a finger from above meets the bar's front latch only when the shroud is out",
+   "worst": 1.0,
+   "all_seeds": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "unit": "yes = 1",
+   "need": "1",
+   "ok": true
+  },
+  {
+   "test": "shroud put back from 1 mm off and 1 degree turned: left above its seat",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "shroud put back, then pulled with its stated 20 N: from its seat",
+   "worst": 0.921,
+   "all_seeds": [
+    0.818,
+    0.665,
+    0.86,
+    0.921,
+    0.602
+   ],
+   "unit": "mm",
+   "need": "< 2.6",
+   "ok": true
+  },
+  {
+   "test": "bar put back from 1 mm off and 1 degree turned: left above its seat",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "bar put back, then pulled with its stated 40 N: from its seat",
+   "worst": 0.784,
+   "all_seeds": [
+    0.78,
+    0.534,
+    0.784,
+    0.736,
+    0.779
+   ],
+   "unit": "mm",
+   "need": "< 2.6",
+   "ok": true
+  },
+  {
+   "test": "riser put back from 1 mm off and 1 degree turned: left above its seat",
+   "worst": 0.014,
+   "all_seeds": [
+    0.013,
+    0.012,
+    0.003,
+    0.011,
+    0.014
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "riser put back, then pulled with its stated 10 N: from its seat",
+   "worst": 0.93,
+   "all_seeds": [
+    0.561,
+    0.93,
+    0.476,
+    0.614,
+    0.896
+   ],
+   "unit": "mm",
+   "need": "< 2.6",
+   "ok": true
+  },
+  {
+   "test": "fan put back from 1 mm off and 1 degree turned: left above its seat",
+   "worst": 0.002,
+   "all_seeds": [
+    0.002,
+    0.002,
+    0.0,
+    0.002,
+    0.002
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "fan put back, then pulled with its stated 30 N: from its seat",
+   "worst": 2.184,
+   "all_seeds": [
+    2.041,
+    1.536,
+    2.049,
+    1.993,
+    2.184
+   ],
+   "unit": "mm",
+   "need": "< 2.6",
+   "ok": true
+  },
+  {
+   "test": "cage put back from 1 mm off and 1 degree turned: left above its seat",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 0.1",
+   "ok": true
+  },
+  {
+   "test": "cage put back, then pulled with its stated 75 N: from its seat",
+   "worst": 1.419,
+   "all_seeds": [
+    1.419,
+    0.833,
+    1.267,
+    1.343,
+    0.817
+   ],
+   "unit": "mm",
+   "need": "< 2.6",
+   "ok": true
+  },
+  {
+   "test": "riser lifted by a hand that is 4.4 mm off to one side: comes out at",
+   "worst": 34.452,
+   "all_seeds": [
+    30.64,
+    32.995,
+    34.452,
+    30.506,
+    29.078
+   ],
+   "unit": "N",
+   "need": "< 45, and out",
+   "ok": true
+  },
+  {
+   "test": "fan lifted by a hand that is 4.4 mm off to one side: comes out at",
+   "worst": 16.495,
+   "all_seeds": [
+    15.679,
+    15.806,
+    15.375,
+    16.396,
+    16.495
+   ],
+   "unit": "N",
+   "need": "< 30, and out",
+   "ok": true
+  },
+  {
+   "test": "cage lifted by a hand that is 4.4 mm off to one side: comes out at",
+   "worst": 16.097,
+   "all_seeds": [
+    15.239,
+    14.823,
+    14.846,
+    15.346,
+    16.097
+   ],
+   "unit": "N",
+   "need": "< 30, and out",
+   "ok": true
+  },
+  {
+   "test": "riser pushed sideways with 10 N at its top edge: tilts",
+   "worst": 1.139,
+   "all_seeds": [
+    0.031,
+    1.139,
+    0.039,
+    1.139,
+    0.028
+   ],
+   "unit": "degrees",
+   "need": "< 3",
+   "ok": true
+  },
+  {
+   "test": "two rubber fingers over the latch and the recess squeeze the fan with 15 N and lift 70 mm: it rises",
+   "worst": 67.453,
+   "all_seeds": [
+    67.627,
+    67.453,
+    67.642,
+    67.652,
+    67.49
+   ],
+   "unit": "mm",
+   "need": "> 55, one motion opens the latch and lifts",
+   "ok": true
+  },
+  {
+   "test": "two rubber fingers over the latch and the recess squeeze the fan with 6 N and lift 70 mm: it rises",
+   "worst": 1.056,
+   "all_seeds": [
+    1.011,
+    0.939,
+    0.993,
+    0.983,
+    1.056
+   ],
+   "unit": "mm",
+   "need": "< 10, the latch stays shut",
+   "ok": true
+  },
+  {
+   "test": "two rubber fingers on the board squeeze the riser with 25 N and lift 70 mm: it rises",
+   "worst": 63.254,
+   "all_seeds": [
+    63.254,
+    64.136,
+    64.19,
+    64.237,
+    63.427
+   ],
+   "unit": "mm",
+   "need": "> 55",
+   "ok": true
+  },
+  {
+   "test": "two rubber fingers on the board squeeze the riser with 12 N and lift 70 mm: it rises",
+   "worst": 2.076,
+   "all_seeds": [
+    1.908,
+    1.947,
+    1.899,
+    2.001,
+    2.076
+   ],
+   "unit": "mm",
+   "need": "< 10, the fingers slip",
+   "ok": true
+  },
+  {
+   "test": "the whole job in order, by the rule in the post: stages done",
+   "worst": 5.0,
+   "all_seeds": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "unit": "of 5",
+   "need": "5",
+   "ok": true
+  },
+  {
+   "test": "the whole job in order, by the rule in the post: largest move of a part before its turn",
+   "worst": 0.001,
+   "all_seeds": [
+    0.001,
+    0.0,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "unit": "mm",
+   "need": "< 2.0",
+   "ok": true
+  },
+  {
+   "test": "the whole job from the state in the clip (levers up, bar loose, one fan): stages done",
+   "worst": 5.0,
+   "all_seeds": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "unit": "of 5",
+   "need": "5",
+   "ok": true
+  },
+  {
+   "test": "the whole job from the state in the clip (levers up, bar loose, one fan): largest move of a part before its turn",
+   "worst": 0.001,
+   "all_seeds": [
+    0.001,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "unit": "mm",
+   "need": "< 2.0",
+   "ok": true
+  },
+  {
+   "test": "riser_pull_N set to 15, 25, 35, 45, 55: the force measured, less the weight, is off by",
+   "worst": 8.498,
+   "all_seeds": [
+    2.928,
+    2.238,
+    4.78,
+    7.516,
+    8.498
+   ],
+   "unit": "%",
+   "need": "< 25",
+   "ok": true
+  },
+  {
+   "test": "fan_plug_N set to 6, 9, 12, 15, 18: the force measured, less the weight, is off by",
+   "worst": 19.927,
+   "all_seeds": [
+    19.927,
+    14.416,
+    13.922,
+    9.019,
+    7.479
+   ],
+   "unit": "%",
+   "need": "< 25",
+   "ok": true
+  },
+  {
+   "test": "riser_guide set to 0.2, 0.35, 0.5, 0.75, 1.0: tilt under 10 N sideways",
+   "worst": 2.266,
+   "all_seeds": [
+    0.463,
+    0.801,
+    1.139,
+    1.702,
+    2.266
+   ],
+   "unit": "degrees",
+   "need": "grows with it, < 4",
+   "ok": true
+  },
+  {
+   "test": "riser: force to take it out with 32, 64 and 128 solver iterations differs by",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "%",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "fan: force to take it out with 32, 64 and 128 solver iterations differs by",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "%",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "cage: force to take it out with 32, 64 and 128 solver iterations differs by",
+   "worst": 0.0,
+   "all_seeds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unit": "%",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "clearances in the file are those in the README's table",
+   "worst": 0,
+   "all_seeds": [
+    0
+   ],
+   "unit": "pairs differ",
+   "need": "0",
+   "ok": true
+  }
+ ],
+ "measured": {
+  "time_steps": [
+   {
+    "dt_ms": 0.5,
+    "riser_out_N": 30.7,
+    "riser_out": true,
+    "riser_held_mm": 0.21,
+    "fan_out_N": 14.7,
+    "fan_out": true,
+    "fan_held_mm": 1.77,
+    "cage_out_N": 14.8,
+    "cage_out": true,
+    "cage_held_mm": 0.8,
+    "times_real_time_on_one_core": 1.3
+   },
+   {
+    "dt_ms": 1.0,
+    "riser_out_N": 31.5,
+    "riser_out": true,
+    "riser_held_mm": 0.15,
+    "fan_out_N": 14.9,
+    "fan_out": true,
+    "fan_held_mm": 1.78,
+    "cage_out_N": 14.9,
+    "cage_out": true,
+    "cage_held_mm": 0.82,
+    "times_real_time_on_one_core": 1.3
+   },
+   {
+    "dt_ms": 2.0,
+    "riser_out_N": 31.0,
+    "riser_out": true,
+    "riser_held_mm": 0.16,
+    "fan_out_N": 17.2,
+    "fan_out": true,
+    "fan_held_mm": 1.84,
+    "cage_out_N": 15.2,
+    "cage_out": true,
+    "cage_held_mm": 0.86,
+    "times_real_time_on_one_core": 6.6
+   },
+   {
+    "dt_ms": 4.0,
+    "riser_out_N": 31.2,
+    "riser_out": true,
+    "riser_held_mm": 0.73,
+    "fan_out_N": 20.3,
+    "fan_out": true,
+    "fan_held_mm": 1.96,
+    "cage_out_N": 15.9,
+    "cage_out": true,
+    "cage_held_mm": 0.89,
+    "times_real_time_on_one_core": 4.9
+   }
+  ],
+  "contact_settings": [
+   {
+    "settings": "this file",
+    "N_at_5_mm_s": 27.7,
+    "N_at_80_mm_s": 32.7,
+    "under_5_N": "still in after 4 s, 0.05 mm up",
+    "under_20_N": "still in after 4 s, 0.28 mm up"
+   },
+   {
+    "settings": "MuJoCo defaults",
+    "N_at_5_mm_s": 2.3,
+    "N_at_80_mm_s": 7.3,
+    "under_5_N": "out after 0.1 s",
+    "under_20_N": "out after 0.0 s"
+   }
+  ],
+  "riser_pull_by_place": [
+   [
+    422,
+    23.8
+   ],
+   [
+    442,
+    25.9
+   ],
+   [
+    462,
+    28.5
+   ],
+   [
+    482,
+    31.6
+   ],
+   [
+    499,
+    34.1
+   ],
+   [
+    520,
+    27.9
+   ],
+   [
+    560,
+    20.6
+   ],
+   [
+    600,
+    16.2
+   ],
+   [
+    640,
+    13.7
+   ],
+   [
+    666,
+    12.4
+   ]
+  ],
+  "riser_pushed_in_at_its_front_grip": [
+   [
+    0.01,
+    92
+   ],
+   [
+    0.01,
+    91
+   ],
+   [
+    0.0,
+    91
+   ],
+   [
+    0.01,
+    92
+   ],
+   [
+    0.01,
+    92
+   ]
+  ],
+  "clearances_mm": [
+   {
+    "pair": "shroud tab in its slot",
+    "mm": 0.6,
+    "parameter": "shroud_slot",
+    "ok": true
+   },
+   {
+    "pair": "shroud skirt to the slot ribs",
+    "mm": 0.8,
+    "parameter": "shroud_side",
+    "ok": true
+   },
+   {
+    "pair": "shroud tab to the side wall",
+    "mm": 1.0,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "shroud lip over the fan",
+    "mm": 1.0,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "shroud plate over the riser's front ear",
+    "mm": 4.0,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "shroud plate over the bar's front end",
+    "mm": 4.0,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "bar tongue in the front fork",
+    "mm": 0.6,
+    "parameter": "bar_fork",
+    "ok": true
+   },
+   {
+    "pair": "bar rear plate in its slots",
+    "mm": 0.6,
+    "parameter": "bar_slot",
+    "ok": true
+   },
+   {
+    "pair": "bar fingers over the riser's top edge",
+    "mm": 1.0,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "bar front hook under its ledge",
+    "mm": 0.5,
+    "parameter": "latch_gap",
+    "ok": true
+   },
+   {
+    "pair": "bar knob tongue under its ledge",
+    "mm": 0.5,
+    "parameter": "latch_gap",
+    "ok": true
+   },
+   {
+    "pair": "riser board in its guides",
+    "mm": 0.5,
+    "parameter": "riser_guide",
+    "ok": true
+   },
+   {
+    "pair": "riser board to its end stops",
+    "mm": 1.2,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "riser plug to the ends of its socket",
+    "mm": 0.8,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "riser plug between its contacts (pressed)",
+    "mm": -0.35,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "fan to the walls of its bay",
+    "mm": 0.5,
+    "parameter": "fan_side",
+    "ok": true
+   },
+   {
+    "pair": "fan to the front and rear of its bay",
+    "mm": 0.6,
+    "parameter": "fan_depth",
+    "ok": true
+   },
+   {
+    "pair": "fan latch hook under its strike",
+    "mm": 0.5,
+    "parameter": "latch_gap",
+    "ok": true
+   },
+   {
+    "pair": "fan plug to the ends of its socket",
+    "mm": 0.8,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "fan plug between its contacts (pressed)",
+    "mm": -0.3,
+    "parameter": "",
+    "ok": true
+   },
+   {
+    "pair": "cage groove on the rail",
+    "mm": 0.6,
+    "parameter": "cage_rail",
+    "ok": true
+   },
+   {
+    "pair": "cage groove floor to the rail",
+    "mm": 2.0,
+    "parameter": "cage_side",
+    "ok": true
+   },
+   {
+    "pair": "cage end to the side wall",
+    "mm": 2.0,
+    "parameter": "cage_side",
+    "ok": true
+   },
+   {
+    "pair": "lever hook under its stud",
+    "mm": 0.49,
+    "parameter": "latch_gap",
+    "ok": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "mujoco": "4.2.0",
+ "mujoco_warp": "4.2.0",
+ "device": "cpu",
+ "servers": 6,
+ "time_step": 0.001,
+ "results": [
+  {
+   "test": "riser lifted out with its release: largest force",
+   "mujoco": 31.8,
+   "warp": 31.5,
+   "unit": "N",
+   "need": "25 to 35, out, and within 5 % of each other",
+   "ok": true
+  },
+  {
+   "test": "fan lifted out with its release: largest force",
+   "mujoco": 14.9,
+   "warp": 14.9,
+   "unit": "N",
+   "need": "11 to 18, out, and within 5 % of each other",
+   "ok": true
+  },
+  {
+   "test": "cage lifted out with its release: largest force",
+   "mujoco": 26.5,
+   "warp": 26.5,
+   "unit": "N",
+   "need": "24 to 32, out, and within 5 % of each other",
+   "ok": true
+  },
+  {
+   "test": "riser pulled with 20 N without it: rises",
+   "mujoco": 0.43,
+   "warp": 0.43,
+   "unit": "mm",
+   "need": "< 1.0",
+   "ok": true
+  },
+  {
+   "test": "fan pulled with 60 N without it: rises",
+   "mujoco": 1.81,
+   "warp": 1.8,
+   "unit": "mm",
+   "need": "< 2.5",
+   "ok": true
+  },
+  {
+   "test": "cage pulled with 150 N without it: rises",
+   "mujoco": 0.81,
+   "warp": 0.81,
+   "unit": "mm",
+   "need": "< 1.5",
+   "ok": true
+  }
+ ]
+}

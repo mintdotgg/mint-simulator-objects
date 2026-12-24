@@ -1,0 +1,36 @@
+{
+ "seated_of_20": {
+  "shroud": 20,
+  "bar": 20,
+  "riser": 20,
+  "fan": 20,
+  "cage": 20
+ },
+ "clearances_times": {
+  "0.5": {
+   "shroud": 9,
+   "bar": 10,
+   "riser": 10,
+   "fan": 10,
+   "cage": 10
+  },
+  "1.5": {
+   "shroud": 10,
+   "bar": 10,
+   "riser": 10,
+   "fan": 9,
+   "cage": 10
+  }
+ },
+ "force_with_the_hand_4_4_mm_off": {
+  "mu 0.1 riser": 32.7,
+  "mu 0.1 fan": 15.6,
+  "mu 0.1 cage": 14.8,
+  "mu 0.25 riser": 34.9,
+  "mu 0.25 fan": 16.1,
+  "mu 0.25 cage": 15.6,
+  "mu 0.4 riser": 35.9,
+  "mu 0.4 fan": 17.6,
+  "mu 0.4 cage": 17.9
+ }
+}
