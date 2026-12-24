@@ -1,0 +1,444 @@
+<mujoco model="busway_joint">
+  <!-- Made by busway_joint.py. Published sizes: housing 110.74 x 128.27 mm, 3 m, 21.3 kg, 24 set screws at 6.8 N m. The inner profile, play, springs and friction are estimates. CC0. -->
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.0005" integrator="implicitfast" cone="elliptic" impratio="10" iterations="60" ls_iterations="30"/>
+  <size memory="64M"/>
+  <statistic center="0 0 0.02" extent="0.7"/>
+  <visual><global azimuth="62" elevation="20"/></visual>
+  <default>
+    <joint solreflimit="0.001 1" solimplimit="0.99 0.9995 0.0001"/>
+    <geom solref="0.001 1" solimp="0.99 0.9995 0.0001" friction="0.10 0.001 0.0001"/>
+    <default class="house"><geom contype="1" conaffinity="2" group="0"/></default>
+    <default class="move"><geom contype="2" conaffinity="3" group="0"/></default>
+    <default class="touch"><geom contype="2" conaffinity="3" group="3"/></default>
+    <default class="face"><geom contype="4" conaffinity="4" group="3"/></default>
+    <default class="look"><geom contype="0" conaffinity="0" group="1" mass="0"/></default>
+  </default>
+  <asset>
+    <material name="alu" rgba="0.70 0.72 0.75 1" specular="0.5" shininess="0.5"/><material name="coupler" rgba="0.47 0.51 0.57 1" specular="0.5" shininess="0.5"/><material name="line" rgba="0.50 0.52 0.55 1"/>
+    <material name="insulator" rgba="0.90 0.90 0.87 1"/><material name="copper" rgba="0.80 0.44 0.24 1" specular="0.7" shininess="0.6"/><material name="plate" rgba="0.70 0.75 0.81 1"/><material name="spacer" rgba="0.93 0.55 0.15 1"/><material name="tool" rgba="0.78 0.70 0.45 1"/>
+    <material name="dark" rgba="0.15 0.16 0.18 1"/><material name="steel" rgba="0.58 0.60 0.62 1" specular="0.6" shininess="0.6"/>
+  </asset>
+  <worldbody>
+    <geom class="look" type="box" size="0.0205 0.30 0.0205" pos="-0.75 0 0.64877" material="steel"/>
+    <geom class="look" type="box" size="0.0205 0.30 0.0205" pos="-2.25 0 0.64877" material="steel"/>
+    <geom class="look" type="box" size="0.0205 0.30 0.0205" pos="0.75 0 0.64877" material="steel"/>
+    <geom class="look" type="box" size="0.0205 0.30 0.0205" pos="2.25 0 0.64877" material="steel"/>
+    <body name="A" pos="0 0 0" quat="1 0 0 0"><freejoint name="A"/><inertial mass="21.3" pos="-1.5 0 0.064" diaginertia="0.0450708 16.0091 16.0026"/>
+      <geom name="A_deck" class="house" type="box" size="1.5 0.05537 0.0015" pos="-1.5 0 0.11477" material="alu"/>
+      <geom name="A_wall_l" class="house" type="box" size="1.5 0.0015 0.050635" pos="-1.5 0.05387 0.062635" material="alu"/>
+      <geom name="A_floor_l" class="house" type="box" size="1.5 0.013185 0.0015" pos="-1.5 0.039185 0.0135" material="alu"/>
+      <geom name="A_web_low_l" class="house" type="box" size="1.5 0.0015 0.0045" pos="-1.5 0.0435 0.0075" material="alu"/>
+      <geom name="A_flange_low_l" class="house" type="box" size="1.5 0.009 0.0015" pos="-1.5 0.036 0.0015" material="alu"/>
+      <geom name="A_web_top_l" class="house" type="box" size="1.5 0.0015 0.0045" pos="-1.5 0.0435 0.12077" material="alu"/>
+      <geom name="A_flange_top_l" class="house" type="box" size="1.5 0.009 0.0015" pos="-1.5 0.036 0.12677" material="alu"/>
+      <geom name="A_line_l_60" class="look" type="box" size="1.5 0.000275 0.0006" pos="-1.5 0.055145 0.0606" material="line"/>
+      <geom name="A_line_l_88" class="look" type="box" size="1.5 0.000275 0.0006" pos="-1.5 0.055145 0.0886" material="line"/>
+      <geom name="A_lip_l0_up" class="house" type="capsule" size="0.003" fromto="-2.997 0.031 0.0938 -0.003 0.031 0.0938" material="insulator"/>
+      <geom name="A_chan_l0_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 0.041685 0.0924" material="insulator"/>
+      <geom name="A_lip_l0_dn" class="house" type="capsule" size="0.003" fromto="-2.997 0.031 0.0822 -0.003 0.031 0.0822" material="insulator"/>
+      <geom name="A_chan_l0_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 0.041685 0.0836" material="insulator"/>
+      <geom name="A_bar_l0" class="look" type="box" size="1.4746 0.001 0.0028" pos="-1.5 0.05137 0.088" material="copper"/>
+      <geom name="A_lip_l1_up" class="house" type="capsule" size="0.003" fromto="-2.997 0.031 0.0558 -0.003 0.031 0.0558" material="insulator"/>
+      <geom name="A_chan_l1_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 0.041685 0.0544" material="insulator"/>
+      <geom name="A_lip_l1_dn" class="house" type="capsule" size="0.003" fromto="-2.997 0.031 0.0442 -0.003 0.031 0.0442" material="insulator"/>
+      <geom name="A_chan_l1_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 0.041685 0.0456" material="insulator"/>
+      <geom name="A_bar_l1" class="look" type="box" size="1.4746 0.001 0.0028" pos="-1.5 0.05137 0.05" material="copper"/>
+      <geom name="A_face_l_lo" class="face" type="sphere" size="0.003" pos="-0.003 0.05 0.014"/>
+      <site name="A_end_l_lo" pos="0 0.045 0" size="0.001" rgba="0 0 0 0"/>
+      <geom name="A_face_l_hi" class="face" type="sphere" size="0.003" pos="-0.003 0.05 0.11427"/>
+      <site name="A_end_l_hi" pos="0 0.045 0.12827" size="0.001" rgba="0 0 0 0"/>
+      <geom name="A_wall_r" class="house" type="box" size="1.5 0.0015 0.050635" pos="-1.5 -0.05387 0.062635" material="alu"/>
+      <geom name="A_floor_r" class="house" type="box" size="1.5 0.013185 0.0015" pos="-1.5 -0.039185 0.0135" material="alu"/>
+      <geom name="A_web_low_r" class="house" type="box" size="1.5 0.0015 0.0045" pos="-1.5 -0.0435 0.0075" material="alu"/>
+      <geom name="A_flange_low_r" class="house" type="box" size="1.5 0.009 0.0015" pos="-1.5 -0.036 0.0015" material="alu"/>
+      <geom name="A_web_top_r" class="house" type="box" size="1.5 0.0015 0.0045" pos="-1.5 -0.0435 0.12077" material="alu"/>
+      <geom name="A_flange_top_r" class="house" type="box" size="1.5 0.009 0.0015" pos="-1.5 -0.036 0.12677" material="alu"/>
+      <geom name="A_line_r_60" class="look" type="box" size="1.5 0.000275 0.0006" pos="-1.5 -0.055145 0.0606" material="line"/>
+      <geom name="A_line_r_88" class="look" type="box" size="1.5 0.000275 0.0006" pos="-1.5 -0.055145 0.0886" material="line"/>
+      <geom name="A_lip_r0_up" class="house" type="capsule" size="0.003" fromto="-2.997 -0.031 0.0878 -0.003 -0.031 0.0878" material="insulator"/>
+      <geom name="A_chan_r0_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 -0.041685 0.0864" material="insulator"/>
+      <geom name="A_lip_r0_dn" class="house" type="capsule" size="0.003" fromto="-2.997 -0.031 0.0762 -0.003 -0.031 0.0762" material="insulator"/>
+      <geom name="A_chan_r0_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 -0.041685 0.0776" material="insulator"/>
+      <geom name="A_bar_r0" class="look" type="box" size="1.4746 0.001 0.0028" pos="-1.5 -0.05137 0.082" material="copper"/>
+      <geom name="A_lip_r1_up" class="house" type="capsule" size="0.003" fromto="-2.997 -0.031 0.0418 -0.003 -0.031 0.0418" material="insulator"/>
+      <geom name="A_chan_r1_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 -0.041685 0.0404" material="insulator"/>
+      <geom name="A_lip_r1_dn" class="house" type="capsule" size="0.003" fromto="-2.997 -0.031 0.0302 -0.003 -0.031 0.0302" material="insulator"/>
+      <geom name="A_chan_r1_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="-1.5 -0.041685 0.0316" material="insulator"/>
+      <geom name="A_bar_r1" class="look" type="box" size="1.4746 0.001 0.0028" pos="-1.5 -0.05137 0.036" material="copper"/>
+      <geom name="A_face_r_lo" class="face" type="sphere" size="0.003" pos="-0.003 -0.05 0.014"/>
+      <site name="A_end_r_lo" pos="0 -0.045 0" size="0.001" rgba="0 0 0 0"/>
+      <geom name="A_face_r_hi" class="face" type="sphere" size="0.003" pos="-0.003 -0.05 0.11427"/>
+      <site name="A_end_r_hi" pos="0 -0.045 0.12827" size="0.001" rgba="0 0 0 0"/>
+      <body name="A_leaf_l0_up0" pos="-0.0438 0.039 0.0913" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l0_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l0_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l0_up1" pos="-0.0806 0.039 0.0913" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l0_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l0_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l0_dn0" pos="-0.0438 0.039 0.0847" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l0_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l0_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l0_dn1" pos="-0.0806 0.039 0.0847" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l0_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l0_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l1_up0" pos="-0.0438 0.039 0.0533" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l1_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l1_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l1_up1" pos="-0.0806 0.039 0.0533" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l1_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l1_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l1_dn0" pos="-0.0438 0.039 0.0467" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l1_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l1_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_l1_dn1" pos="-0.0806 0.039 0.0467" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_l1_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_l1_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r0_up0" pos="-0.0438 -0.039 0.0853" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r0_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r0_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r0_up1" pos="-0.0806 -0.039 0.0853" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r0_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r0_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r0_dn0" pos="-0.0438 -0.039 0.0787" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r0_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r0_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r0_dn1" pos="-0.0806 -0.039 0.0787" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r0_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r0_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r1_up0" pos="-0.0438 -0.039 0.0393" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r1_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r1_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r1_up1" pos="-0.0806 -0.039 0.0393" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r1_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r1_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r1_dn0" pos="-0.0438 -0.039 0.0327" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r1_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r1_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="A_leaf_r1_dn1" pos="-0.0806 -0.039 0.0327" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="A_leaf_r1_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="A_leaf_r1_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+    </body>
+    <body name="B" pos="0 0 0" quat="1 0 0 0"><freejoint name="B"/><inertial mass="21.3" pos="1.5 0 0.064" diaginertia="0.0450708 16.0091 16.0026"/>
+      <geom name="B_deck" class="house" type="box" size="1.5 0.05537 0.0015" pos="1.5 0 0.11477" material="alu"/>
+      <geom name="B_wall_l" class="house" type="box" size="1.5 0.0015 0.050635" pos="1.5 0.05387 0.062635" material="alu"/>
+      <geom name="B_floor_l" class="house" type="box" size="1.5 0.013185 0.0015" pos="1.5 0.039185 0.0135" material="alu"/>
+      <geom name="B_web_low_l" class="house" type="box" size="1.5 0.0015 0.0045" pos="1.5 0.0435 0.0075" material="alu"/>
+      <geom name="B_flange_low_l" class="house" type="box" size="1.5 0.009 0.0015" pos="1.5 0.036 0.0015" material="alu"/>
+      <geom name="B_web_top_l" class="house" type="box" size="1.5 0.0015 0.0045" pos="1.5 0.0435 0.12077" material="alu"/>
+      <geom name="B_flange_top_l" class="house" type="box" size="1.5 0.009 0.0015" pos="1.5 0.036 0.12677" material="alu"/>
+      <geom name="B_line_l_60" class="look" type="box" size="1.5 0.000275 0.0006" pos="1.5 0.055145 0.0606" material="line"/>
+      <geom name="B_line_l_88" class="look" type="box" size="1.5 0.000275 0.0006" pos="1.5 0.055145 0.0886" material="line"/>
+      <geom name="B_lip_l0_up" class="house" type="capsule" size="0.003" fromto="0.003 0.031 0.0938 2.997 0.031 0.0938" material="insulator"/>
+      <geom name="B_chan_l0_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 0.041685 0.0924" material="insulator"/>
+      <geom name="B_lip_l0_dn" class="house" type="capsule" size="0.003" fromto="0.003 0.031 0.0822 2.997 0.031 0.0822" material="insulator"/>
+      <geom name="B_chan_l0_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 0.041685 0.0836" material="insulator"/>
+      <geom name="B_bar_l0" class="look" type="box" size="1.4746 0.001 0.0028" pos="1.5 0.05137 0.088" material="copper"/>
+      <geom name="B_lip_l1_up" class="house" type="capsule" size="0.003" fromto="0.003 0.031 0.0558 2.997 0.031 0.0558" material="insulator"/>
+      <geom name="B_chan_l1_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 0.041685 0.0544" material="insulator"/>
+      <geom name="B_lip_l1_dn" class="house" type="capsule" size="0.003" fromto="0.003 0.031 0.0442 2.997 0.031 0.0442" material="insulator"/>
+      <geom name="B_chan_l1_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 0.041685 0.0456" material="insulator"/>
+      <geom name="B_bar_l1" class="look" type="box" size="1.4746 0.001 0.0028" pos="1.5 0.05137 0.05" material="copper"/>
+      <geom name="B_face_l_lo" class="face" type="box" size="0.003 0.005 0.005" pos="0.003 0.05 0.014" material="alu"/>
+      <site name="B_end_l_lo" pos="0 0.045 0" size="0.001" rgba="0 0 0 0"/>
+      <geom name="B_face_l_hi" class="face" type="box" size="0.003 0.005 0.005" pos="0.003 0.05 0.11427" material="alu"/>
+      <site name="B_end_l_hi" pos="0 0.045 0.12827" size="0.001" rgba="0 0 0 0"/>
+      <geom name="B_wall_r" class="house" type="box" size="1.5 0.0015 0.050635" pos="1.5 -0.05387 0.062635" material="alu"/>
+      <geom name="B_floor_r" class="house" type="box" size="1.5 0.013185 0.0015" pos="1.5 -0.039185 0.0135" material="alu"/>
+      <geom name="B_web_low_r" class="house" type="box" size="1.5 0.0015 0.0045" pos="1.5 -0.0435 0.0075" material="alu"/>
+      <geom name="B_flange_low_r" class="house" type="box" size="1.5 0.009 0.0015" pos="1.5 -0.036 0.0015" material="alu"/>
+      <geom name="B_web_top_r" class="house" type="box" size="1.5 0.0015 0.0045" pos="1.5 -0.0435 0.12077" material="alu"/>
+      <geom name="B_flange_top_r" class="house" type="box" size="1.5 0.009 0.0015" pos="1.5 -0.036 0.12677" material="alu"/>
+      <geom name="B_line_r_60" class="look" type="box" size="1.5 0.000275 0.0006" pos="1.5 -0.055145 0.0606" material="line"/>
+      <geom name="B_line_r_88" class="look" type="box" size="1.5 0.000275 0.0006" pos="1.5 -0.055145 0.0886" material="line"/>
+      <geom name="B_lip_r0_up" class="house" type="capsule" size="0.003" fromto="0.003 -0.031 0.0878 2.997 -0.031 0.0878" material="insulator"/>
+      <geom name="B_chan_r0_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 -0.041685 0.0864" material="insulator"/>
+      <geom name="B_lip_r0_dn" class="house" type="capsule" size="0.003" fromto="0.003 -0.031 0.0762 2.997 -0.031 0.0762" material="insulator"/>
+      <geom name="B_chan_r0_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 -0.041685 0.0776" material="insulator"/>
+      <geom name="B_bar_r0" class="look" type="box" size="1.4746 0.001 0.0028" pos="1.5 -0.05137 0.082" material="copper"/>
+      <geom name="B_lip_r1_up" class="house" type="capsule" size="0.003" fromto="0.003 -0.031 0.0418 2.997 -0.031 0.0418" material="insulator"/>
+      <geom name="B_chan_r1_up" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 -0.041685 0.0404" material="insulator"/>
+      <geom name="B_lip_r1_dn" class="house" type="capsule" size="0.003" fromto="0.003 -0.031 0.0302 2.997 -0.031 0.0302" material="insulator"/>
+      <geom name="B_chan_r1_dn" class="house" type="box" size="1.5 0.010685 0.0016" pos="1.5 -0.041685 0.0316" material="insulator"/>
+      <geom name="B_bar_r1" class="look" type="box" size="1.4746 0.001 0.0028" pos="1.5 -0.05137 0.036" material="copper"/>
+      <geom name="B_face_r_lo" class="face" type="box" size="0.003 0.005 0.005" pos="0.003 -0.05 0.014" material="alu"/>
+      <site name="B_end_r_lo" pos="0 -0.045 0" size="0.001" rgba="0 0 0 0"/>
+      <geom name="B_face_r_hi" class="face" type="box" size="0.003 0.005 0.005" pos="0.003 -0.05 0.11427" material="alu"/>
+      <site name="B_end_r_hi" pos="0 -0.045 0.12827" size="0.001" rgba="0 0 0 0"/>
+      <body name="B_leaf_l0_up0" pos="0.0438 0.039 0.0913" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l0_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l0_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l0_up1" pos="0.0806 0.039 0.0913" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l0_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l0_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l0_dn0" pos="0.0438 0.039 0.0847" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l0_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l0_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l0_dn1" pos="0.0806 0.039 0.0847" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l0_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l0_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l1_up0" pos="0.0438 0.039 0.0533" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l1_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l1_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l1_up1" pos="0.0806 0.039 0.0533" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l1_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l1_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l1_dn0" pos="0.0438 0.039 0.0467" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l1_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l1_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_l1_dn1" pos="0.0806 0.039 0.0467" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_l1_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_l1_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r0_up0" pos="0.0438 -0.039 0.0853" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r0_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r0_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r0_up1" pos="0.0806 -0.039 0.0853" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r0_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r0_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r0_dn0" pos="0.0438 -0.039 0.0787" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r0_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r0_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r0_dn1" pos="0.0806 -0.039 0.0787" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r0_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r0_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r1_up0" pos="0.0438 -0.039 0.0393" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r1_up0" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r1_up0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r1_up1" pos="0.0806 -0.039 0.0393" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r1_up1" type="slide" axis="0 0 1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r1_up1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r1_dn0" pos="0.0438 -0.039 0.0327" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r1_dn0" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r1_dn0" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+      <body name="B_leaf_r1_dn1" pos="0.0806 -0.039 0.0327" gravcomp="1"><inertial mass="0.02" pos="0 0 0" diaginertia="2e-6 2e-6 2e-6"/>
+        <joint name="B_leaf_r1_dn1" type="slide" axis="0 0 -1" range="0 0.0026" stiffness="57692.3" damping="25" armature="0.05"/>
+        <geom name="B_leaf_r1_dn1" class="house" type="capsule" size="0.003" fromto="-0.0144 0 0 0.0144 0 0" material="copper"/></body>
+    </body>
+    <body name="hanger_A1" pos="-0.75 0 0.12827" gravcomp="1"><inertial mass="0.3" pos="0 0 0.1" diaginertia="0.004 0.004 0.0004"/>
+      <joint name="hanger_A1_x" type="slide" axis="1 0 0" stiffness="10261.6" damping="132.2"/><joint name="hanger_A1_y" type="slide" axis="0 1 0" stiffness="10261.6" damping="132.2"/>
+      <joint name="hanger_A1_z" type="slide" axis="0 0 1" stiffness="500000" springref="0.000208953" damping="923"/><joint name="hanger_A1_turn" type="ball" stiffness="837.721" damping="8" armature="0.01"/>
+      <geom class="look" type="box" size="0.040 0.040 0.002" pos="0 0 0.002" quat="1 0 0 0" material="steel"/><geom class="look" type="cylinder" size="0.010 0.011" pos="0 0 0.015" material="steel"/>
+      <geom class="look" type="cylinder" size="0.006" fromto="0 0 0.004 0 0 0.5" material="steel"/>
+    </body>
+    <body name="hanger_A2" pos="-2.25 0 0.12827" gravcomp="1"><inertial mass="0.3" pos="0 0 0.1" diaginertia="0.004 0.004 0.0004"/>
+      <joint name="hanger_A2_x" type="slide" axis="1 0 0" stiffness="10261.6" damping="132.2"/><joint name="hanger_A2_y" type="slide" axis="0 1 0" stiffness="10261.6" damping="132.2"/>
+      <joint name="hanger_A2_z" type="slide" axis="0 0 1" stiffness="500000" springref="0.000208953" damping="923"/><joint name="hanger_A2_turn" type="ball" stiffness="837.721" damping="8" armature="0.01"/>
+      <geom class="look" type="box" size="0.040 0.040 0.002" pos="0 0 0.002" quat="1 0 0 0" material="steel"/><geom class="look" type="cylinder" size="0.010 0.011" pos="0 0 0.015" material="steel"/>
+      <geom class="look" type="cylinder" size="0.006" fromto="0 0 0.004 0 0 0.5" material="steel"/>
+    </body>
+    <body name="hanger_B1" pos="0.75 0 0.12827" gravcomp="1"><inertial mass="0.3" pos="0 0 0.1" diaginertia="0.004 0.004 0.0004"/>
+      <joint name="hanger_B1_x" type="slide" axis="1 0 0" stiffness="10261.6" damping="132.2"/><joint name="hanger_B1_y" type="slide" axis="0 1 0" stiffness="10261.6" damping="132.2"/>
+      <joint name="hanger_B1_z" type="slide" axis="0 0 1" stiffness="500000" springref="0.000208953" damping="923"/><joint name="hanger_B1_turn" type="ball" stiffness="837.721" damping="8" armature="0.01"/>
+      <geom class="look" type="box" size="0.040 0.040 0.002" pos="0 0 0.002" quat="1 0 0 0" material="steel"/><geom class="look" type="cylinder" size="0.010 0.011" pos="0 0 0.015" material="steel"/>
+      <geom class="look" type="cylinder" size="0.006" fromto="0 0 0.004 0 0 0.5" material="steel"/>
+    </body>
+    <body name="hanger_B2" pos="2.25 0 0.12827" gravcomp="1"><inertial mass="0.3" pos="0 0 0.1" diaginertia="0.004 0.004 0.0004"/>
+      <joint name="hanger_B2_x" type="slide" axis="1 0 0" stiffness="10261.6" damping="132.2"/><joint name="hanger_B2_y" type="slide" axis="0 1 0" stiffness="10261.6" damping="132.2"/>
+      <joint name="hanger_B2_z" type="slide" axis="0 0 1" stiffness="500000" springref="0.000208953" damping="923"/><joint name="hanger_B2_turn" type="ball" stiffness="837.721" damping="8" armature="0.01"/>
+      <geom class="look" type="box" size="0.040 0.040 0.002" pos="0 0 0.002" quat="1 0 0 0" material="steel"/><geom class="look" type="cylinder" size="0.010 0.011" pos="0 0 0.015" material="steel"/>
+      <geom class="look" type="cylinder" size="0.006" fromto="0 0 0.004 0 0 0.5" material="steel"/>
+    </body>
+    <body name="top" pos="0 0 -0.0005"><freejoint name="top"/><inertial mass="0.55" pos="0 0 0.12527" diaginertia="0.00066 0.00198 0.00242"/>
+      <geom name="top_plate" class="look" type="box" size="0.1 0.05537 0.00297" pos="0 0 0.1318" material="coupler"/>
+      <geom name="top_plate_solid" class="touch" type="box" size="0.096 0.05537 0.00297" pos="0 0 0.1318" material="coupler"/>
+      <geom name="top_skirt_l" class="look" type="box" size="0.1 0.004685 0.00578" pos="0 0.050685 0.12305" material="coupler"/>
+      <geom name="top_skirt_l_solid" class="touch" type="box" size="0.096 0.004685 0.00578" pos="0 0.050685 0.12305" material="coupler"/>
+      <geom name="top_leg_l" class="look" type="box" size="0.1 0.002 0.00403" pos="0 0.024 0.1248" material="coupler"/>
+      <geom name="top_leg_l_solid" class="touch" type="box" size="0.096 0.002 0.00403" pos="0 0.024 0.1248" material="coupler"/>
+      <geom name="top_hook_l" class="look" type="box" size="0.1 0.0077 0.00197" pos="0 0.0337 0.12274" material="coupler"/>
+      <geom name="top_over_l" class="touch" type="capsule" size="0.002" fromto="-0.098 0.036 0.13077 0.098 0.036 0.13077" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="top_under_l" class="touch" type="capsule" size="0.002" fromto="-0.098 0.0395 0.12277 0.098 0.0395 0.12277" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="top_skirt_r" class="look" type="box" size="0.1 0.004685 0.00578" pos="0 -0.050685 0.12305" material="coupler"/>
+      <geom name="top_skirt_r_solid" class="touch" type="box" size="0.096 0.004685 0.00578" pos="0 -0.050685 0.12305" material="coupler"/>
+      <geom name="top_leg_r" class="look" type="box" size="0.1 0.002 0.00403" pos="0 -0.024 0.1248" material="coupler"/>
+      <geom name="top_leg_r_solid" class="touch" type="box" size="0.096 0.002 0.00403" pos="0 -0.024 0.1248" material="coupler"/>
+      <geom name="top_hook_r" class="look" type="box" size="0.1 0.0077 0.00197" pos="0 -0.0337 0.12274" material="coupler"/>
+      <geom name="top_over_r" class="touch" type="capsule" size="0.002" fromto="-0.098 -0.036 0.13077 0.098 -0.036 0.13077" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="top_under_r" class="touch" type="capsule" size="0.002" fromto="-0.098 -0.0395 0.12277 0.098 -0.0395 0.12277" material="coupler" friction="0.3 0.001 0.0001"/>
+      <body name="top_screw_l0" pos="-0.085 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l0" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l0" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_l1" pos="-0.0575 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l1" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l1" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_l2" pos="-0.03 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l2" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l2" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_l3" pos="0.03 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l3" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l3" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_l4" pos="0.0575 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l4" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l4" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_l5" pos="0.085 0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_l5" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_l5" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r0" pos="-0.085 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r0" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r0" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r1" pos="-0.0575 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r1" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r1" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r2" pos="-0.03 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r2" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r2" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r3" pos="0.03 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r3" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r3" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r4" pos="0.0575 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r4" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r4" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="top_screw_r5" pos="0.085 -0.046 0.12177"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="top_screw_r5" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="top_tip_r5" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+    </body>
+    <body name="bottom" pos="0 0 -0.0005"><freejoint name="bottom"/><inertial mass="0.64" pos="0 0 0.003" diaginertia="0.000768 0.002304 0.002816"/>
+      <geom name="bottom_plate" class="look" type="box" size="0.1 0.05537 0.00297" pos="0 0 -0.00353" material="coupler"/>
+      <geom name="bottom_plate_solid" class="touch" type="box" size="0.096 0.05537 0.00297" pos="0 0 -0.00353" material="coupler"/>
+      <geom name="bottom_skirt_l" class="look" type="box" size="0.1 0.004685 0.00578" pos="0 0.050685 0.00522" material="coupler"/>
+      <geom name="bottom_skirt_l_solid" class="touch" type="box" size="0.096 0.004685 0.00578" pos="0 0.050685 0.00522" material="coupler"/>
+      <geom name="bottom_leg_l" class="look" type="box" size="0.1 0.002 0.00403" pos="0 0.024 0.00347" material="coupler"/>
+      <geom name="bottom_leg_l_solid" class="touch" type="box" size="0.096 0.002 0.00403" pos="0 0.024 0.00347" material="coupler"/>
+      <geom name="bottom_hook_l" class="look" type="box" size="0.1 0.0077 0.00197" pos="0 0.0337 0.00553" material="coupler"/>
+      <geom name="bottom_over_l" class="touch" type="capsule" size="0.002" fromto="-0.098 0.036 -0.0025 0.098 0.036 -0.0025" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="bottom_under_l" class="touch" type="capsule" size="0.002" fromto="-0.098 0.0395 0.0055 0.098 0.0395 0.0055" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="bottom_skirt_r" class="look" type="box" size="0.1 0.004685 0.00578" pos="0 -0.050685 0.00522" material="coupler"/>
+      <geom name="bottom_skirt_r_solid" class="touch" type="box" size="0.096 0.004685 0.00578" pos="0 -0.050685 0.00522" material="coupler"/>
+      <geom name="bottom_leg_r" class="look" type="box" size="0.1 0.002 0.00403" pos="0 -0.024 0.00347" material="coupler"/>
+      <geom name="bottom_leg_r_solid" class="touch" type="box" size="0.096 0.002 0.00403" pos="0 -0.024 0.00347" material="coupler"/>
+      <geom name="bottom_hook_r" class="look" type="box" size="0.1 0.0077 0.00197" pos="0 -0.0337 0.00553" material="coupler"/>
+      <geom name="bottom_over_r" class="touch" type="capsule" size="0.002" fromto="-0.098 -0.036 -0.0025 0.098 -0.036 -0.0025" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="bottom_under_r" class="touch" type="capsule" size="0.002" fromto="-0.098 -0.0395 0.0055 0.098 -0.0395 0.0055" material="coupler" friction="0.3 0.001 0.0001"/>
+      <geom name="bottom_spacer_a" class="move" type="box" size="0.017 0.0215 0.04525" pos="0 0 0.04475" material="spacer" friction="0.2 0.001 0.0001"/>
+      <geom name="bottom_spacer_b" class="move" type="box" size="0.022 0.0165 0.04525" pos="0 0 0.04475" material="spacer" friction="0.2 0.001 0.0001"/>
+      <geom name="bottom_spacer_0" class="move" type="cylinder" size="0.005" fromto="0.017 0.0165 -0.0005 0.017 0.0165 0.09" material="spacer" friction="0.2 0.001 0.0001"/>
+      <geom name="bottom_spacer_1" class="move" type="cylinder" size="0.005" fromto="0.017 -0.0165 -0.0005 0.017 -0.0165 0.09" material="spacer" friction="0.2 0.001 0.0001"/>
+      <geom name="bottom_spacer_2" class="move" type="cylinder" size="0.005" fromto="-0.017 0.0165 -0.0005 -0.017 0.0165 0.09" material="spacer" friction="0.2 0.001 0.0001"/>
+      <geom name="bottom_spacer_3" class="move" type="cylinder" size="0.005" fromto="-0.017 -0.0165 -0.0005 -0.017 -0.0165 0.09" material="spacer" friction="0.2 0.001 0.0001"/>
+      <body name="bottom_screw_l0" pos="-0.085 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l0" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l0" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_l1" pos="-0.0575 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l1" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l1" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_l2" pos="-0.03 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l2" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l2" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_l3" pos="0.03 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l3" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l3" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_l4" pos="0.0575 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l4" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l4" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_l5" pos="0.085 0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_l5" type="slide" axis="0 -1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_l5" type="sphere" size="0.003" pos="0 0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r0" pos="-0.085 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r0" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r0" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r1" pos="-0.0575 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r1" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r1" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r2" pos="-0.03 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r2" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r2" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r3" pos="0.03 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r3" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r3" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r4" pos="0.0575 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r4" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r4" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+      <body name="bottom_screw_r5" pos="0.085 -0.046 0.0065"><inertial mass="0.004" pos="0 0 0" diaginertia="1e-7 1e-7 1e-7"/>
+        <joint name="bottom_screw_r5" type="slide" axis="0 1 0" range="0 0.004" armature="2" damping="100"/>
+        <geom class="touch" name="bottom_tip_r5" type="sphere" size="0.003" pos="0 -0.003 0" friction="0.4 0.001 0.0001" material="dark"/>
+        <geom class="look" type="cylinder" size="0.0032 0.0056" pos="0 -0.006 0" quat="0.7071 0.7071 0 0" material="dark"/></body>
+    </body>
+    <body name="ab" pos="0 0 0"><freejoint name="ab"/><inertial mass="0.39" pos="0 0.032 0.066" diaginertia="0.000351 0.001326 0.001209"/>
+      <geom name="ab_plate" class="move" type="box" size="0.09 0.003 0.041" pos="0 0.025 0.063" material="plate" friction="0.2 0.001 0.0001"/>
+      <geom name="ab_blade_0" class="move" type="box" size="0.1 0.0092 0.0016" pos="0 0.0372 0.088" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="ab_nose_0" class="move" type="capsule" size="0.0016" fromto="-0.1 0.0464 0.088 0.1 0.0464 0.088" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="ab_wrap_0" class="look" type="box" size="0.022 0.0095 0.00175" pos="0 0.0375 0.088" material="dark"/>
+      <geom name="ab_clip_0" class="look" type="box" size="0.007 0.0056 0.004" pos="0 0.0274 0.088" material="steel"/>
+      <geom name="ab_blade_1" class="move" type="box" size="0.1 0.0092 0.0016" pos="0 0.0372 0.05" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="ab_nose_1" class="move" type="capsule" size="0.0016" fromto="-0.1 0.0464 0.05 0.1 0.0464 0.05" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="ab_wrap_1" class="look" type="box" size="0.022 0.0095 0.00175" pos="0 0.0375 0.05" material="dark"/>
+      <geom name="ab_clip_1" class="look" type="box" size="0.007 0.0056 0.004" pos="0 0.0274 0.05" material="steel"/>
+    </body>
+    <body name="cn" pos="0 0 0"><freejoint name="cn"/><inertial mass="0.39" pos="0 -0.032 0.066" diaginertia="0.000351 0.001326 0.001209"/>
+      <geom name="cn_plate" class="move" type="box" size="0.09 0.003 0.041" pos="0 -0.025 0.063" material="plate" friction="0.2 0.001 0.0001"/>
+      <geom name="cn_blade_0" class="move" type="box" size="0.1 0.0092 0.0016" pos="0 -0.0372 0.082" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="cn_nose_0" class="move" type="capsule" size="0.0016" fromto="-0.1 -0.0464 0.082 0.1 -0.0464 0.082" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="cn_wrap_0" class="look" type="box" size="0.022 0.0095 0.00175" pos="0 -0.0375 0.082" material="dark"/>
+      <geom name="cn_clip_0" class="look" type="box" size="0.007 0.0056 0.004" pos="0 -0.0274 0.082" material="steel"/>
+      <geom name="cn_blade_1" class="move" type="box" size="0.1 0.0092 0.0016" pos="0 -0.0372 0.036" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="cn_nose_1" class="move" type="capsule" size="0.0016" fromto="-0.1 -0.0464 0.036 0.1 -0.0464 0.036" material="copper" friction="0.3 0.001 0.0001"/>
+      <geom name="cn_wrap_1" class="look" type="box" size="0.022 0.0095 0.00175" pos="0 -0.0375 0.036" material="dark"/>
+      <geom name="cn_clip_1" class="look" type="box" size="0.007 0.0056 0.004" pos="0 -0.0274 0.036" material="steel"/>
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="hanger_A1" body1="hanger_A1" body2="A" anchor="-0.75 0 0.12827" solref="0.002 1" solimp="0.99 0.9995 0.0001"/>
+    <weld name="hanger_A2" body1="hanger_A2" body2="A" anchor="-2.25 0 0.12827" solref="0.002 1" solimp="0.99 0.9995 0.0001"/>
+    <weld name="hanger_B1" body1="hanger_B1" body2="B" anchor="0.75 0 0.12827" solref="0.002 1" solimp="0.99 0.9995 0.0001"/>
+    <weld name="hanger_B2" body1="hanger_B2" body2="B" anchor="2.25 0 0.12827" solref="0.002 1" solimp="0.99 0.9995 0.0001"/>
+    <weld name="grip_B" body1="B" active="false" solref="0.002 1"/>
+  </equality>
+  <actuator>
+    <general name="top_screw_l0" joint="top_screw_l0" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_l1" joint="top_screw_l1" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_l2" joint="top_screw_l2" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_l3" joint="top_screw_l3" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_l4" joint="top_screw_l4" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_l5" joint="top_screw_l5" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r0" joint="top_screw_r0" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r1" joint="top_screw_r1" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r2" joint="top_screw_r2" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r3" joint="top_screw_r3" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r4" joint="top_screw_r4" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="top_screw_r5" joint="top_screw_r5" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l0" joint="bottom_screw_l0" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l1" joint="bottom_screw_l1" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l2" joint="bottom_screw_l2" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l3" joint="bottom_screw_l3" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l4" joint="bottom_screw_l4" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_l5" joint="bottom_screw_l5" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r0" joint="bottom_screw_r0" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r1" joint="bottom_screw_r1" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r2" joint="bottom_screw_r2" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r3" joint="bottom_screw_r3" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r4" joint="bottom_screw_r4" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+    <general name="bottom_screw_r5" joint="bottom_screw_r5" dyntype="filterexact" dynprm="0.01" gainprm="10000" biastype="affine" biasprm="0 -1e+07 -2500" ctrllimited="true" ctrlrange="0 2.5"/>
+  </actuator>
+  <sensor>
+    <framepos name="B_off" objtype="xbody" objname="B" reftype="xbody" refname="A"/>
+    <framepos name="ab_off" objtype="xbody" objname="ab" reftype="xbody" refname="A"/>
+    <framepos name="cn_off" objtype="xbody" objname="cn" reftype="xbody" refname="A"/>
+    <framepos name="top_off" objtype="xbody" objname="top" reftype="xbody" refname="A"/>
+    <framepos name="bottom_off" objtype="xbody" objname="bottom" reftype="xbody" refname="A"/>
+    <framequat name="B_turn" objtype="xbody" objname="B" reftype="xbody" refname="A"/>
+  </sensor>
+  <keyframe><key name="tight" ctrl="1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535 1.535"/></keyframe>
+</mujoco>

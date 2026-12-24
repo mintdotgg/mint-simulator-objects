@@ -1,0 +1,806 @@
+{
+ "mujoco": "4.2.0",
+ "tolerance": {
+  "z": 1.0,
+  "y": 2.0,
+  "pitch": 0.5,
+  "roll": 0.5,
+  "yaw": 0.5,
+  "gap": 3.0
+ },
+ "estimates": {
+  "coupler_len": 200.0,
+  "play": 0.5,
+  "edge": 2.0,
+  "blade_len": 200.0,
+  "blade_w": 20.0,
+  "blade_t": 3.2,
+  "throat": 5.6,
+  "lip": 3.0,
+  "leaf_gap": 0.6,
+  "leaf_N": 150.0,
+  "mu_copper": 0.3,
+  "mu_alu": 0.3,
+  "mu_screw": 0.4,
+  "mu_plastic": 0.2,
+  "nut": 0.2,
+  "hang_x": [
+   750.0,
+   2250.0
+  ],
+  "rod_len": 500.0,
+  "hang_kz": 500.0,
+  "connector_kg": 0.39,
+  "top_kg": 0.55,
+  "bottom_kg": 0.64,
+  "tool_play": 0.4,
+  "tool_arm": 300.0,
+  "tool_off": 4.0,
+  "tool_more": 1.2
+ },
+ "results": [
+  {
+   "test": "busway_joint_done.xml with its key tight: the weakest of the 24 screws holds",
+   "value": 5.961,
+   "unit": "N m",
+   "need": "between 5 and 8.5",
+   "ok": true
+  },
+  {
+   "test": "hung and left alone: both sections hang level",
+   "value": 0.002,
+   "unit": "deg",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "their ends at the joint stay at the height they were hung at",
+   "value": 0.07,
+   "unit": "mm",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "nothing trembles: largest movement of any part in 0.5 s",
+   "value": 0.001,
+   "unit": "mm",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "step 1, the top coupler goes over the joint: push",
+   "value": 20.888,
+   "unit": "N",
+   "need": "< 150",
+   "ok": true
+  },
+  {
+   "test": "its 12 screws at 6.8 N m: height step left between the housings",
+   "value": 0.002,
+   "unit": "mm",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "step 2, first connector half, up through the slot and straight sideways: press",
+   "value": 639.003,
+   "unit": "N",
+   "need": "< 1000, a choice (see README)",
+   "ok": true
+  },
+  {
+   "test": "it is home: worst corner of its plate",
+   "value": 0.034,
+   "unit": "mm to go",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "test": "step 3, second half: press",
+   "value": 547.112,
+   "unit": "N",
+   "need": "< 1000",
+   "ok": true
+  },
+  {
+   "test": "it is home",
+   "value": 0.058,
+   "unit": "mm to go",
+   "need": "< 0.3",
+   "ok": true
+  },
+  {
+   "test": "step 4, the bottom coupler goes over, its block between the two halves: push",
+   "value": 23.723,
+   "unit": "N",
+   "need": "< 150",
+   "ok": true
+  },
+  {
+   "test": "the finished joint does not tremble: largest movement in 0.5 s",
+   "value": 0.002,
+   "unit": "mm",
+   "need": "< 0.05",
+   "ok": true
+  },
+  {
+   "test": "the same press with half the time step: the force differs by",
+   "value": 9.149,
+   "unit": "%",
+   "need": "< 10",
+   "ok": true
+  },
+  {
+   "test": "lever tool, half ab: four turns bring it home",
+   "value": 0.194,
+   "unit": "mm to go",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "lever tool, half ab: hand at the end of the 300 mm lever, until home",
+   "value": 31.17,
+   "unit": "N",
+   "need": "< 60",
+   "ok": true
+  },
+  {
+   "test": "lever tool, half cn: four turns bring it home",
+   "value": 0.003,
+   "unit": "mm to go",
+   "need": "< 0.5",
+   "ok": true
+  },
+  {
+   "test": "lever tool, half cn: hand at the end of the 300 mm lever, until home",
+   "value": 40.49,
+   "unit": "N",
+   "need": "< 60",
+   "ok": true
+  },
+  {
+   "test": "WRONG: the same press from inside without a collar pushes the hung sections aside",
+   "value": 14.4,
+   "unit": "mm",
+   "need": "> 5; with the tool 1.0",
+   "ok": true
+  },
+  {
+   "test": "24 screws at 6.8 N m: every tip stands on the rail, the worst is off by",
+   "value": 0.582,
+   "unit": "mm",
+   "need": "< 0.7, the play of the coupler is 0.5",
+   "ok": true
+  },
+  {
+   "test": "24 screws tight, sections pulled apart with 3000 N: the joint opens",
+   "value": 0.119,
+   "unit": "mm",
+   "need": "< 0.2",
+   "ok": true
+  },
+  {
+   "test": "WRONG: screws not tightened, it opens by 1 mm at a pull of",
+   "value": 390.0,
+   "unit": "N",
+   "need": "< 1000, so that the mistake shows",
+   "ok": true
+  },
+  {
+   "test": "one hanger beside the joint taken away, 3 m between the others: the joint opens",
+   "value": 0.025,
+   "unit": "mm",
+   "need": "< 0.2; it carries 27 N m",
+   "ok": true
+  },
+  {
+   "test": "and sinks",
+   "value": 0.296,
+   "unit": "mm",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "both hangers beside the joint taken away, 4.5 m between the others (3 m is allowed): the joint opens",
+   "value": 0.149,
+   "unit": "mm",
+   "need": "< 0.5; it carries 178 N m",
+   "ok": true
+  },
+  {
+   "test": "section B off by up to 1 mm in height, 2 mm sideways, 0.5 deg tilt, 0.5 deg roll, 0.5 deg in plan, all at once: joints finished",
+   "value": 98.0,
+   "unit": "of 100",
+   "need": ">= 95 of 100",
+   "ok": true
+  },
+  {
+   "test": "the worst of these off by 1 to 2.5 times as much: joints finished",
+   "value": 61.0,
+   "unit": "of 100",
+   "need": "clearly fewer, <= 70",
+   "ok": true
+  },
+  {
+   "test": "largest press on a connector half in the finished ones inside the tolerance",
+   "value": 690.0,
+   "unit": "N",
+   "need": "< 1000",
+   "ok": true
+  },
+  {
+   "test": "no cheating: deepest overlap of two parts in all 200 tries",
+   "value": 0.075,
+   "unit": "mm",
+   "need": "< 0.15",
+   "ok": true
+  },
+  {
+   "test": "a twist that the top coupler hides and the bottom coupler does not forgive: roll that stops the last step",
+   "value": 0.75,
+   "unit": "deg",
+   "need": "well below the 2.25 deg that the top coupler lets pass",
+   "ok": true
+  },
+  {
+   "test": "far hanger 2 mm too low: the top coupler still goes over",
+   "value": 0.018,
+   "unit": "mm from its place",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "WRONG: far hanger 6 mm too low, so that the end at the joint stands 3 mm high: the top coupler stops short",
+   "value": 92.513,
+   "unit": "mm from its place",
+   "need": "> 50",
+   "ok": true
+  },
+  {
+   "test": "WRONG: bottom coupler on first: a connector half does not get in from below any more",
+   "value": 110.561,
+   "unit": "mm too low",
+   "need": "> 50, pushed with 200 N",
+   "ok": true
+  },
+  {
+   "test": "the bottom coupler closes while a half stands off by up to",
+   "value": 1.0,
+   "unit": "mm",
+   "need": ">= 0.5",
+   "ok": true
+  },
+  {
+   "test": "WRONG: a half left 3 mm short: the block meets its plate, the bottom coupler stops short",
+   "value": 107.308,
+   "unit": "mm from its place",
+   "need": "> 50",
+   "ok": true
+  },
+  {
+   "test": "WRONG: a half put into the other side: it does not go in",
+   "value": 20.051,
+   "unit": "mm to go",
+   "need": "> 10, pressed with 2500 N",
+   "ok": true
+  }
+ ],
+ "one_at_a_time": [
+  {
+   "axis": "none",
+   "off": 0.0,
+   "coupler": true,
+   "push": 21.0,
+   "home": true,
+   "press": 605.0
+  },
+  {
+   "axis": "z",
+   "off": -3.0,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 747.0
+  },
+  {
+   "axis": "z",
+   "off": -2.0,
+   "coupler": true,
+   "push": 150.0,
+   "home": true,
+   "press": 659.0
+  },
+  {
+   "axis": "z",
+   "off": -1.0,
+   "coupler": true,
+   "push": 21.0,
+   "home": true,
+   "press": 661.0
+  },
+  {
+   "axis": "z",
+   "off": 0.5,
+   "coupler": true,
+   "push": 21.0,
+   "home": true,
+   "press": 625.0
+  },
+  {
+   "axis": "z",
+   "off": 1.0,
+   "coupler": true,
+   "push": 24.0,
+   "home": true,
+   "press": 661.0
+  },
+  {
+   "axis": "z",
+   "off": 1.5,
+   "coupler": true,
+   "push": 124.0,
+   "home": true,
+   "press": 660.0
+  },
+  {
+   "axis": "z",
+   "off": 2.0,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 670.0
+  },
+  {
+   "axis": "z",
+   "off": 3.0,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 720.0
+  },
+  {
+   "axis": "y",
+   "off": 1.0,
+   "coupler": true,
+   "push": 23.0,
+   "home": true,
+   "press": 605.0
+  },
+  {
+   "axis": "y",
+   "off": 2.0,
+   "coupler": true,
+   "push": 150.0,
+   "home": true,
+   "press": 601.0
+  },
+  {
+   "axis": "y",
+   "off": 3.0,
+   "coupler": true,
+   "push": 150.0,
+   "home": true,
+   "press": 635.0
+  },
+  {
+   "axis": "y",
+   "off": 4.0,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 623.0
+  },
+  {
+   "axis": "pitch",
+   "off": -1.0,
+   "coupler": true,
+   "push": 25.0,
+   "home": true,
+   "press": 709.0
+  },
+  {
+   "axis": "pitch",
+   "off": 0.5,
+   "coupler": true,
+   "push": 24.0,
+   "home": true,
+   "press": 680.0
+  },
+  {
+   "axis": "pitch",
+   "off": 1.0,
+   "coupler": true,
+   "push": 25.0,
+   "home": true,
+   "press": 725.0
+  },
+  {
+   "axis": "pitch",
+   "off": 1.5,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 767.0
+  },
+  {
+   "axis": "roll",
+   "off": 1.0,
+   "coupler": true,
+   "push": 33.0,
+   "home": true,
+   "press": 648.0
+  },
+  {
+   "axis": "roll",
+   "off": 2.0,
+   "coupler": true,
+   "push": 150.0,
+   "home": true,
+   "press": 2500.0
+  },
+  {
+   "axis": "roll",
+   "off": 3.0,
+   "coupler": false,
+   "push": 150.0,
+   "home": true,
+   "press": 1060.0
+  },
+  {
+   "axis": "yaw",
+   "off": 0.5,
+   "coupler": true,
+   "push": 24.0,
+   "home": true,
+   "press": 593.0
+  },
+  {
+   "axis": "yaw",
+   "off": 1.0,
+   "coupler": true,
+   "push": 25.0,
+   "home": true,
+   "press": 607.0
+  },
+  {
+   "axis": "yaw",
+   "off": 1.5,
+   "coupler": false,
+   "push": 150.0,
+   "home": false,
+   "press": 2500.0
+  },
+  {
+   "axis": "gap",
+   "off": 3.0,
+   "coupler": true,
+   "push": 21.0,
+   "home": true,
+   "press": 611.0
+  },
+  {
+   "axis": "gap",
+   "off": 20.0,
+   "coupler": true,
+   "push": 21.0,
+   "home": true,
+   "press": 623.0
+  }
+ ],
+ "largest_offsets": [
+  {
+   "what": "connector",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 5.06
+  },
+  {
+   "what": "connector",
+   "axis": "z",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 5.25
+  },
+  {
+   "what": "connector",
+   "axis": "y",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 7.94
+  },
+  {
+   "what": "connector",
+   "axis": "pitch",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 2.81
+  },
+  {
+   "what": "connector",
+   "axis": "pitch",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 2.66
+  },
+  {
+   "what": "connector",
+   "axis": "roll",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 4.36
+  },
+  {
+   "what": "connector",
+   "axis": "yaw",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 0.94
+  },
+  {
+   "what": "connector",
+   "axis": "gap",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 19.84
+  },
+  {
+   "what": "bottom",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.38
+  },
+  {
+   "what": "bottom",
+   "axis": "z",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 2.56
+  },
+  {
+   "what": "bottom",
+   "axis": "y",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 3.81
+  },
+  {
+   "what": "bottom",
+   "axis": "pitch",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.19
+  },
+  {
+   "what": "bottom",
+   "axis": "pitch",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.16
+  },
+  {
+   "what": "bottom",
+   "axis": "roll",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 0.75
+  },
+  {
+   "what": "bottom",
+   "axis": "yaw",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.5
+  },
+  {
+   "what": "bottom",
+   "axis": "gap",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 19.84
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.5
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 2.56
+  },
+  {
+   "what": "top",
+   "axis": "y",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 3.75
+  },
+  {
+   "what": "top",
+   "axis": "pitch",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.19
+  },
+  {
+   "what": "top",
+   "axis": "pitch",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.16
+  },
+  {
+   "what": "top",
+   "axis": "roll",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 2.25
+  },
+  {
+   "what": "top",
+   "axis": "yaw",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 1.62
+  },
+  {
+   "what": "top",
+   "axis": "gap",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 19.84
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": true,
+   "over": {},
+   "largest": 1.38
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": -1,
+   "stiff": true,
+   "over": {},
+   "largest": 2.19
+  },
+  {
+   "what": "top",
+   "axis": "y",
+   "sign": 1,
+   "stiff": true,
+   "over": {},
+   "largest": 2.44
+  },
+  {
+   "what": "top",
+   "axis": "yaw",
+   "sign": 1,
+   "stiff": true,
+   "over": {},
+   "largest": 1.22
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {
+    "edge": 1.0
+   },
+   "largest": 0.75
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {
+    "edge": 3.0
+   },
+   "largest": 2.19
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {
+    "play": 0.3
+   },
+   "largest": 1.5
+  },
+  {
+   "what": "top",
+   "axis": "z",
+   "sign": 1,
+   "stiff": false,
+   "over": {
+    "play": 0.8
+   },
+   "largest": 1.44
+  },
+  {
+   "what": "top",
+   "axis": "far hanger",
+   "sign": 1,
+   "stiff": false,
+   "over": {},
+   "largest": 3.0
+  },
+  {
+   "what": "top",
+   "axis": "far hanger",
+   "sign": -1,
+   "stiff": false,
+   "over": {},
+   "largest": 4.88
+  }
+ ],
+ "outside_ends_at": {
+  "finished": 61,
+  "top coupler": 33,
+  "cn": 3,
+  "bottom coupler": 3
+ },
+ "more": {
+  "half_step": {
+   "press_by_step": [
+    596.7491433829122,
+    651.3439881217367
+   ]
+  },
+  "tool": {
+   "side_with_tool": 1.002160414338586,
+   "side_without": 14.400030854407849,
+   "lever_N": {
+    "ab": 31.16961935653651,
+    "cn": 40.48992916925845
+   }
+  },
+  "strength": {
+   "loose_N": 390.0,
+   "moment": 27.339115751142117
+  },
+  "order": {
+   "closes": {
+    "0.5": 0.01994607427284308,
+    "1.0": 0.02031053640533761,
+    "2.0": 105.25117726138164,
+    "3.0": 107.30799945988146
+   }
+  }
+ }
+}
