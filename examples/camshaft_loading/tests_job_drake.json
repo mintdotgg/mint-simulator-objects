@@ -1,0 +1,63 @@
+[
+ {
+  "test": "shaft weighs what asset.json says",
+  "value": 1.9479,
+  "unit": "kg",
+  "need": "1.948",
+  "ok": true
+ },
+ {
+  "test": "all eight shafts lie in their slots",
+  "value": 0.2193,
+  "unit": "mm off in height, the worst of 16 journals",
+  "need": "< 0.5",
+  "ok": true
+ },
+ {
+  "test": "nothing moves for 3 s",
+  "value": 0.0009,
+  "unit": "mm",
+  "need": "< 0.3",
+  "ok": true
+ },
+ {
+  "test": "set down straight, it is seated",
+  "value": 0.175,
+  "unit": "mm off in height, the worse end",
+  "need": "< 0.3",
+  "ok": true
+ },
+ {
+  "measured": "seated or wedged, by error across",
+  "value": {
+   "0": "seated",
+   "1": "seated",
+   "1.5": "seated",
+   "2": "seated",
+   "2.5": "seated",
+   "3": "seated",
+   "5": "seated"
+  },
+  "unit": ""
+ },
+ {
+  "measured": "seated or wedged, by error along",
+  "value": {
+   "0": "seated",
+   "1": "seated",
+   "1.5": "seated",
+   "2": "seated",
+   "2.5": "wedged",
+   "3": "wedged",
+   "5": "wedged"
+  },
+  "unit": ""
+ },
+ {
+  "test": "5 mm too far along, it wedges",
+  "value": 5.0,
+  "unit": "mm of error",
+  "need": "not seated",
+  "ok": true
+ }
+]

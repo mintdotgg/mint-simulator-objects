@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="camshaft_fixture">
+  <material name="aluminium">
+    <color rgba="0.8352941 0.8470588 0.854902 1"/>
+  </material>
+  <material name="brass">
+    <color rgba="0.7843137 0.6352941 0.2901961 1"/>
+  </material>
+  <material name="steel_hard">
+    <color rgba="0.227451 0.2392157 0.2588235 1"/>
+  </material>
+  <material name="steel_zinc">
+    <color rgba="0.6666667 0.6901961 0.7098039 1"/>
+  </material>
+  <link name="fixture">
+    <inertial>
+      <origin xyz="0.004356917 1.504063e-20 0.02133281" rpy="0 0 0"/>
+      <mass value="7.208491"/>
+      <inertia ixx="0.02236311" ixy="-3.388132e-20" ixz="-0.0008805414" iyy="0.1454394" iyz="-2.646978e-22" izz="0.1604589"/>
+    </inertial>
+    <visual name="fixture__aluminium">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fixture__aluminium.obj"/>
+      </geometry>
+      <material name="aluminium"/>
+    </visual>
+    <visual name="fixture__steel_hard">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fixture__steel_hard.obj"/>
+      </geometry>
+      <material name="steel_hard"/>
+    </visual>
+    <visual name="fixture__steel_zinc">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fixture__steel_zinc.obj"/>
+      </geometry>
+      <material name="steel_zinc"/>
+    </visual>
+    <visual name="fixture__brass">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fixture__brass.obj"/>
+      </geometry>
+      <material name="brass"/>
+    </visual>
+    <collision name="fixture_col0">
+      <origin xyz="0 0 0.01" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.48 0.2 0.02"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col1">
+      <origin xyz="-0.1505 0 0.05125" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.018 0.06 0.0625"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/fixture_hull2.obj"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/fixture_hull3.obj"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col4">
+      <origin xyz="-0.1505 -0.045 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.03 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col6">
+      <origin xyz="-0.1505 0.045 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.03 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col8">
+      <origin xyz="0.1135 0 0.05125" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.018 0.06 0.0625"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col9">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/fixture_hull9.obj"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col10">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="collision/fixture_hull10.obj"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col11">
+      <origin xyz="0.1135 -0.045 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.03 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col13">
+      <origin xyz="0.1135 0.045 0.025" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.04 0.03 0.01"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col15">
+      <origin xyz="0.1765 0 0.05" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.008 0.044 0.06"/>
+      </geometry>
+    </collision>
+    <collision name="fixture_col16">
+      <origin xyz="0.2005 0 0.05" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.008 0.044 0.06"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

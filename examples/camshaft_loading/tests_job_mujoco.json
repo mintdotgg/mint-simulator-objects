@@ -1,0 +1,132 @@
+[
+ {
+  "test": "shaft weighs what asset.json says",
+  "value": 1.9479,
+  "unit": "kg",
+  "need": "1.948",
+  "ok": true
+ },
+ {
+  "test": "all eight shafts lie in their slots",
+  "value": 0.0075,
+  "unit": "mm off in height, the worst of 16 journals",
+  "need": "< 0.5",
+  "ok": true
+ },
+ {
+  "test": "nothing moves for 3 s",
+  "value": 0.0005,
+  "unit": "mm or mrad",
+  "need": "< 0.3",
+  "ok": true
+ },
+ {
+  "test": "one shaft lifts out",
+  "value": 96.6667,
+  "unit": "mm in 1 s",
+  "need": "> 90",
+  "ok": true
+ },
+ {
+  "test": "it comes out without catching",
+  "value": 1.1971,
+  "unit": "times its weight, the largest pull",
+  "need": "< 1.35",
+  "ok": true
+ },
+ {
+  "test": "its neighbours stay",
+  "value": 0.0004,
+  "unit": "mm",
+  "need": "< 0.2",
+  "ok": true
+ },
+ {
+  "test": "set down straight, it is seated",
+  "value": 0.0064,
+  "unit": "mm off in height, the worse end",
+  "need": "< 0.3",
+  "ok": true
+ },
+ {
+  "test": "20 N along the shaft move it",
+  "value": 1.056,
+  "unit": "mm",
+  "need": "< 2.2, the play of the fixture",
+  "ok": true
+ },
+ {
+  "test": "10 N across move it",
+  "value": 0.5075,
+  "unit": "mm",
+  "need": "< 1.1, the play of the fixture",
+  "ok": true
+ },
+ {
+  "measured": "largest error along the shaft that still seats",
+  "value": 1,
+  "unit": "mm"
+ },
+ {
+  "measured": "largest turn that still seats",
+  "value": 2,
+  "unit": "degrees"
+ },
+ {
+  "measured": "seated or wedged, by error across",
+  "value": {
+   "0": "seated",
+   "0.5": "seated",
+   "1": "seated",
+   "1.5": "seated",
+   "2": "seated",
+   "2.5": "seated",
+   "3": "seated",
+   "4": "seated",
+   "5": "seated"
+  },
+  "unit": ""
+ },
+ {
+  "measured": "seated or wedged, by error along",
+  "value": {
+   "0": "seated",
+   "0.5": "seated",
+   "1": "seated",
+   "1.5": "wedged",
+   "2": "wedged",
+   "2.5": "wedged",
+   "3": "wedged",
+   "4": "wedged",
+   "5": "wedged"
+  },
+  "unit": ""
+ },
+ {
+  "measured": "seated or wedged, by turn in degrees",
+  "value": {
+   "0": "seated",
+   "0.25": "seated",
+   "0.5": "seated",
+   "0.75": "seated",
+   "1": "seated",
+   "1.5": "seated",
+   "2": "seated"
+  },
+  "unit": ""
+ },
+ {
+  "test": "5 mm too far along, it wedges",
+  "value": 5.0,
+  "unit": "mm of error",
+  "need": "not seated",
+  "ok": true
+ },
+ {
+  "test": "deepest overlap of two shapes",
+  "value": 0.1709,
+  "unit": "mm, in all runs",
+  "need": "< 0.4",
+  "ok": true
+ }
+]

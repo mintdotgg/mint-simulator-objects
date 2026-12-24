@@ -1,0 +1,22 @@
+[
+ {
+  "name": "bowl",
+  "shapes": 218,
+  "kinds": {
+   "box": 217,
+   "cylinder": 1,
+   "capsule": 0
+  },
+  "mass_kg": 0.3275
+ },
+ {
+  "name": "mug",
+  "shapes": 43,
+  "kinds": {
+   "box": 32,
+   "cylinder": 1,
+   "capsule": 10
+  },
+  "mass_kg": 0.2917
+ }
+]

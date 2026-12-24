@@ -1,0 +1,50 @@
+<mujoco model="camshaft_fixture">
+  <compiler angle="radian" meshdir="meshes" texturedir="textures" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/>
+    </default>
+    <joint solreflimit="0.004 1" solimplimit="0.95 0.995 0.0005" solreffriction="0.004 1" solimpfriction="0.99 0.999 0.0001"/>
+    <default class="collision">
+      <geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/>
+    </default>
+  </default>
+  <asset>
+    <material name="aluminium" specular="0.5" shininess="0.67" metallic="1" roughness="0.33" rgba="0.8352941 0.8470588 0.854902 1"/>
+    <material name="steel_hard" specular="0.5" shininess="0.64" metallic="0.6" roughness="0.36" rgba="0.227451 0.2392157 0.2588235 1"/>
+    <material name="steel_zinc" specular="0.5" shininess="0.64" metallic="0.95" roughness="0.36" rgba="0.6666667 0.6901961 0.7098039 1"/>
+    <material name="brass" specular="0.5" shininess="0.72" metallic="1" roughness="0.28" rgba="0.7843137 0.6352941 0.2901961 1"/>
+    <mesh name="fixture__aluminium" file="fixture__aluminium.obj" inertia="shell"/>
+    <mesh name="fixture__steel_hard" file="fixture__steel_hard.obj" inertia="shell"/>
+    <mesh name="fixture__steel_zinc" file="fixture__steel_zinc.obj" inertia="shell"/>
+    <mesh name="fixture__brass" file="fixture__brass.obj" inertia="shell"/>
+    <mesh name="fixture_hull2" vertex="-0.1595 -0.013 0.082 -0.1595 -0.013 0.1035 -0.1595 -0.0145 0.105 -0.1595 -0.03 0.105 -0.1595 -0.03 0.082 -0.1415 -0.013 0.082 -0.1415 -0.013 0.1035 -0.1415 -0.0145 0.105 -0.1415 -0.03 0.105 -0.1415 -0.03 0.082"/>
+    <mesh name="fixture_hull3" vertex="-0.1595 0.013 0.082 -0.1595 0.013 0.1035 -0.1595 0.0145 0.105 -0.1595 0.03 0.105 -0.1595 0.03 0.082 -0.1415 0.013 0.082 -0.1415 0.013 0.1035 -0.1415 0.0145 0.105 -0.1415 0.03 0.105 -0.1415 0.03 0.082"/>
+    <mesh name="fixture_hull9" vertex="0.1045 -0.013 0.082 0.1045 -0.013 0.1035 0.1045 -0.0145 0.105 0.1045 -0.03 0.105 0.1045 -0.03 0.082 0.1225 -0.013 0.082 0.1225 -0.013 0.1035 0.1225 -0.0145 0.105 0.1225 -0.03 0.105 0.1225 -0.03 0.082"/>
+    <mesh name="fixture_hull10" vertex="0.1045 0.013 0.082 0.1045 0.013 0.1035 0.1045 0.0145 0.105 0.1045 0.03 0.105 0.1045 0.03 0.082 0.1225 0.013 0.082 0.1225 0.013 0.1035 0.1225 0.0145 0.105 0.1225 0.03 0.105 0.1225 0.03 0.082"/>
+  </asset>
+  <worldbody>
+    <body name="fixture" pos="0 0 0">
+      <inertial pos="0.004356917 1.504063e-20 0.02133281" mass="7.208491" fullinertia="0.02236311 0.1454394 0.1604589 -3.388132e-20 -0.0008805414 -2.646978e-22"/>
+      <freejoint name="camshaft_fixture_free"/>
+      <geom mesh="fixture__aluminium" material="aluminium" class="visual"/>
+      <geom mesh="fixture__steel_hard" material="steel_hard" class="visual"/>
+      <geom mesh="fixture__steel_zinc" material="steel_zinc" class="visual"/>
+      <geom mesh="fixture__brass" material="brass" class="visual"/>
+      <geom name="fixture_col0" friction="0.45 0.005 0.0001" type="box" size="0.24 0.1 0.01" pos="0 0 0.01" class="collision"/>
+      <geom name="fixture_col1" friction="0.25 0.005 0.0001" type="box" size="0.009 0.03 0.03125" pos="-0.1505 0 0.05125" class="collision"/>
+      <geom name="fixture_col2" friction="0.25 0.005 0.0001" type="mesh" mesh="fixture_hull2" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="fixture_col3" friction="0.25 0.005 0.0001" type="mesh" mesh="fixture_hull3" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="fixture_col4" friction="0.25 0.005 0.0001" type="box" size="0.02 0.015 0.005" pos="-0.1505 -0.045 0.025" class="collision"/>
+      <geom name="fixture_col6" friction="0.25 0.005 0.0001" type="box" size="0.02 0.015 0.005" pos="-0.1505 0.045 0.025" class="collision"/>
+      <geom name="fixture_col8" friction="0.25 0.005 0.0001" type="box" size="0.009 0.03 0.03125" pos="0.1135 0 0.05125" class="collision"/>
+      <geom name="fixture_col9" friction="0.25 0.005 0.0001" type="mesh" mesh="fixture_hull9" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="fixture_col10" friction="0.25 0.005 0.0001" type="mesh" mesh="fixture_hull10" pos="0 0 0" quat="1 0 0 0" class="collision"/>
+      <geom name="fixture_col11" friction="0.25 0.005 0.0001" type="box" size="0.02 0.015 0.005" pos="0.1135 -0.045 0.025" class="collision"/>
+      <geom name="fixture_col13" friction="0.25 0.005 0.0001" type="box" size="0.02 0.015 0.005" pos="0.1135 0.045 0.025" class="collision"/>
+      <geom name="fixture_col15" friction="0.25 0.005 0.0001" type="box" size="0.004 0.022 0.03" pos="0.1765 0 0.05" class="collision"/>
+      <geom name="fixture_col16" friction="0.25 0.005 0.0001" type="box" size="0.004 0.022 0.03" pos="0.2005 0 0.05" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

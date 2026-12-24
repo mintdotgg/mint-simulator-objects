@@ -31,6 +31,14 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 <td width="50%"><img src="examples/isaac_doors.webp" width="100%" alt="256 navy doors in white frames: their levers turn one after another and the doors swing open in a wave"></td>
 <td width="50%">256 entry doors in Isaac Lab. Each one is pulled from the start and stays shut until its own lever turns. Every door and lever moves as simulated. The picture was rendered afterwards, with the doors closer together. <a href="examples/isaac_lab_doors.py"><code>examples/isaac_lab_doors.py</code></a> runs 1,024 at once.</td>
 </tr>
+<tr>
+<td width="50%"><a href="examples/camshaft_loading"><img src="examples/camshaft_loading/camshaft_loading.webp" width="100%" alt="A robot arm lifts a camshaft out of a tray of eight, turns to a conveyor and sets it down in a fixture"></a></td>
+<td width="50%">A job from an engine plant, in three parts made for it: a <a href="examples/camshaft_loading">camshaft, its tray and the fixture on the conveyor</a>, tested in MuJoCo and Drake. Up to 1 mm too far along, the shaft drops in. At 2.5 mm it wedges.</td>
+</tr>
+<tr>
+<td width="50%"><a href="examples/bowl_and_mug"><img src="examples/bowl_and_mug/bowl_and_mug.jpg" width="100%" alt="Left: a cream bowl and a blue mug. Right: the same two, shown as the coloured collision shapes they are made of"></a></td>
+<td width="50%">A <a href="examples/bowl_and_mug">bowl and a mug that are really hollow</a>, made of 218 and 43 simple shapes that are at most 0.51 mm off the true surface. The script that tiles them works for other round bowls, cups and pots too.</td>
+</tr>
 </table>
 
 A Franka Panda from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) plugs in the plug and loads two cells into

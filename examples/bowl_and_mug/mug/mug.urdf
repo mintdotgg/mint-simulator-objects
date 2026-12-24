@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="mug">
+  <link name="mug">
+    <inertial>
+      <origin xyz="0.003338016 8.787937e-18 0.03962683" rpy="0 0 0"/>
+      <mass value="0.2917249"/>
+      <inertia ixx="0.0004486863" ixy="7.003699e-22" ixz="-9.127426e-06" iyy="0.0005037102" iyz="-4.982014e-14" izz="0.0004311717"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mug.obj"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0025" rpy="0 -0 0"/>
+      <geometry>
+        <cylinder radius="0.0406" length="0.005"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03890603 0 0.0498" rpy="0 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03815846 0.007590189 0.0498" rpy="0.1963495 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03594448 0.01488869 0.0498" rpy="0.3926991 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03234918 0.02161503 0.0498" rpy="0.5890486 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.02751072 0.02751072 0.0498" rpy="0.7853982 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.02161503 0.03234918 0.0498" rpy="0.9817477 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.01488869 0.03594448 0.0498" rpy="1.178097 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.007590189 0.03815846 0.0498" rpy="1.374447 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="2.382307e-18 0.03890603 0.0498" rpy="1.570796 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.007590189 0.03815846 0.0498" rpy="1.767146 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.01488869 0.03594448 0.0498" rpy="1.963495 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02161503 0.03234918 0.0498" rpy="2.159845 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02751072 0.02751072 0.0498" rpy="2.356194 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03234918 0.02161503 0.0498" rpy="2.552544 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03594448 0.01488869 0.0498" rpy="2.748894 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03815846 0.007590189 0.0498" rpy="2.945243 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03890603 4.764614e-18 0.0498" rpy="3.141593 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03815846 -0.007590189 0.0498" rpy="-2.945243 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03594448 -0.01488869 0.0498" rpy="-2.748894 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.03234918 -0.02161503 0.0498" rpy="-2.552544 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02751072 -0.02751072 0.0498" rpy="-2.356194 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02161503 -0.03234918 0.0498" rpy="-2.159845 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.01488869 -0.03594448 0.0498" rpy="-1.963495 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.007590189 -0.03815846 0.0498" rpy="-1.767146 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-7.146921e-18 -0.03890603 0.0498" rpy="-1.570796 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.007590189 -0.03815846 0.0498" rpy="-1.374447 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.01488869 -0.03594448 0.0498" rpy="-1.178097 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.02161503 -0.03234918 0.0498" rpy="-0.9817477 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.02751072 -0.02751072 0.0498" rpy="-0.7853982 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03234918 -0.02161503 0.0498" rpy="-0.5890486 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03594448 -0.01488869 0.0498" rpy="-0.3926991 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.03815846 -0.007590189 0.0498" rpy="-0.1963495 -1.570796 0"/>
+      <geometry>
+        <box size="0.0904 0.008076295 0.004"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.04641728 -0 0.02404562" rpy="0 1.364681 0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.009025607"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0547414 -0 0.02692929" rpy="0 1.105784 0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.008741915"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06170759 -0 0.03171688" rpy="0 0.8247638 0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.008331734"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06671493 -0 0.03799538" rpy="0 0.5138819 0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.007925664"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06933145 0 0.04522319" rpy="0 0.1751995 0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.007671046"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06933145 0 0.05277681" rpy="0 -0.1751995 -0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.007671046"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06671493 0 0.06000462" rpy="0 -0.5138819 -0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.007925664"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06170759 0 0.06628312" rpy="0 -0.8247638 -0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.008331734"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0547414 0 0.07107071" rpy="0 -1.105784 -0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.008741915"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.04641728 0 0.07395438" rpy="0 -1.364681 -0"/>
+      <geometry>
+        <capsule radius="0.005" length="0.009025607"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

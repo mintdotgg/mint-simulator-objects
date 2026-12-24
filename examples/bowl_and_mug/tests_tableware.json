@@ -1,0 +1,96 @@
+[
+ {
+  "test": "bowl: collision surface against the true one, the worst of 120,000 points",
+  "value": 0.5117,
+  "unit": "mm",
+  "need": "< 0.6",
+  "ok": true
+ },
+ {
+  "measured": "bowl: average distance",
+  "value": 0.158,
+  "unit": "mm"
+ },
+ {
+  "test": "mug: collision surface against the true one, the worst of 228,075 points",
+  "value": 0.4,
+  "unit": "mm",
+  "need": "< 0.6",
+  "ok": true
+ },
+ {
+  "measured": "mug: average distance",
+  "value": 0.085,
+  "unit": "mm"
+ },
+ {
+  "test": "the bowl stands level",
+  "value": 0.0,
+  "unit": "degrees",
+  "need": "< 0.1",
+  "ok": true
+ },
+ {
+  "test": "the bowl stands on its foot",
+  "value": -0.0002,
+  "unit": "mm above the table",
+  "need": "within 0.1",
+  "ok": true
+ },
+ {
+  "test": "the bowl stands still for 5 s",
+  "value": 0.0,
+  "unit": "mm or mrad",
+  "need": "< 0.1",
+  "ok": true
+ },
+ {
+  "test": "the mug stands level",
+  "value": 0.001,
+  "unit": "degrees",
+  "need": "< 0.1",
+  "ok": true
+ },
+ {
+  "test": "the mug stands on its foot",
+  "value": -0.0043,
+  "unit": "mm above the table",
+  "need": "within 0.1",
+  "ok": true
+ },
+ {
+  "test": "the mug stands still for 5 s",
+  "value": 0.0,
+  "unit": "mm or mrad",
+  "need": "< 0.1",
+  "ok": true
+ },
+ {
+  "test": "a marble let go at the rim ends on the floor of the bowl",
+  "value": -0.0132,
+  "unit": "mm above it",
+  "need": "within 0.6",
+  "ok": true
+ },
+ {
+  "test": "forty balls stay in the bowl",
+  "value": 40.0,
+  "unit": "of 40",
+  "need": "40",
+  "ok": true
+ },
+ {
+  "test": "forty balls stay in the mug",
+  "value": 40.0,
+  "unit": "of 40",
+  "need": "40",
+  "ok": true
+ },
+ {
+  "test": "the mug hangs on a hook by its handle",
+  "value": 305.9539,
+  "unit": "mm above the floor",
+  "need": "> 200",
+  "ok": true
+ }
+]
