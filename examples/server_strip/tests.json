@@ -803,7 +803,7 @@
    "ok": true
   },
   {
-   "test": "the whole job in order, by the rule in the post: stages done",
+   "test": "the whole job in order, by one rule: stages done",
    "worst": 5.0,
    "all_seeds": [
     5.0,
@@ -817,7 +817,7 @@
    "ok": true
   },
   {
-   "test": "the whole job in order, by the rule in the post: largest move of a part before its turn",
+   "test": "the whole job in order, by one rule: largest move of a part before its turn",
    "worst": 0.001,
    "all_seeds": [
     0.001,
