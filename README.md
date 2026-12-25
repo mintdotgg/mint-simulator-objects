@@ -9,7 +9,7 @@ All 33 USD files also pass NVIDIA's SimReady validator, profile `Robotics-Prop` 
 runtime benchmark in Isaac Sim 6.2: 753 of 768 tests pass, and [the other 15 are listed](https://huggingface.co/datasets/mintgg/simready-assets/blob/main/nvidia_benchmark.md).
 In Isaac Lab, [one script](examples/isaac_lab_doors.py) runs 1,024 of the doors at once.
 
-Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
+Free for anything, including commercial work ([CC0](LICENSE)). No credit needed. One exception: the shapes in [examples/ycb_hollow](examples/ycb_hollow) follow the YCB scans and are CC BY 4.0.
 
 **[Pull the doors and drawers in your browser](https://mintdotgg.github.io/mint-simulator-objects/).** It is real MuJoCo physics on these very files, with nothing to install.
 

@@ -1,0 +1,132 @@
+{
+ "mujoco": "4.2.0",
+ "tolerance_mm": 0.5,
+ "tests": [
+  {
+   "test": "mug: collision surface against the true one (145 shapes)",
+   "value": "mean 0.215, sticks out 0.636, lies inside 0.497 mm",
+   "unit": "",
+   "need": "mean under 0.25, worst under 0.7 mm",
+   "ok": true
+  },
+  {
+   "test": "mug: touches reported at 1,000 places with the fingertip 1 mm away, 0.5 mm away, 0.5 mm deep",
+   "value": "0, 8, 1000",
+   "unit": "",
+   "need": "0, under 20, 1000",
+   "ok": true
+  },
+  {
+   "test": "mug: mass, centre of mass above the floor and off the axis",
+   "value": "118 g, 37.9 mm, 4.9 mm",
+   "unit": "",
+   "need": "the published mass, a possible inertia",
+   "ok": true
+  },
+  {
+   "test": "mug: stands still for 4 s",
+   "value": "0.000 mm, 0.000 deg",
+   "unit": "",
+   "need": "under 0.1 mm and 0.1 deg",
+   "ok": true
+  },
+  {
+   "test": "mug: a ball of 20 mm dropped in at 8 places rolls to its floor",
+   "value": "8 of 8, gap to the true surface -0.27 to -0.24 mm",
+   "unit": "",
+   "need": "8 of 8, within 0.7 mm",
+   "ok": true
+  },
+  {
+   "test": "mug: a fingertip pushed on with 10 N for 1 s at 60 places does not pass through the wall",
+   "value": "0 went through, deepest 2.47 mm",
+   "unit": "",
+   "need": "none, under 3 mm deep once it has settled",
+   "ok": true
+  },
+  {
+   "test": "mug: OpenUSD file has the same shapes in the same places",
+   "value": "145 of 145, 0.0000 mm apart, 118 g",
+   "unit": "",
+   "need": "all, under 0.001 mm",
+   "ok": true
+  },
+  {
+   "test": "bowl: collision surface against the true one (167 shapes)",
+   "value": "mean 0.209, sticks out 0.493, lies inside 0.488 mm",
+   "unit": "",
+   "need": "mean under 0.25, worst under 0.7 mm",
+   "ok": true
+  },
+  {
+   "test": "bowl: touches reported at 1,000 places with the fingertip 1 mm away, 0.5 mm away, 0.5 mm deep",
+   "value": "0, 1, 1000",
+   "unit": "",
+   "need": "0, under 20, 1000",
+   "ok": true
+  },
+  {
+   "test": "bowl: mass, centre of mass above the floor and off the axis",
+   "value": "147 g, 26.7 mm, 0.0 mm",
+   "unit": "",
+   "need": "the published mass, a possible inertia",
+   "ok": true
+  },
+  {
+   "test": "bowl: stands still for 4 s",
+   "value": "0.000 mm, 0.000 deg",
+   "unit": "",
+   "need": "under 0.1 mm and 0.1 deg",
+   "ok": true
+  },
+  {
+   "test": "bowl: a ball of 20 mm dropped in at 8 places rolls to its floor",
+   "value": "8 of 8, gap to the true surface -0.03 to -0.02 mm",
+   "unit": "",
+   "need": "8 of 8, within 0.7 mm",
+   "ok": true
+  },
+  {
+   "test": "bowl: a fingertip pushed on with 10 N for 1 s at 60 places does not pass through the wall",
+   "value": "0 went through, deepest 2.55 mm",
+   "unit": "",
+   "need": "none, under 3 mm deep once it has settled",
+   "ok": true
+  },
+  {
+   "test": "bowl: OpenUSD file has the same shapes in the same places",
+   "value": "167 of 167, 0.0005 mm apart, 147 g",
+   "unit": "",
+   "need": "all, under 0.001 mm",
+   "ok": true
+  },
+  {
+   "test": "mug: thickest finger that fits through the handle without a touch",
+   "value": 21.5,
+   "unit": "mm",
+   "need": "within 0.8 mm of the true opening, 21.4 mm",
+   "ok": true
+  },
+  {
+   "test": "mug: hangs by its handle on a rod of 10 mm for 10 s",
+   "value": "moved 73 mm, still touching True, deepest contact 0.11 mm",
+   "unit": "",
+   "need": "still on the rod, contact under 1 mm deep",
+   "ok": true
+  },
+  {
+   "test": "mug: a gripper with one tip inside and two outside (12 N) lifts it 100 mm and holds it 3.5 s",
+   "value": "5 of 5 grasps, moved in the grip at most 0.95 mm, tipped 8.1 deg",
+   "unit": "",
+   "need": "5 of 5, under 3 mm",
+   "ok": true
+  },
+  {
+   "test": "bowl: a gripper with one tip inside and two outside (12 N) lifts it 100 mm and holds it 3.5 s",
+   "value": "5 of 5 grasps, moved in the grip at most 0.49 mm, tipped 9.6 deg",
+   "unit": "",
+   "need": "5 of 5, under 3 mm",
+   "ok": true
+  }
+ ]
+}
