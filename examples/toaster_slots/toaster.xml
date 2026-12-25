@@ -1,0 +1,96 @@
+<mujoco model="toaster">
+<!-- made by toaster.py; metres; origin: middle of the toaster on the table, slots along X, lever at +X -->
+<compiler angle="radian" meshdir="meshes" autolimits="true"/>
+<option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+<default>
+<default class="look"><geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/></default>
+<default class="contact"><geom group="3" condim="4" solref="0.004 1" solimp="0.95 0.99 0.001" rgba="0.2 0.6 1 0.35" mass="0"/></default>
+</default>
+<asset>
+<material name="white" rgba="0.90 0.90 0.88 1" specular="0.3" shininess="0.4"/>
+<material name="grey" rgba="0.62 0.64 0.65 1" specular="0.3" shininess="0.4"/>
+<material name="dark" rgba="0.05 0.05 0.055 1" specular="0.3" shininess="0.4"/>
+<material name="wire" rgba="0.55 0.55 0.56 1" specular="0.3" shininess="0.4"/>
+<material name="rubber" rgba="0.1 0.1 0.1 1" specular="0.3" shininess="0.4"/>
+<material name="crust" rgba="0.60 0.34 0.13 1" specular="0.3" shininess="0.4"/>
+<material name="crumb" rgba="0.93 0.84 0.66 1" specular="0.3" shininess="0.4"/>
+<material name="wood" rgba="0.80 0.66 0.47 1" specular="0.3" shininess="0.4"/>
+<mesh name="body_white" file="body_white.obj"/>
+<mesh name="body_dark" file="body_dark.obj"/>
+<mesh name="body_wire" file="body_wire.obj"/>
+<mesh name="body_grey" file="body_grey.obj"/>
+<mesh name="body_rubber" file="body_rubber.obj"/>
+<mesh name="lever_grey" file="lever_grey.obj"/>
+<mesh name="lever_wire" file="lever_wire.obj"/>
+<mesh name="slice_crumb" file="slice_crumb.obj"/>
+<mesh name="slice_crust" file="slice_crust.obj"/>
+</asset>
+<worldbody>
+<light pos="0.4 -0.6 1.2" dir="-0.3 0.45 -1" diffuse="0.7 0.7 0.7"/><light pos="-0.6 0.3 1.0" dir="0.5 -0.2 -1" diffuse="0.35 0.35 0.35" castshadow="false"/>
+<geom name="table" type="plane" size="0.6 0.4 0.01" friction="0.6 0.005 0.0001" material="wood"/>
+<body name="toaster">
+<freejoint name="toaster_free"/>
+<inertial pos="0 0 0.085" mass="1.25" diaginertia="0.0057187 0.0098854 0.0088542"/>
+<geom class="look" mesh="body_white" material="white"/>
+<geom class="look" mesh="body_dark" material="dark"/>
+<geom class="look" mesh="body_wire" material="wire"/>
+<geom class="look" mesh="body_grey" material="grey"/>
+<geom class="look" mesh="body_rubber" material="rubber"/>
+<geom type="box" pos="0 0 0.017" size="0.111 0.067 0.005" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="cylinder" pos="-0.092 -0.05 0.006" size="0.011 0.006" class="contact" friction="0.9 0.005 0.0001"/>
+<geom type="cylinder" pos="-0.092 0.05 0.006" size="0.011 0.006" class="contact" friction="0.9 0.005 0.0001"/>
+<geom type="cylinder" pos="0.092 -0.05 0.006" size="0.011 0.006" class="contact" friction="0.9 0.005 0.0001"/>
+<geom type="cylinder" pos="0.092 0.05 0.006" size="0.011 0.006" class="contact" friction="0.9 0.005 0.0001"/>
+<geom type="box" pos="-0.09875 0 0.096" size="0.02625 0.061 0.084" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="box" pos="0.09875 0 0.096" size="0.02625 0.061 0.084" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="box" pos="0 -0.062 0.096" size="0.0725 0.013 0.084" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="box" pos="0 0.062 0.096" size="0.0725 0.013 0.084" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="box" pos="0 0 0.172" size="0.0725 0.005 0.008" class="contact" friction="0.4 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 -0.049 0.175 0.0725 -0.049 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 -0.049 0.175 -0.0725 -0.005 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 -0.0457033 0.167473" size="0.0725 0.003 0.00711073" quat="0.996099 0.0882395 0 0" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 -0.0445 0.0975" size="0.0725 0.003 0.0635" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="-0.0705 -0.027 0.1045" size="0.003 0.022 0.0705" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 -0.005 0.175 0.0725 -0.005 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="0.0725 -0.049 0.175 0.0725 -0.005 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 -0.00829672 0.167473" size="0.0725 0.003 0.00711073" quat="0.996099 -0.0882395 0 0" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 -0.0095 0.0975" size="0.0725 0.003 0.0635" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0.0705 -0.027 0.1045" size="0.003 0.022 0.0705" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 0.005 0.175 0.0725 0.005 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 0.005 0.175 -0.0725 0.049 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 0.00829672 0.167473" size="0.0725 0.003 0.00711073" quat="0.996099 0.0882395 0 0" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 0.0095 0.0975" size="0.0725 0.003 0.0635" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="-0.0705 0.027 0.1045" size="0.003 0.022 0.0705" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="-0.0725 0.049 0.175 0.0725 0.049 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="capsule" fromto="0.0725 0.005 0.175 0.0725 0.049 0.175" size="0.005" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 0.0457033 0.167473" size="0.0725 0.003 0.00711073" quat="0.996099 -0.0882395 0 0" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 0.0445 0.0975" size="0.0725 0.003 0.0635" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0.0705 0.027 0.1045" size="0.003 0.022 0.0705" class="contact" friction="0.5 0.005 0.0001"/>
+<geom name="magnet" type="box" pos="0.103 0 0.036" size="0.006 0.006 0.002" class="contact" contype="0" conaffinity="0"/>
+<body name="lever">
+<inertial pos="0.04 0 0.098" mass="0.09" diaginertia="0.00006 0.0004 0.0004"/>
+<joint name="lever" type="slide" axis="0 0 -1" range="0 0.06" stiffness="60.34" springref="-0.066286" damping="10" frictionloss="0.2" armature="0.01" solreflimit="0.004 1" solimplimit="0.95 0.99 0.0005"/>
+<geom class="look" mesh="lever_grey" material="grey"/>
+<geom class="look" mesh="lever_wire" material="wire"/>
+<geom type="box" pos="0 -0.027 0.094" size="0.0645 0.007 0.004" class="contact" friction="0.5 0.005 0.0001"/>
+<geom type="box" pos="0 0.027 0.094" size="0.0645 0.007 0.004" class="contact" friction="0.5 0.005 0.0001"/>
+<geom name="lever_knob" type="box" pos="0.138 0 0.12" size="0.011 0.022 0.007" class="contact" friction="0.5 0.005 0.0001"/>
+<body name="armature" pos="0.103 0 0.098"><geom name="armature" type="box" size="0.005 0.005 0.002" class="contact" contype="0" conaffinity="0" mass="0.004"/></body>
+</body>
+</body>
+<body name="slice" pos="-0.01 -0.2 0.007" quat="0.69631 0.69631 0.12311 0.12311">
+<freejoint name="slice_free"/>
+<inertial pos="0 0 0" mass="0.032" diaginertia="3.5107e-05 6.9312e-05 3.5107e-05"/>
+<geom class="look" mesh="slice_crumb" material="crumb"/>
+<geom class="look" mesh="slice_crust" material="crust"/>
+<geom type="box" pos="0 0 0" size="0.0505 0.0065 0.0505" class="contact" friction="0.5 0.005 0.0001" solref="0.009 2" solimp="0.2 0.8 0.006" solmix="1000"/>
+<geom type="capsule" fromto="-0.0505 0 -0.0505 0.0505 0 -0.0505" size="0.0065" class="contact" friction="0.5 0.005 0.0001" solref="0.009 2" solimp="0.2 0.8 0.006" solmix="1000"/>
+<geom type="capsule" fromto="-0.0505 0 -0.0505 -0.0505 0 0.0505" size="0.0065" class="contact" friction="0.5 0.005 0.0001" solref="0.009 2" solimp="0.2 0.8 0.006" solmix="1000"/>
+<geom type="capsule" fromto="-0.0505 0 0.0505 0.0505 0 0.0505" size="0.0065" class="contact" friction="0.5 0.005 0.0001" solref="0.009 2" solimp="0.2 0.8 0.006" solmix="1000"/>
+<geom type="capsule" fromto="0.0505 0 -0.0505 0.0505 0 0.0505" size="0.0065" class="contact" friction="0.5 0.005 0.0001" solref="0.009 2" solimp="0.2 0.8 0.006" solmix="1000"/>
+</body>
+</worldbody>
+<contact><pair geom1="magnet" geom2="armature" condim="1" solref="0.004 1" solimp="0.95 0.99 0.0005"/></contact>
+<actuator><adhesion name="magnet" body="armature" ctrlrange="0 1" gain="15"/></actuator>
+<sensor><jointpos name="lever" joint="lever"/></sensor>
+</mujoco>

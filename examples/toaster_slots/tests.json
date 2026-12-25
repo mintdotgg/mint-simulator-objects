@@ -1,0 +1,747 @@
+{
+ "mujoco": "4.2.0",
+ "runs_per_line": 1000,
+ "off_line": {
+  "slightly": {
+   "along_mm": 8,
+   "across_mm": 6,
+   "rolled_deg": 3,
+   "leaning_deg": 5,
+   "turned_deg": 4
+  },
+  "more": {
+   "along_mm": 10,
+   "across_mm": 10,
+   "rolled_deg": 4,
+   "leaning_deg": 8,
+   "turned_deg": 6
+  }
+ },
+ "straight_push_N": 0.0,
+ "edge_gives_way_mm_at_2_5_10_N": [
+  1.07,
+  1.64,
+  2.06
+ ],
+ "let_go_above_the_rim": {
+  "12 mm": {
+   "stands_on_the_carriage": 100.0,
+   "deepest_mm": 2.6
+  },
+  "50 mm": {
+   "stands_on_the_carriage": 100.0,
+   "deepest_mm": 2.9
+  },
+  "150 mm": {
+   "stands_on_the_carriage": 100.0,
+   "deepest_mm": 4.3
+  }
+ },
+ "steps_per_second": 33341,
+ "series": [
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 81.4,
+   "in_under_10N": 85.6,
+   "in_under_20N": 89.6
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 78.5,
+   "in_under_10N": 84.0,
+   "in_under_20N": 87.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 77.3,
+   "in_under_10N": 82.4,
+   "in_under_20N": 87.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 75.9,
+   "in_under_10N": 81.0,
+   "in_under_20N": 86.5
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 99.9,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 99.9,
+   "in_under_10N": 99.9,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 99.1,
+   "in_under_10N": 99.6,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 96.4,
+   "in_under_10N": 98.4,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": -0.05,
+   "lean_deg": 14.48
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": 0.02,
+   "lean_deg": 14.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": 0.01,
+   "lean_deg": 13.73
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 99.2,
+   "in_under_10N": 99.9,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": -0.04,
+   "lean_deg": 13.52
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 80.1,
+   "in_under_10N": 83.3,
+   "in_under_20N": 87.2
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 78.1,
+   "in_under_10N": 81.9,
+   "in_under_20N": 85.5
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 77.1,
+   "in_under_10N": 80.2,
+   "in_under_20N": 85.1
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 75.6,
+   "in_under_10N": 79.1,
+   "in_under_20N": 85.2
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 99.9,
+   "in_under_10N": 99.9,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 99.2,
+   "in_under_10N": 99.9,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 97.8,
+   "in_under_10N": 99.3,
+   "in_under_20N": 100.0
+  },
+  {
+   "off_line": "slightly",
+   "slot": "boxes, round slice",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 94.5,
+   "in_under_10N": 96.7,
+   "in_under_20N": 99.9
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 99.8,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": -0.05,
+   "lean_deg": 14.48
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 99.7,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": 0.02,
+   "lean_deg": 13.99
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 97.9,
+   "in_under_10N": 100.0,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": 0.01,
+   "lean_deg": 13.72
+  },
+  {
+   "off_line": "slightly",
+   "slot": "ours",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 89.0,
+   "in_under_10N": 98.6,
+   "in_under_20N": 100.0,
+   "after_letting_go_above_carriage_mm": -0.04,
+   "lean_deg": 13.54
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 43.8,
+   "in_under_10N": 51.7,
+   "in_under_20N": 57.2
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 40.3,
+   "in_under_10N": 48.1,
+   "in_under_20N": 53.0
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 39.2,
+   "in_under_10N": 45.1,
+   "in_under_20N": 51.5
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 37.7,
+   "in_under_10N": 42.0,
+   "in_under_20N": 50.7
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 85.4,
+   "in_under_10N": 89.3,
+   "in_under_20N": 94.0
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 76.8,
+   "in_under_10N": 82.8,
+   "in_under_20N": 89.9
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 69.2,
+   "in_under_10N": 75.1,
+   "in_under_20N": 87.4
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 61.8,
+   "in_under_10N": 65.9,
+   "in_under_20N": 83.0
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.1,
+   "arm": "light",
+   "in_under_5N": 94.6,
+   "in_under_10N": 96.6,
+   "in_under_20N": 98.9
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.3,
+   "arm": "light",
+   "in_under_5N": 90.5,
+   "in_under_10N": 94.4,
+   "in_under_20N": 97.4
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.5,
+   "arm": "light",
+   "in_under_5N": 83.8,
+   "in_under_10N": 89.7,
+   "in_under_20N": 94.7
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.8,
+   "arm": "light",
+   "in_under_5N": 68.6,
+   "in_under_10N": 75.4,
+   "in_under_20N": 85.4
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 42.4,
+   "in_under_10N": 47.6,
+   "in_under_20N": 53.1
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 39.9,
+   "in_under_10N": 44.0,
+   "in_under_20N": 50.0
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 38.8,
+   "in_under_10N": 41.5,
+   "in_under_20N": 48.8
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 37.6,
+   "in_under_10N": 40.1,
+   "in_under_20N": 47.6
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 76.2,
+   "in_under_10N": 84.3,
+   "in_under_20N": 91.1
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 69.6,
+   "in_under_10N": 77.4,
+   "in_under_20N": 87.1
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 64.5,
+   "in_under_10N": 70.2,
+   "in_under_20N": 84.3
+  },
+  {
+   "off_line": "more",
+   "slot": "boxes, round slice",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 59.0,
+   "in_under_10N": 62.1,
+   "in_under_20N": 80.4
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.1,
+   "arm": "stiff",
+   "in_under_5N": 84.5,
+   "in_under_10N": 94.3,
+   "in_under_20N": 97.8
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.3,
+   "arm": "stiff",
+   "in_under_5N": 75.0,
+   "in_under_10N": 88.6,
+   "in_under_20N": 96.6
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.5,
+   "arm": "stiff",
+   "in_under_5N": 64.6,
+   "in_under_10N": 81.5,
+   "in_under_20N": 92.7
+  },
+  {
+   "off_line": "more",
+   "slot": "ours",
+   "friction": 0.8,
+   "arm": "stiff",
+   "in_under_5N": 52.1,
+   "in_under_10N": 67.4,
+   "in_under_20N": 84.9
+  }
+ ],
+ "other_toasters": [
+  {
+   "width": 28,
+   "length": 130,
+   "depth": 75,
+   "cage": 26,
+   "in_under_5N": 97.5,
+   "in_under_10N": 99.7
+  },
+  {
+   "width": 30,
+   "length": 130,
+   "depth": 80,
+   "cage": 26,
+   "in_under_5N": 98.6,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 32,
+   "length": 130,
+   "depth": 78,
+   "cage": 27,
+   "in_under_5N": 99.0,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 36,
+   "length": 135,
+   "depth": 85,
+   "cage": 30,
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 38,
+   "length": 140,
+   "depth": 90,
+   "cage": 31,
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 40,
+   "length": 145,
+   "depth": 85,
+   "cage": 32,
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 34,
+   "length": 260,
+   "depth": 80,
+   "cage": 29,
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0
+  },
+  {
+   "width": 38,
+   "length": 260,
+   "depth": 90,
+   "cage": 31,
+   "in_under_5N": 100.0,
+   "in_under_10N": 100.0
+  }
+ ],
+ "round": {
+  "in": [
+   1.0,
+   1.0
+  ],
+  "half_way": [
+   -0.03,
+   -0.02
+  ],
+  "press_N": [
+   7.05,
+   7.38
+  ],
+  "held_mm": [
+   58.01,
+   58.01
+  ],
+  "top_below_rim_mm": [
+   26.52,
+   27.54
+  ],
+  "moved_mm": [
+   0.0,
+   0.01
+  ],
+  "tipped_deg": [
+   0.01,
+   0.01
+  ],
+  "up_s": [
+   0.14,
+   0.15
+  ],
+  "hop_mm": [
+   2.85,
+   6.24
+  ],
+  "stands_out_mm": [
+   28.77,
+   31.7
+  ],
+  "stands_out_before_mm": [
+   28.78,
+   31.4
+  ],
+  "lean_deg": [
+   1.82,
+   13.76
+  ],
+  "pull_N": [
+   0.47,
+   0.49
+  ],
+  "out_mm": [
+   62.81,
+   65.52
+  ],
+  "toaster_lifted_mm": [
+   -0.01,
+   -0.01
+  ]
+ },
+ "tests": [
+  {
+   "test": "slightly off line, light arm: 98 % go in under 5 N at every friction",
+   "value": 99.2,
+   "need": ">= 98",
+   "ok": true
+  },
+  {
+   "test": "slightly off line, stiff arm: 98 % go in under 10 N at every friction",
+   "value": 98.6,
+   "need": ">= 98",
+   "ok": true
+  },
+  {
+   "test": "let go, the slice stands on the carriage (mm)",
+   "value": 0.02,
+   "need": "<= 3",
+   "ok": true
+  },
+  {
+   "test": "and leans no more than its slot lets it (degrees)",
+   "value": 14.48,
+   "need": "<= 16",
+   "ok": true
+  },
+  {
+   "test": "let go up to 150 mm above the slot, it falls in and stands on the carriage (%)",
+   "value": 100.0,
+   "need": ">= 100",
+   "ok": true
+  },
+  {
+   "test": "a straight slice meets no resistance (N)",
+   "value": 0.0,
+   "need": "<= 1",
+   "ok": true
+  },
+  {
+   "test": "eight other toasters: 98 % go in under 10 N",
+   "value": 99.7,
+   "need": ">= 98",
+   "ok": true
+  },
+  {
+   "test": "rounds: every slice goes in",
+   "value": 1.0,
+   "need": ">= 1",
+   "ok": true
+  },
+  {
+   "test": "lever let go half way comes up again (mm left)",
+   "value": -0.02,
+   "need": "<= 1.5",
+   "ok": true
+  },
+  {
+   "test": "lever goes down with at most (N)",
+   "value": 7.38,
+   "need": "<= 14",
+   "ok": true
+  },
+  {
+   "test": "the toaster stays where it is (mm)",
+   "value": 0.01,
+   "need": "<= 3",
+   "ok": true
+  },
+  {
+   "test": "and does not tip (degrees)",
+   "value": 0.01,
+   "need": "<= 0.5",
+   "ok": true
+  },
+  {
+   "test": "the magnet holds the lever for 5 s (mm of 58)",
+   "value": 58.01,
+   "need": ">= 57",
+   "ok": true
+  },
+  {
+   "test": "the slice is below the rim while toasting (mm)",
+   "value": 26.52,
+   "need": ">= 10",
+   "ok": true
+  },
+  {
+   "test": "up again within (s)",
+   "value": 0.15,
+   "need": "<= 0.5",
+   "ok": true
+  },
+  {
+   "test": "the slice hops by at most (mm)",
+   "value": 6.24,
+   "need": "<= 40",
+   "ok": true
+  },
+  {
+   "test": "it stands out of the slot by at least (mm)",
+   "value": 28.77,
+   "need": ">= 22",
+   "ok": true
+  },
+  {
+   "test": "pulled out with at most (N)",
+   "value": 0.49,
+   "need": "<= 3",
+   "ok": true
+  },
+  {
+   "test": "and it is out (mm above the rim)",
+   "value": 62.81,
+   "need": ">= 10",
+   "ok": true
+  },
+  {
+   "test": "the toaster stays on the table (mm)",
+   "value": -0.01,
+   "need": "<= 1",
+   "ok": true
+  },
+  {
+   "test": "steps per second on one core",
+   "value": 33341.0,
+   "need": ">= 10000",
+   "ok": true
+  }
+ ]
+}
