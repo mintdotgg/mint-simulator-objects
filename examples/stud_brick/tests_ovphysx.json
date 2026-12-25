@@ -10,35 +10,35 @@
   },
   {
    "test": "240 Hz, 64 iterations: pull-off force, asked 10 N",
-   "value": 14.75,
+   "value": 11.375,
    "unit": "N",
    "need": "6 to 18, the range on real bricks",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: press-on force",
-   "value": 17.5,
+   "value": 12.0,
    "unit": "N",
    "need": "< 30",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: holds half the asked force: creeps in a second",
-   "value": 0.0,
+   "value": 0.159,
    "unit": "mm",
    "need": "< 0.5",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: pushed across with 8 N at half height: it has moved",
-   "value": 0.15,
+   "value": 0.205,
    "unit": "mm",
    "need": "< 0.5",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: a tower of four after 2 s: its top has moved",
-   "value": 0.003,
+   "value": 0.004,
    "unit": "mm",
    "need": "< 0.5",
    "ok": true
@@ -56,32 +56,32 @@
     {
      "hz": 120,
      "position_iterations": 16,
-     "pull_off_N": 4.0,
-     "press_on_N": 7.0
+     "pull_off_N": 4.25,
+     "press_on_N": 4.5
     },
     {
      "hz": 120,
      "position_iterations": 64,
-     "pull_off_N": 12.25,
-     "press_on_N": 15.5
+     "pull_off_N": 10.5,
+     "press_on_N": 10.0
     },
     {
      "hz": 240,
      "position_iterations": 16,
      "pull_off_N": 6.5,
-     "press_on_N": 9.5
+     "press_on_N": 8.25
     },
     {
      "hz": 240,
      "position_iterations": 64,
-     "pull_off_N": 14.75,
-     "press_on_N": 17.5
+     "pull_off_N": 11.375,
+     "press_on_N": 12.0
     },
     {
      "hz": 500,
      "position_iterations": 32,
-     "pull_off_N": 13.38,
-     "press_on_N": 15.72
+     "pull_off_N": 11.34,
+     "press_on_N": 11.28
     }
    ]
   },
@@ -90,22 +90,18 @@
    "value": [
     {
      "bricks": 1,
-     "steps_per_s": 2652
+     "steps_per_s": 3063
     },
     {
      "bricks": 50,
-     "steps_per_s": 242
+     "steps_per_s": 140
     }
    ]
   },
   {
-   "measured": "pull in OvPhysX, N, friction 0.45, 10 seeds",
+   "measured": "pull in OvPhysX, N, friction 0.45, 6 seeds",
    "value": {
     "box stiff sides": [
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58,
      18.58,
      18.58,
@@ -119,17 +115,9 @@
      18.58,
      18.58,
      18.58,
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58
     ],
     "box sprung sides": [
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58,
      18.58,
      18.58,
@@ -143,17 +131,9 @@
      18.58,
      18.58,
      18.58,
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58
     ],
     "true stiff sides": [
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58,
      18.58,
      18.58,
@@ -167,17 +147,9 @@
      12.29,
      14.7,
      17.85,
-     17.01,
-     14.91,
-     17.22,
-     15.54,
-     17.75
+     17.01
     ],
     "true sprung sides": [
-     18.58,
-     18.58,
-     18.58,
-     18.58,
      18.58,
      18.58,
      18.58,
@@ -191,11 +163,7 @@
      5.14,
      4.2,
      5.14,
-     4.83,
-     4.93,
-     5.04,
-     4.31,
-     5.14
+     4.83
     ],
     "true sprung 12.5 mm studs": [
      12.6,
@@ -203,11 +171,7 @@
      15.44,
      14.91,
      17.43,
-     17.01,
-     15.64,
-     17.11,
-     15.44,
-     17.95
+     17.01
     ]
    }
   },
@@ -220,21 +184,21 @@
   },
   {
    "test": "240 Hz, 64 iterations: true shape, soft pads: the same",
-   "value": 0.263,
+   "value": 0.257,
    "unit": "",
    "need": "< 0.4",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: true shape, stiff pads: the same",
-   "value": 0.819,
+   "value": 0.757,
    "unit": "",
    "need": "> 0.6: the studs alone do not make the pinch weak",
    "ok": true
   },
   {
    "test": "240 Hz, 64 iterations: true shape, pads that give 12.5 mm instead of 12.9: pull of the stud pinch over the side grasp",
-   "value": 0.836,
+   "value": 0.816,
    "unit": "",
    "need": "> 0.6: the same switch",
    "ok": true

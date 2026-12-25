@@ -175,7 +175,7 @@ def pair(size=16, gap=0.0, n=2, **over):
 
 # ---- USD, with the PhysX attributes that Isaac Sim, Isaac Lab and OvPhysX read ---------------------------------------------------------------------------
 USD0 = dict(hz=240, pos_it=64, vel_it=1, contact_offset=0.0004)     # with 16 iterations at 120 Hz the clutch creeps and holds only 4 of 10 N
-KCAL = {16: 1.0, 8: 1.0}                              # correction found by pulling in OvPhysX (test_ovphysx.py)
+KCAL = {16: 0.6, 8: 1.0}                              # correction found by pulling in OvPhysX (test_ovphysx.py)
 
 
 def hull_faces(p):
@@ -191,7 +191,8 @@ def usda_brick(name, size=16, pos=(0, 0, 0), color=None, shape="true", clutch_N=
     col = color or ("0.86, 0.66, 0.12" if name == "a" else "0.72, 0.16, 0.13"); t = lambda v: "(" + ", ".join(f"{x:.6g}" for x in v) + ")"; mm = lambda v: t([x/1000 for x in v]); C, V = [], []
     api = lambda mat, *x: f'(prepend apiSchemas = [{", ".join(chr(34) + a + chr(34) for a in ("PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI") + x)}])'
     phys = lambda mat: f'rel material:binding:physics = </World/{name}/{mat}>\n            float physxCollision:contactOffset = {USD0["contact_offset"]}\n            float physxCollision:restOffset = 0'
-    def mesh(n, v, f, head="", tail="", pad="            "): return f'def Mesh "{n}" {head}\n        {{\n{pad}point3f[] points = [{", ".join(mm(q) for q in v)}]\n{pad}int[] faceVertexCounts = [{", ".join("3" for _ in f)}]\n{pad}int[] faceVertexIndices = [{", ".join(str(i) for q in f for i in q)}]\n{pad}uniform token subdivisionScheme = "none"\n{pad}{tail}\n        }}'
+    # contact shapes stand in millimetres under a scale of 0.001: given in metres, PhysX cuts up to 0.15 mm off ribs and tubes this small
+    def mesh(n, v, f, head="", tail="", pad="            "): return f'def Mesh "{n}" {head}\n        {{\n{pad}point3f[] points = [{", ".join((t if head else mm)(q) for q in v)}]\n{pad}int[] faceVertexCounts = [{", ".join("3" for _ in f)}]\n{pad}int[] faceVertexIndices = [{", ".join(str(i) for q in f for i in q)}]\n{pad}uniform token subdivisionScheme = "none"\n{pad}{tail}\n        }}'
     for n, k, p, r in pieces(size, ramp=ramp) if shape == "true" else coarse(size, shape):
         mat = "clutch" if r == "clutch" else "plastic"
         if k == "box":
@@ -199,7 +200,7 @@ def usda_brick(name, size=16, pos=(0, 0, 0), color=None, shape="true", clutch_N=
             C.append(f'def Cube "{n}" {api(mat)}\n        {{\n            {body}\n            {phys(mat)}\n        }}'); V.append(f'def Cube "{n}"\n        {{\n            {body}\n            color3f[] primvars:displayColor = [({col})]\n        }}')
         elif k == "cyl": C.append(f'def Cylinder "{n}" {api(mat)}\n        {{\n            uniform token axis = "Z"\n            double radius = {p[2]/1000:.6g}\n            double height = {(p[4] - p[3])/1000:.6g}\n            double3 xformOp:translate = {mm((p[0], p[1], (p[3] + p[4])/2))}\n            uniform token[] xformOpOrder = ["xformOp:translate"]\n            {phys(mat)}\n        }}')
         else:
-            v, f = hull_faces(p); C.append(mesh(n, v, f, api(mat, "PhysicsMeshCollisionAPI"), f'uniform token physics:approximation = "convexHull"\n            {phys(mat)}'))
+            v, f = hull_faces(p); C.append(mesh(n, v, f, api(mat, "PhysicsMeshCollisionAPI"), f'float3 xformOp:scale = (0.001, 0.001, 0.001)\n            uniform token[] xformOpOrder = ["xformOp:scale"]\n            uniform token physics:approximation = "convexHull"\n            {phys(mat)}'))
             if n.startswith("rib") or shape != "true": V.append(mesh(n, v, f, "", f"color3f[] primvars:displayColor = [({col})]"))
     if shape == "true":
         for n, k, p, r in pieces(size):

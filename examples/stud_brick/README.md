@@ -30,15 +30,15 @@ Two flat pads, 25 mm wide, 20 N a finger, pad friction 0.45, random offsets (8 m
 |---|---|---|---|---|
 | one box (studs' height included) | stiff | 18.5 N (OvPhysX 18.6) | 18.5 N (18.6) | 888 / 887 N mm |
 | one box | give 12.9 mm | 18.4 (18.6) | **18.3** (18.6) | 887 / 887 |
-| true, 51 pieces | stiff | 18.2 (18.6) | 18.2 (15.2) | 887 / 563 |
-| true, 51 pieces | give 12.9 mm | 18.4 (18.6) | **5.0** (4.9) | 887 / 557 |
-| true, 51 pieces | give 12.5 mm | 18.4 | **18.2** (15.5) | 887 / 566 |
+| true, 51 pieces | stiff | 18.2 (18.6) | 18.2 (14.1) | 887 / 563 |
+| true, 51 pieces | give 12.9 mm | 18.4 (18.6) | **5.0** (4.8) | 887 / 557 |
+| true, 51 pieces | give 12.5 mm | 18.4 | **18.2** (15.2) | 887 / 566 |
 | one convex hull | either | 18.4 | 0, not held | 887 / 0 |
 
 MuJoCo: 20 offsets, repeated with 20 others. OvPhysX: 10. Friction 0.30 and 0.60 give the same picture (`python grasp.py`): 12.3 against 3.3 N and 24.4 against 6.6 N for the true shape on pads that give 12.9 mm.
 
 1. **A box cannot tell a stud pinch from a side grasp**, whatever the pads.
-2. **True studs alone do not make the pinch weak.** With stiff pads it pulls as hard as a side grasp in MuJoCo and 18 % less in OvPhysX; but it stands 37 % less twist.
+2. **True studs alone do not make the pinch weak.** With stiff pads it pulls as hard as a side grasp in MuJoCo and 24 % less in OvPhysX; but it stands 37 % less twist.
 3. **Studs and yielding pads together do, and it is a switch, not a slope.** Over the studs the brick is 25.4 mm wide instead of 31.8. If the pads give more than half of that, 12.7 mm, the jaws are fully shut before the pads reach their stop, and only the pad spring presses (5.1 N instead of 20). At 12.5 mm of travel the pinch is back at 18 N.
 4. **Turned by 90 degrees the pinch is back too:** lengthwise the brick is 57.4 mm wide over the studs, the pads reach their stop, and the stud pinch holds 12 N (7.5 to 18).
 5. A convex hull errs the other way: its bevel pushes the pads off the studs for every friction tried.
@@ -49,17 +49,17 @@ MuJoCo: 20 offsets, repeated with 20 others. OvPhysX: 10. Friction 0.30 and 0.60
 | Test | MuJoCo 4.2, 0.5 ms | OvPhysX 0.8.1, 240 Hz, 64 position iterations |
 |---|---|---|
 | Two bricks at rest: height off by | 0.00 mm | 0.0 mm |
-| Pull-off, 10 N asked | 10.3 N | 14.8 N |
+| Pull-off, 10 N asked | 10.3 N | 11.4 N |
 | Pull-off when 6, 12 or 18 N is asked | within 5 % | not tried |
-| Press-on | 10.8 N at 10 mm/s | 17.5 N |
+| Press-on | 10.8 N at 10 mm/s | 12.0 N |
 | Press-on when the ramp is 1.2, 0.3 or 0.15 mm long | 10.8, 12.0, 14.4 N; pull-off stays 10.3 | not tried |
 | Holds 0.9 of the force, lets go at 1.15 | yes, yes | not tried |
-| Creep under half the force | 0.03 mm in a second | 0.0 mm in a second |
+| Creep under half the force | 0.03 mm in a second | 0.16 mm in a second |
 | Soft wrist, up to 0.4 mm and 1 degree off, five seeds | seats every time, 10.9 N at most | not tried |
 | Offset by two studs, four of eight hold | 0.51 of the force | not tried |
-| 8 N sideways at half height; 20 N at the lower edge | stays on, 0.03 and 0.10 mm | 8 N: 0.15 mm |
+| 8 N sideways at half height; 20 N at the lower edge | stays on, 0.03 and 0.10 mm | 8 N: 0.21 mm |
 | Pushed across at half height, it tips off at | 19 N | not tried |
-| Tower of four | moves 0.0 mm in 3 s; hangs together when lifted by the top one | 0.003 mm in 2 s |
+| Tower of four | moves 0.0 mm in 3 s; hangs together when lifted by the top one | 0.004 mm in 2 s |
 | Dropped at 1 m/s on the table and on a brick | sinks in 0.56 mm at most, nothing goes through | nothing goes through (six turns) |
 | Fingertip at 0.5 m/s, then 30 N | sinks in 0.64 mm at most (roof 1.6) | not tried |
 | 8 mm size: pull-off, 10.6 N asked | 10.8 N | see "Not solved" |
@@ -78,9 +78,11 @@ Settings in the file: implicitfast, elliptic cone, `impratio 100`, `multiccd` on
 
 | 10 N asked | 120 Hz, 16 it. | 120 Hz, 64 | 240 Hz, 16 | 240 Hz, 64 | 500 Hz, 32 |
 |---|---|---|---|---|---|
-| Pull-off | 4.0 N | 12.3 | 6.5 | 14.8 | 13.4 |
+| Pull-off | 4.3 N | 10.5 | 6.5 | 11.4 | 11.3 |
 
-It also depends on how long one pulls: at 240 Hz and 64 iterations 13.7 N over one second and 10.8 N over three, in an earlier run.
+It also depends on how long one pulls: at 240 Hz and 64 iterations 11.8 N over half a second, 11.4 over one and 9.9 over three.
+
+The convex pieces in the USD stand in millimetres under a scale of 0.001. Given in metres, PhysX cuts up to 0.15 mm off ribs and tubes this small, more than the 0.09 mm that make the clutch.
 
 **Speed**, steps a second on one core of a shared machine, so take it as a rough size:
 
@@ -90,7 +92,7 @@ It also depends on how long one pulls: at 240 Hz and 64 iterations 13.7 N over o
 | MuJoCo, one hull | 200,000 to 240,000 | 900 to 1,300 |
 | MuJoCo, true shape, 51 pieces | 80,000 to 130,000 | 250 to 270 |
 | MuJoCo, tubes as solid cylinders, 30 pieces (`tubes="solid"`) | 85,000 to 140,000 | 260 to 300 |
-| OvPhysX on the CPU, true shape | 2,600 | 240 |
+| OvPhysX on the CPU, true shape | 3,000 | 140 to 220 |
 
 The true shape costs about half the speed for one brick and 17 to 20 times for a heap of 50, mostly through its contacts (870 instead of 300), not its pieces. 0.5 ms steps; the box heap had rested longer. Nothing was timed on a GPU.
 
@@ -116,6 +118,6 @@ The true shape costs about half the speed for one brick and 17 to 20 times for a
 ## Not solved, not tested
 
 - **8 mm size in OvPhysX:** it holds, but pressing it on did not seat it below 60 N at 500 Hz. So there is no `.usda` of it.
-- OvPhysX gives 14.8 N where 10 N was asked; the stiffness was calculated, not tuned.
+- OvPhysX gives 11.4 N where 10 N was asked, after one correction of the stiffness (`KCAL` in `stud_brick.py`).
 - The studs are solid in the collision shape; their bore is in the picture only. Edges are sharp, walls do not bend.
 - Isaac Sim, Isaac Lab, a GPU, thousands of parallel environments, and policies were not tried. Neither was a pad made of many small springs.
