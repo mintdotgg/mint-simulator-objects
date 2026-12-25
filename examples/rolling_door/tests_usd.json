@@ -1,0 +1,199 @@
+{
+ "engine": "PhysX, ovphysx 0.8.1.45833638316",
+ "steps_per_second": 60,
+ "seeds": 3,
+ "sizes": [
+  [
+   1219,
+   2134,
+   "face",
+   "auto"
+  ],
+  [
+   2438,
+   2438,
+   "face",
+   "auto"
+  ],
+  [
+   3048,
+   3048,
+   "face",
+   "auto"
+  ],
+  [
+   3658,
+   4267,
+   "jambs",
+   "auto"
+  ],
+  [
+   6096,
+   4877,
+   "face",
+   "flat67"
+  ]
+ ],
+ "results": [
+  {
+   "test": "joints in the articulation, by name",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "missing or extra",
+   "need": "0",
+   "ok": true
+  },
+  {
+   "test": "built part open, it starts there and stays for 5 s",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "mm",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "closes by hand, at the handle",
+   "runs": 6,
+   "worst": 105.658,
+   "unit": "N",
+   "need": "<= 110",
+   "ok": true
+  },
+  {
+   "test": "opens by hand, at the handle",
+   "runs": 6,
+   "worst": 105.647,
+   "unit": "N",
+   "need": "<= 110",
+   "ok": true
+  },
+  {
+   "test": "open: barrel and chain wheel have turned as far as the curtain winds",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "degrees off",
+   "need": "< 2",
+   "ok": true
+  },
+  {
+   "test": "shoved at 3 m/s2 into both ends, it stops there",
+   "runs": 30,
+   "worst": 0.0,
+   "unit": "mm past the end",
+   "need": "< 8",
+   "ok": true
+  },
+  {
+   "test": "panels keep their ratio to the bar",
+   "runs": 30,
+   "worst": 0.01,
+   "unit": "mm",
+   "need": "< 2",
+   "ok": true
+  },
+  {
+   "test": "visible slats keep with the bar, also at 3 m/s2",
+   "runs": 30,
+   "worst": 0.555,
+   "unit": "mm",
+   "need": "< 15",
+   "ok": true
+  },
+  {
+   "test": "wind of 958 Pa from both sides, then it still opens",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "mm out of the guides",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "a 150 kg cart hits the shut door at 1 m/s, from both sides",
+   "runs": 30,
+   "worst": 0.0,
+   "unit": "mm into the curtain",
+   "need": "< 10",
+   "ok": true
+  },
+  {
+   "test": "closing on a pallet, it stops on top",
+   "runs": 15,
+   "worst": -0.28,
+   "unit": "mm above it",
+   "need": "-12 to 12",
+   "ok": true
+  },
+  {
+   "test": "closing on a pallet: force in the rubber edge",
+   "runs": 15,
+   "worst": 369.892,
+   "unit": "N",
+   "need": "<= 400",
+   "ok": true
+  },
+  {
+   "test": "pallet taken away, it closes",
+   "runs": 15,
+   "worst": -0.0,
+   "unit": "mm from shut",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "closing on a robot, it stops on top",
+   "runs": 15,
+   "worst": -0.266,
+   "unit": "mm above it",
+   "need": "-12 to 12",
+   "ok": true
+  },
+  {
+   "test": "closing on a robot: force in the rubber edge",
+   "runs": 15,
+   "worst": 368.802,
+   "unit": "N",
+   "need": "<= 400",
+   "ok": true
+  },
+  {
+   "test": "robot taken away, it closes",
+   "runs": 15,
+   "worst": -0.0,
+   "unit": "mm from shut",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "open: a box 10 mm smaller than the clear opening flies through untouched",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "mm/s of change",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "speed on one CPU core",
+   "runs": 15,
+   "worst": 6572.91,
+   "unit": "steps per second",
+   "need": "> 600",
+   "ok": true
+  },
+  {
+   "test": "closes by hand, at the chain",
+   "runs": 9,
+   "worst": 144.985,
+   "unit": "N",
+   "need": "<= 156",
+   "ok": true
+  },
+  {
+   "test": "opens by hand, at the chain",
+   "runs": 9,
+   "worst": 145.838,
+   "unit": "N",
+   "need": "<= 156",
+   "ok": true
+  }
+ ]
+}

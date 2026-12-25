@@ -1,0 +1,11 @@
+name,width,height,mount,slat,operate
+D01,1219,2134,face,auto,auto
+D02,2134,2438,jambs,auto,auto
+D03,2438,2438,face,auto,auto
+D04,2743,3048,face,flat67,auto
+D05,3048,3048,face,auto,auto
+D06,3658,3353,jambs,auto,auto
+D07,3658,4267,face,auto,motor
+D08,4267,4267,jambs,curved70,auto
+D09,4877,4877,face,curved70,auto
+D10,6096,4877,face,flat67,motor

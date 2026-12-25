@@ -1,0 +1,237 @@
+{
+ "mujoco": "4.2.0",
+ "sizes": [
+  [
+   1219,
+   2134,
+   "face",
+   "auto"
+  ],
+  [
+   2438,
+   2438,
+   "face",
+   "auto"
+  ],
+  [
+   3048,
+   3048,
+   "face",
+   "auto"
+  ],
+  [
+   3658,
+   4267,
+   "jambs",
+   "auto"
+  ],
+  [
+   6096,
+   4877,
+   "face",
+   "flat67"
+  ]
+ ],
+ "seeds": 3,
+ "results": [
+  {
+   "test": "left anywhere, it stays there for 5 s",
+   "runs": 15,
+   "worst": 0.133,
+   "unit": "mm of drift",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "opens by hand, N at the handle",
+   "runs": 6,
+   "worst": 92.866,
+   "unit": "N",
+   "need": "<= 110",
+   "ok": true
+  },
+  {
+   "test": "open, it stays open",
+   "runs": 15,
+   "worst": 0.006,
+   "unit": "mm below the top",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "closes by hand, N at the handle",
+   "runs": 6,
+   "worst": 100.156,
+   "unit": "N",
+   "need": "<= 110",
+   "ok": true
+  },
+  {
+   "test": "panels and slats follow the bar",
+   "runs": 15,
+   "worst": 2.165,
+   "unit": "mm apart at most",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "no hole in the curtain, solid or visible, 12 heights",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "of 1440 rays go through",
+   "need": "0",
+   "ok": true
+  },
+  {
+   "test": "shoved against both ends at 3 m/s2, it stops there",
+   "runs": 15,
+   "worst": 1.241,
+   "unit": "mm past the end",
+   "need": "< 8",
+   "ok": true
+  },
+  {
+   "test": "wind of 958 Pa from both sides",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "mm out of the guides",
+   "need": "< 1",
+   "ok": true
+  },
+  {
+   "test": "a 150 kg cart hits the shut door at 1 m/s, from both sides",
+   "runs": 30,
+   "worst": 0.0,
+   "unit": "mm into the curtain",
+   "need": "< 10",
+   "ok": true
+  },
+  {
+   "test": "the same: the door stays shut",
+   "runs": 30,
+   "worst": 0.099,
+   "unit": "mm",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "closing on a pallet, it stops on top",
+   "runs": 15,
+   "worst": -0.361,
+   "unit": "mm above it",
+   "need": "-12 to 12",
+   "ok": true
+  },
+  {
+   "test": "closing on a pallet: force at contact",
+   "runs": 15,
+   "worst": 374.128,
+   "unit": "N",
+   "need": "<= 400",
+   "ok": true
+  },
+  {
+   "test": "pallet taken away, it closes",
+   "runs": 15,
+   "worst": -0.002,
+   "unit": "mm from shut",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "closing on a robot, it stops on top",
+   "runs": 15,
+   "worst": -0.244,
+   "unit": "mm above it",
+   "need": "-12 to 12",
+   "ok": true
+  },
+  {
+   "test": "closing on a robot: force at contact",
+   "runs": 15,
+   "worst": 374.649,
+   "unit": "N",
+   "need": "<= 400",
+   "ok": true
+  },
+  {
+   "test": "robot taken away, it closes",
+   "runs": 15,
+   "worst": -0.002,
+   "unit": "mm from shut",
+   "need": "< 5",
+   "ok": true
+  },
+  {
+   "test": "the motor keeps pushing on it",
+   "runs": 15,
+   "worst": 247.173,
+   "unit": "N",
+   "need": "< 400",
+   "ok": true
+  },
+  {
+   "test": "with the edge as a switch: force from 0.75 s on",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "N",
+   "need": "<= 150",
+   "ok": true
+  },
+  {
+   "test": "open: a box 10 mm smaller than the clear opening goes through",
+   "runs": 15,
+   "worst": 0.0,
+   "unit": "contacts",
+   "need": "0",
+   "ok": true
+  },
+  {
+   "test": "60 mm lower: the same box must touch",
+   "runs": 15,
+   "worst": 416.0,
+   "unit": "contacts",
+   "need": "> 0",
+   "ok": true
+  },
+  {
+   "test": "solid parts to hood, plates, guides and wall",
+   "runs": 15,
+   "worst": 6.0,
+   "unit": "mm at the closest",
+   "need": "> 2",
+   "ok": true
+  },
+  {
+   "test": "the real coil to the hood",
+   "runs": 15,
+   "worst": 34.688,
+   "unit": "mm at the closest",
+   "need": "> 5",
+   "ok": true
+  },
+  {
+   "test": "opens by hand, N at the chain",
+   "runs": 9,
+   "worst": 134.412,
+   "unit": "N",
+   "need": "<= 156",
+   "ok": true
+  },
+  {
+   "test": "closes by hand, N at the chain",
+   "runs": 9,
+   "worst": 133.952,
+   "unit": "N",
+   "need": "<= 156",
+   "ok": true
+  }
+ ],
+ "steps_per_second": {
+  "1219x2134": 122460,
+  "2438x2438": 112049,
+  "3048x3048": 92109,
+  "3658x4267": 95386,
+  "6096x4877": 86068
+ }
+}
