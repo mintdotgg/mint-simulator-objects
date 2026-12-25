@@ -41,7 +41,7 @@ Free for anything, including commercial work ([CC0](LICENSE)). No credit needed.
 </tr>
 <tr>
 <td width="50%"><a href="examples/osfp_transceiver"><img src="examples/osfp_transceiver/osfp.png" width="100%" alt="A transceiver half way into its cage, and the force it takes to push it in and pull it out"></a></td>
-<td width="50%">An <a href="examples/osfp_transceiver">OSFP transceiver that clicks into its cage</a>, with spring flaps, pockets and a pull tab. It takes 34 N to push in and 16 N to take out, both within the specification, and it holds at 200 N.</td>
+<td width="50%">An <a href="examples/osfp_transceiver">OSFP transceiver that clicks into its cage</a>, with spring flaps, pockets and a pull tab. It takes 31 N to push in and 16 N to take out, both within the specification, and it holds at 200 N.</td>
 </tr>
 <tr>
 <td width="50%"><a href="examples/drawer_fit"><img src="examples/drawer_fit/drawer_fit.png" width="100%" alt="A lab drawer, and its pull force before and after fitting"></a></td>

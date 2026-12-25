@@ -9,7 +9,7 @@
   },
   {
    "test": "dogs in, 600 N at the grip: stays shut",
-   "value": 0.046,
+   "value": 0.048,
    "unit": "deg",
    "ok": true
   },
@@ -32,13 +32,13 @@
   },
   {
    "test": "the lid opens",
-   "value": 97.732,
+   "value": 97.744,
    "unit": "deg",
    "ok": true
   },
   {
    "measured": "largest grip force while opening in 4 s",
-   "value": 98.4,
+   "value": 97.8,
    "unit": "N"
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "test": "locked again: 600 N does not open it",
-   "value": 0.046,
+   "value": 0.048,
    "unit": "deg",
    "ok": true
   },
@@ -64,50 +64,50 @@
    "value": [
     [
      0,
-     72.1
+     71.8
     ],
     [
      10,
-     83.9
+     83.4
     ],
     [
      20,
-     89.2
+     88.6
     ],
     [
      30,
-     88.3
+     87.6
     ],
     [
      40,
-     81.7
+     80.9
     ],
     [
      50,
-     70.1
+     69.3
     ],
     [
      60,
-     54.4
+     53.5
     ],
     [
      70,
-     35.5
+     34.6
     ],
     [
      80,
-     14.4
+     13.5
     ],
     [
      90,
-     -7.6
+     -8.5
     ]
    ],
    "unit": "deg, N"
   },
   {
    "measured": "the same with a broken counterbalance (spring=0)",
-   "value": 246.2,
+   "value": 245.8,
    "unit": "N"
   }
  ]

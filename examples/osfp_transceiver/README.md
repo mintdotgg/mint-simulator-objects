@@ -15,7 +15,7 @@ Measured in MuJoCo 4.2, against table 9-1 of the [OSFP Module Specification Rev 
 
 | | Here | Specification |
 | --- | --- | --- |
-| Force to push it in | 34 N | at most 40 N |
+| Force to push it in | 31 N | at most 40 N |
 | Force to take it out by the tab | 16 N | at most 30 N |
 | Pulled on its body without the tab | holds 125 N and 200 N | at least 125 N |
 | Pushed 4 mm too short | not latched, 20 N takes it out | |

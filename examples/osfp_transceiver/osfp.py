@@ -32,17 +32,18 @@ def mjcf(module_x=0.0, **over):
         a, b = sorted((s*(PW/2 - 1.10), s*PW/2)); C.append(box(f"stop_{n}", 0, 1.5, a, b, 1.0, 6.3, "cage"))
     C += [box("conn_top", 4.0, BACK, -10.4, 10.4, 6.3, 7.4, "dark"), box("conn_bottom", 4.0, BACK, -10.4, 10.4, 1.4, 2.5, "dark"), box("conn_back", 11.2, BACK, -10.4, 10.4, 2.5, 6.3, "dark")]
     import math; a0 = math.asin(REACH/FLEN); kf = p["flap_N"]*(FLEN/1e3)/(0.80/FLEN); F = ""
+    fx, fy, fz = FLEN/1e3, 0.0002, HF/1e3; fm = 7850*fx*fy*fz; fi = (fm*(fy*fy + fz*fz)/12, fm*(fx*fx + fz*fz)/12, fm*(fx*fx + fy*fy)/12)      # a flap: spring steel, 9 x 0.2 x 2.75 mm, 0.04 g
     for s, n in ((1, "l"), (-1, "r")):                               # a flap: hinged at the mouth side, its tip stands 0.95 mm into the port
         F += f'''
       <body name="flap_{n}" pos="{g((TIP - FLEN*math.cos(a0))/1e3, s*PW/2e3, ZF/1e3)}" euler="0 0 {-s*a0:.6g}">
-        <inertial mass="0.0002" pos="{g(FLEN/2e3, 0, 0)}" diaginertia="2e-9 2e-9 2e-9"/>
+        <inertial mass="{fm:.6g}" pos="{g(FLEN/2e3, s*0.0001, 0)}" diaginertia="{g(*fi)}"/>
         <joint name="flap_{n}" type="hinge" axis="0 0 {s}" range="0 0.3" stiffness="{kf:.5g}" damping="0.0002" armature="2e-7" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
         <geom name="flap_{n}" type="box" size="{g(FLEN/2e3, 0.0001, HF/2e3)}" pos="{g(FLEN/2e3, s*0.0001, 0)}" material="spring" class="part" friction="0.12 0.001 0.0001"/>
       </body>'''
-    K = p["contact_N"]/0.0003; Q = ""
+    K = p["contact_N"]/0.0003; Q = ""; cm = 8800*math.pi*0.0006**2*0.0184; ci = (cm*(0.0184**2/12 + 0.0006**2/4), cm*0.0006**2/2)      # a contact row: a copper alloy bar 18.4 mm long, 1.2 mm thick
     for s, n in ((1, "top"), (-1, "bottom")):                        # the connector's contact rows: sprung bars that the card pushes 0.3 mm apart
         Q += f'''
-      <body name="contacts_{n}" pos="{g(0.0050, 0, 0.0044 + s*0.0008)}"><inertial mass="0.001" pos="0 0 0" diaginertia="2e-8 2e-8 2e-8"/>
+      <body name="contacts_{n}" pos="{g(0.0050, 0, 0.0044 + s*0.0008)}"><inertial mass="{cm:.6g}" pos="0 0 0" diaginertia="{g(ci[0], ci[1], ci[0])}"/>
         <joint name="contacts_{n}" type="slide" axis="0 0 {s}" range="0 0.0008" stiffness="{K:.6g}" damping="8" armature="0.004" solreflimit="0.0006 1"/>
         <geom name="contacts_{n}" type="capsule" size="0.0006" fromto="0 -0.0092 0 0 0.0092 0" material="gold" class="part" friction="{p["contact_mu"]:.4g} 0.001 0.0001"/></body>'''
     m = p["body_mass"]; I = lambda a, b: m*(a*a + b*b)/12e6; X = 0.5*(FRONT + 0)/1e3; J = "\n        ".join

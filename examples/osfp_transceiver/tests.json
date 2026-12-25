@@ -11,7 +11,7 @@
   },
   {
    "test": "insertion force",
-   "value": 33.643,
+   "value": 31.41,
    "unit": "N",
    "need": "<= 40, table 9-1",
    "ok": true
@@ -39,14 +39,14 @@
   },
   {
    "test": "pulled by its tab: it comes out",
-   "value": -94.834,
+   "value": -94.432,
    "unit": "mm",
    "need": "< -88",
    "ok": true
   },
   {
    "test": "extraction force at the tab",
-   "value": 16.28,
+   "value": 15.558,
    "unit": "N",
    "need": "<= 30, table 9-1",
    "ok": true
@@ -67,14 +67,14 @@
   },
   {
    "test": "hand turned 0.5 degrees: it still seats",
-   "value": -0.005,
+   "value": -0.004,
    "unit": "mm from the stop",
    "need": "< 0.15",
    "ok": true
   },
   {
    "test": "stopped 4 mm short: it is not latched, 20 N takes it out",
-   "value": -12.022,
+   "value": -12.016,
    "unit": "mm",
    "need": "< -6",
    "ok": true

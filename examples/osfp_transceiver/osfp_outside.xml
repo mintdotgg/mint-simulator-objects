@@ -23,19 +23,19 @@
         <geom name="conn_bottom" type="box" size="0.009 0.0104 0.00055" pos="0.013 0 0.00195" material="dark" class="part"/>
         <geom name="conn_back" type="box" size="0.0054 0.0104 0.0019" pos="0.0166 0 0.0044" material="dark" class="part"/>
       <body name="flap_l" pos="-0.0537497 0.01144 0.00408" euler="0 0 -0.105753">
-        <inertial mass="0.0002" pos="0.0045 0 0" diaginertia="2e-9 2e-9 2e-9"/>
+        <inertial mass="3.88575e-05" pos="0.0045 0.0001 0" diaginertia="2.46178e-11 2.86776e-10 2.62418e-10"/>
         <joint name="flap_l" type="hinge" axis="0 0 1" range="0 0.3" stiffness="0.50625" damping="0.0002" armature="2e-7" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
         <geom name="flap_l" type="box" size="0.0045 0.0001 0.001375" pos="0.0045 0.0001 0" material="spring" class="part" friction="0.12 0.001 0.0001"/>
       </body>
       <body name="flap_r" pos="-0.0537497 -0.01144 0.00408" euler="0 0 0.105753">
-        <inertial mass="0.0002" pos="0.0045 0 0" diaginertia="2e-9 2e-9 2e-9"/>
+        <inertial mass="3.88575e-05" pos="0.0045 -0.0001 0" diaginertia="2.46178e-11 2.86776e-10 2.62418e-10"/>
         <joint name="flap_r" type="hinge" axis="0 0 -1" range="0 0.3" stiffness="0.50625" damping="0.0002" armature="2e-7" solreflimit="0.0006 1" solimplimit="0.99 0.9995 0.0001"/>
         <geom name="flap_r" type="box" size="0.0045 0.0001 0.001375" pos="0.0045 -0.0001 0" material="spring" class="part" friction="0.12 0.001 0.0001"/>
       </body>
-      <body name="contacts_top" pos="0.005 0 0.0052"><inertial mass="0.001" pos="0 0 0" diaginertia="2e-8 2e-8 2e-8"/>
+      <body name="contacts_top" pos="0.005 0 0.0052"><inertial mass="0.000183127" pos="0 0 0" diaginertia="5.18311e-09 3.29629e-11 5.18311e-09"/>
         <joint name="contacts_top" type="slide" axis="0 0 1" range="0 0.0008" stiffness="83333.3" damping="8" armature="0.004" solreflimit="0.0006 1"/>
         <geom name="contacts_top" type="capsule" size="0.0006" fromto="0 -0.0092 0 0 0.0092 0" material="gold" class="part" friction="0.3 0.001 0.0001"/></body>
-      <body name="contacts_bottom" pos="0.005 0 0.0036"><inertial mass="0.001" pos="0 0 0" diaginertia="2e-8 2e-8 2e-8"/>
+      <body name="contacts_bottom" pos="0.005 0 0.0036"><inertial mass="0.000183127" pos="0 0 0" diaginertia="5.18311e-09 3.29629e-11 5.18311e-09"/>
         <joint name="contacts_bottom" type="slide" axis="0 0 -1" range="0 0.0008" stiffness="83333.3" damping="8" armature="0.004" solreflimit="0.0006 1"/>
         <geom name="contacts_bottom" type="capsule" size="0.0006" fromto="0 -0.0092 0 0 0.0092 0" material="gold" class="part" friction="0.3 0.001 0.0001"/></body>
     </body>

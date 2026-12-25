@@ -1,10 +1,14 @@
 """hatch.py: a deck hatch for robot simulation, as MJCF. A handwheel pulls in three dogs, then the lid swings up on a counterbalanced hinge and stays open.
 Metres, kilograms, newtons. Z is up, the hinge is at +Y. Clear opening 600 x 600 mm. General dimensions, no maker's product. Every number a trainer may want to vary is a parameter."""
 import math
-P0 = dict(lid_mass=36.0, wheel_friction=3.0, wheel_damping=0.4, hinge_friction=2.0, hinge_damping=4.0, spring=60.0, spring_rest=1.60)
+P0 = dict(lid_mass=37.2, wheel_friction=3.0, wheel_damping=0.4, hinge_friction=2.0, hinge_damping=4.0, spring=60.0, spring_rest=1.60)
 IN, WALL, RIM, HY, LID, STROKE, TURN = 0.300, 0.008, 0.160, 0.360, 0.006, 0.026, math.radians(120)     # half opening, wall, coaming height, hinge line, half lid thickness, dog stroke, wheel turn
 WR, WH, DZ = 0.150, 0.085, -0.045                                    # wheel radius and height over the lid, height of the dogs under it
+STEEL = 7850.0                                                       # kg/m3
 g = lambda *v: " ".join(f"{x:.6g}" for x in v)
+def solid(s, rho=STEEL):
+    """Mass and the three moments of inertia of a full box with half sizes s: what a part of this shape and material really has."""
+    x, y, z = (2*v for v in s); m = rho*x*y*z; return m, (m*(y*y + z*z)/12, m*(x*x + z*z)/12, m*(x*x + y*y)/12)
 box = lambda n, s, p, m, **k: f'<geom name="{n}" type="box" size="{g(*s)}" pos="{g(*p)}" material="{m}"' + "".join(f' {a}="{b}"' for a, b in k.items()) + "/>"
 
 
@@ -19,9 +23,9 @@ def mjcf(**over):
     for x, y in ((0, -0.215), (-0.215, 0), (0.215, 0)): lid.append(box(f"guide_{x:g}_{y:g}", (0.018, 0.018, -DZ/2 + 0.004), (x, -HY + y, DZ/2 - 0.004), "lid", contype=0, conaffinity=0))      # what carries the dogs, looks only
     dogs = ""; eq = ""
     for n, ax, y in (("front", (0, -1, 0), 1), ("l", (-1, 0, 0), 0), ("r", (1, 0, 0), 0)):
-        s = [0.012]*3; s[1 if y else 0] = L/2; s[2] = 0.006; e = [a*(tip - L/2) for a in ax]
+        s = [0.012]*3; s[1 if y else 0] = L/2; s[2] = 0.006; e = [a*(tip - L/2) for a in ax]; dm, di = solid(s)
         dogs += f'''
-        <body name="dog_{n}" pos="{g(0, -HY, DZ)}"><inertial mass="0.6" pos="{g(*e)}" diaginertia="0.0006 0.0006 0.0006"/>
+        <body name="dog_{n}" pos="{g(0, -HY, DZ)}"><inertial mass="{dm:.6g}" pos="{g(*e)}" diaginertia="{g(*di)}"/>
           <joint name="dog_{n}" type="slide" axis="{g(*(-a for a in ax))}" range="-0.001 {STROKE + 0.002:.6g}" damping="20" armature="0.05"/>{box("dog_" + n, s, e, "steel")}</body>'''
         eq += f'\n    <joint name="dog_{n}_follows_wheel" joint1="dog_{n}" joint2="wheel" polycoef="0 {STROKE/TURN:.6g} 0 0 0" solref="0.004 1"/>'
     N = 20; pt = lambda i: (WR*math.cos(2*math.pi*i/N), WR*math.sin(2*math.pi*i/N), WH); wheel = "".join(f'<geom name="rim_{i}" type="capsule" size="0.011" fromto="{g(*pt(i), *pt(i + 1))}" material="wheel"/>' for i in range(N))
