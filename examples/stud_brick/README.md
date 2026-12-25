@@ -30,15 +30,15 @@ Two flat pads, 25 mm wide, 20 N a finger, pad friction 0.45, random offsets (8 m
 |---|---|---|---|---|
 | one box (studs' height included) | stiff | 18.5 N (OvPhysX 18.6) | 18.5 N (18.6) | 888 / 887 N mm |
 | one box | give 12.9 mm | 18.4 (18.6) | **18.3** (18.6) | 887 / 887 |
-| true, 51 pieces | stiff | 18.2 (18.6) | 18.2 (14.1) | 887 / 563 |
-| true, 51 pieces | give 12.9 mm | 18.4 (18.6) | **5.0** (4.8) | 887 / 557 |
-| true, 51 pieces | give 12.5 mm | 18.4 | **18.2** (15.2) | 887 / 566 |
+| true, 51 pieces | stiff | 18.2 (18.6) | 18.2 (15.2) | 887 / 563 |
+| true, 51 pieces | give 12.9 mm | 18.4 (18.6) | **5.0** (4.9) | 887 / 557 |
+| true, 51 pieces | give 12.5 mm | 18.4 | **18.2** (15.5) | 887 / 566 |
 | one convex hull | either | 18.4 | 0, not held | 887 / 0 |
 
 MuJoCo: 20 offsets, repeated with 20 others. OvPhysX: 10. Friction 0.30 and 0.60 give the same picture (`python grasp.py`): 12.3 against 3.3 N and 24.4 against 6.6 N for the true shape on pads that give 12.9 mm.
 
 1. **A box cannot tell a stud pinch from a side grasp**, whatever the pads.
-2. **True studs alone do not make the pinch weak.** With stiff pads it pulls as hard as a side grasp in MuJoCo and 24 % less in OvPhysX; but it stands 37 % less twist.
+2. **True studs alone do not make the pinch weak.** With stiff pads it pulls as hard as a side grasp in MuJoCo and 18 % less in OvPhysX; but it stands 37 % less twist.
 3. **Studs and yielding pads together do, and it is a switch, not a slope.** Over the studs the brick is 25.4 mm wide instead of 31.8. If the pads give more than half of that, 12.7 mm, the jaws are fully shut before the pads reach their stop, and only the pad spring presses (5.1 N instead of 20). At 12.5 mm of travel the pinch is back at 18 N.
 4. **Turned by 90 degrees the pinch is back too:** lengthwise the brick is 57.4 mm wide over the studs, the pads reach their stop, and the stud pinch holds 12 N (7.5 to 18).
 5. A convex hull errs the other way: its bevel pushes the pads off the studs for every friction tried.
